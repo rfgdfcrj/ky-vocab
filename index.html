@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>墨痕 · 考研英语核心词汇</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Karla:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #faf6f0;
+  --paper-warm: #f5ede0;
+  --ink: #1c1c1c;
+  --ink-light: #3a3a3a;
+  --ink-faded: #8a8078;
+  --vermillion: #c4312b;
+  --vermillion-glow: #e85d4a;
+  --vermillion-pale: #fce8e4;
+  --gold: #b8973e;
+  --gold-light: #d4b85c;
+  --gold-pale: #faf3e0;
+  --jade: #5b8c5a;
+  --jade-pale: #e8f2e4;
+  --shadow-sm: 0 1px 3px rgba(28, 28, 28, 0.06), 0 1px 2px rgba(28, 28, 28, 0.04);
+  --shadow-md: 0 4px 16px rgba(28, 28, 28, 0.08), 0 2px 4px rgba(28, 28, 28, 0.04);
+  --shadow-lg: 0 12px 40px rgba(28, 28, 28, 0.12), 0 4px 12px rgba(28, 28, 28, 0.06);
+  --shadow-card: 0 2px 8px rgba(28,28,28,0.05), 0 8px 32px rgba(28,28,28,0.07);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { font-size: 16px; }
+
+body {
+  font-family: 'Karla', 'Noto Serif SC', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(184,151,62,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgba(196,49,43,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 50%, rgba(91,140,90,0.03) 0%, transparent 70%);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ── Texture overlay ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+
+.app-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 36px;
+  background: var(--vermillion);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(196,49,43,0.3);
+}
+
+.logo-text {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.05em;
+}
+
+/* ── Stats strip ── */
+.stats-strip {
+  display: flex;
+  gap: 10px;
+}
+
+.stat-chip {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.stat-chip.known {
+  background: var(--vermillion-pale);
+  color: var(--vermillion);
+}
+
+.stat-chip.remaining {
+  background: var(--gold-pale);
+  color: #8a6d2b;
+}
+
+.stat-chip.total {
+  background: #f0ebe0;
+  color: var(--ink-faded);
+}
+
+.stat-num {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* ── Tab bar ── */
+.tab-bar {
+  display: flex;
+  background: #f0ebe0;
+  border-radius: var(--radius-lg);
+  padding: 4px;
+  gap: 4px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px 20px;
+  border: none;
+  background: transparent;
+  border-radius: calc(var(--radius-lg) - 4px);
+  font-family: 'Karla', 'Noto Serif SC', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-faded);
+  cursor: pointer;
+  transition: var(--transition-fast);
+  letter-spacing: 0.03em;
+}
+
+.tab-btn.active {
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+}
+
+.tab-btn:hover:not(.active) {
+  color: var(--ink-light);
+}
+
+.tab-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--vermillion-pale);
+  color: var(--vermillion);
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-left: 6px;
+  padding: 0 6px;
+}
+
+/* ── Flashcard ── */
+.card-area {
+  position: relative;
+  min-height: 360px;
+  perspective: 1200px;
+}
+
+.flashcard {
+  background: #fff;
+  border-radius: var(--radius-xl);
+  padding: 40px 32px 36px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  transform-origin: center center;
+}
+
+.flashcard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--vermillion), var(--gold), var(--jade));
+  opacity: 0.7;
+}
+
+.flashcard.stamping {
+  animation: cardStamp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes cardStamp {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.03); }
+  60% { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+
+.pos-tag {
+  font-family: 'Karla', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-faded);
+  background: #f5f0e8;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.word-display {
+  font-family: 'Playfair Display', 'Noto Serif SC', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  transition: all var(--transition);
+}
+
+.word-display.animating {
+  animation: wordReveal 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes wordReveal {
+  0% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.phonetic {
+  font-family: 'Karla', sans-serif;
+  font-size: 0.95rem;
+  color: var(--ink-faded);
+  font-style: italic;
+  letter-spacing: 0.03em;
+}
+
+.translation {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all var(--transition);
+}
+
+.translation.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Hint panel ── */
+.hint-panel {
+  width: 100%;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              margin 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-top: 0;
+}
+
+.hint-panel.open {
+  max-height: 300px;
+  opacity: 1;
+  margin-top: 12px;
+}
+
+.hint-content {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-md);
+  border-left: 3px solid var(--gold);
+}
+
+.hint-label {
+  font-family: 'Karla', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.hint-example-en {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--ink);
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+.hint-example-cn {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 0.9rem;
+  color: var(--ink-faded);
+  line-height: 1.5;
+}
+
+/* ── Action buttons ── */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: 'Karla', 'Noto Serif SC', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: all var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  transition: background var(--transition-fast);
+}
+
+.btn:active { transform: scale(0.96); }
+
+.btn-hint {
+  background: var(--gold-pale);
+  color: #7a5f2a;
+}
+.btn-hint:hover { background: #f5e8c8; }
+
+.btn-unknown {
+  background: #f0ebe0;
+  color: var(--ink-light);
+}
+.btn-unknown:hover { background: #e5ddd0; }
+
+.btn-know {
+  background: var(--vermillion);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(196,49,43,0.25);
+}
+.btn-know:hover {
+  background: var(--vermillion-glow);
+  box-shadow: 0 4px 16px rgba(196,49,43,0.35);
+}
+
+/* ── Known words view ── */
+.view-panel {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.view-panel.active {
+  display: flex;
+}
+
+.known-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 4px 8px;
+}
+
+.known-title {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.known-count {
+  font-family: 'Karla', sans-serif;
+  font-size: 0.85rem;
+  color: var(--ink-faded);
+}
+
+.known-search {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #e5ddd0;
+  border-radius: var(--radius-md);
+  background: #fff;
+  font-family: 'Karla', 'Noto Serif SC', sans-serif;
+  font-size: 0.9rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.known-search:focus {
+  border-color: var(--gold);
+}
+
+.known-search::placeholder {
+  color: #c5bfb4;
+}
+
+.known-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 420px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  padding-right: 4px;
+}
+
+.known-list::-webkit-scrollbar {
+  width: 4px;
+}
+.known-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.known-list::-webkit-scrollbar-thumb {
+  background: #d5cec0;
+  border-radius: 2px;
+}
+
+.known-item {
+  background: #fff;
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+  animation: itemSlideIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes itemSlideIn {
+  0% { opacity: 0; transform: translateX(-12px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+.known-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.known-item-word {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.known-item-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.known-item-trans {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 0.85rem;
+  color: var(--ink-faded);
+}
+
+.known-item-stamp {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--vermillion-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--vermillion);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.btn-remove-known {
+  background: none;
+  border: none;
+  color: var(--ink-faded);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all var(--transition-fast);
+  opacity: 0;
+}
+
+.known-item:hover .btn-remove-known {
+  opacity: 1;
+}
+.btn-remove-known:hover {
+  color: var(--vermillion);
+  background: var(--vermillion-pale);
+}
+
+/* ── Empty state ── */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f5f0e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: var(--ink-faded);
+}
+
+.empty-title {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.empty-desc {
+  font-size: 0.85rem;
+  color: var(--ink-faded);
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+/* ── Empty state for study ── */
+.congrats {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.congrats.active {
+  display: flex;
+}
+
+.congrats-seal {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--vermillion);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Noto Serif SC', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  box-shadow: 0 8px 32px rgba(196,49,43,0.3);
+  animation: sealAppear 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes sealAppear {
+  0% { transform: scale(0) rotate(-30deg); opacity: 0; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.congrats-title {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.congrats-desc {
+  font-size: 0.9rem;
+  color: var(--ink-faded);
+  line-height: 1.7;
+  max-width: 300px;
+}
+
+.btn-reset {
+  margin-top: 8px;
+  padding: 12px 28px;
+  border: 1.5px solid var(--vermillion);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  color: var(--vermillion);
+  font-family: 'Karla', 'Noto Serif SC', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: all var(--transition-fast);
+}
+
+.btn-reset:hover {
+  background: var(--vermillion-pale);
+}
+
+/* ── Toast ── */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 24px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0;
+  transition: all var(--transition-bounce);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ── Responsive ── */
+@media (max-width: 400px) {
+  .word-display { font-size: 2.2rem; }
+  .flashcard { padding: 30px 22px 28px; }
+  .btn { padding: 12px 10px; font-size: 0.82rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="app-container">
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+      <div class="logo-mark">墨</div>
+      <span class="logo-text">考研 · 墨痕</span>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-chip known"><span class="stat-num" id="knownCount">0</span> 已识</div>
+      <div class="stat-chip remaining"><span class="stat-num" id="remainCount">0</span> 剩余</div>
+    </div>
+  </div>
+
+  <!-- Tab bar -->
+  <div class="tab-bar">
+    <button class="tab-btn active" onclick="switchTab('study')">📖 学习</button>
+    <button class="tab-btn" onclick="switchTab('known')">🏷️ 已掌握 <span class="tab-badge" id="tabBadge">0</span></button>
+  </div>
+
+  <!-- Study view -->
+  <div class="view-panel active" id="viewStudy">
+    <div class="card-area">
+      <!-- Congrats state -->
+      <div class="congrats" id="congrats">
+        <div class="congrats-seal">✓</div>
+        <div class="congrats-title">全部掌握！</div>
+        <div class="congrats-desc">你已经记住了所有词汇，太棒了！点击下方按钮可以重新开始。</div>
+        <button class="btn-reset" onclick="resetAll()">重新开始</button>
+      </div>
+
+      <!-- Flashcard -->
+      <div class="flashcard" id="flashcard">
+        <span class="pos-tag" id="posTag">n.</span>
+        <div class="word-display" id="wordDisplay">vocabulary</div>
+        <div class="phonetic" id="phonetic">/vəˈkæbjəleri/</div>
+        <div class="translation" id="translation">词汇；词汇量</div>
+      </div>
+    </div>
+
+    <!-- Hint panel -->
+    <div class="hint-panel" id="hintPanel">
+      <div class="hint-content">
+        <div class="hint-label">✦ 例句提示</div>
+        <div class="hint-example-en" id="hintEn"></div>
+        <div class="hint-example-cn" id="hintCn"></div>
+      </div>
+    </div>
+
+    <!-- Action buttons -->
+    <div class="actions" id="actions">
+      <button class="btn btn-hint" onclick="showHint()">💡 提示</button>
+      <button class="btn btn-unknown" onclick="markUnknown()">🤔 不知道</button>
+      <button class="btn btn-know" onclick="markKnown()">✅ 知道</button>
+    </div>
+  </div>
+
+  <!-- Known words view -->
+  <div class="view-panel" id="viewKnown">
+    <div class="known-header">
+      <span class="known-title">🏷️ 已掌握的词汇</span>
+      <span class="known-count" id="knownListCount">共 0 个</span>
+    </div>
+    <input type="text" class="known-search" placeholder="搜索单词..." oninput="filterKnownList()" id="searchInput">
+    <div class="known-list" id="knownList"></div>
+    <div class="empty-state" id="knownEmpty">
+      <div class="empty-icon">📝</div>
+      <div class="empty-title">还没有掌握的考研词汇</div>
+      <div class="empty-desc">在学习中点击「知道」按钮，单词就会出现在这里。</div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ══════════════════════════════════════════════
+// 考研英语核心词汇 (873词) (873 考研英语核心词汇)
+// ══════════════════════════════════════════════
+const WORD_BANK = [
+  { word:"contribute", phonetic:"/contribute/", pos:"v", trans:"(to)捐助，捐献；投稿", ex:"v (to)捐助，捐献；投稿", exCn:"(to)捐助，捐献；投稿" },
+  { word:"illiterate", phonetic:"/illiterate/", pos:"adj", trans:"文盲的，未受教育的; n. 文盲；无知的人", ex:"adj 文盲的，未受教育的; n. 文盲；无知的人", exCn:"文盲的，未受教育的; n. 文盲；无知的人" },
+  { word:"abstract", phonetic:"/abstract/", pos:"vt", trans:"抽取，提取；使抽象化; adj. 抽象的；深奥难懂的; n. 摘要", ex:"vt 抽取，提取；使抽象化; adj. 抽象的；深奥难懂的; n. 摘要", exCn:"抽取，提取；使抽象化; adj. 抽象的；深奥难懂的; n. 摘要" },
+  { word:"controversy", phonetic:"/controversy/", pos:"n", trans:"争论，争吵", ex:"n 争论，争吵", exCn:"争论，争吵" },
+  { word:"controversialist", phonetic:"/controversialist/", pos:"n", trans:"争论者，好争论者", ex:"n 争论者，好争论者", exCn:"争论者，好争论者" },
+  { word:"acclaim", phonetic:"/acclaim/", pos:"vt", trans:"向···欢呼，为···喝彩；（以欢呼声）拥立，推选; n. 欢呼，喝彩", ex:"vt 向···欢呼，为···喝彩；（以欢呼声）拥立，推选; n. 欢呼，喝彩", exCn:"向···欢呼，为···喝彩；（以欢呼声）拥立，推选; n. 欢呼，喝彩" },
+  { word:"fancy", phonetic:"/fancy/", pos:"v./n", trans:"想象，幻想; n. 爱好，迷恋; adj. 奇特的；想象出来的", ex:"v./n 想象，幻想; n. 爱好，迷恋; adj. 奇特的；想象出来的", exCn:"想象，幻想; n. 爱好，迷恋; adj. 奇特的；想象出来的" },
+  { word:"scholar", phonetic:"/scholar/", pos:"n", trans:"学者；奖学金获得者", ex:"n 学者；奖学金获得者", exCn:"学者；奖学金获得者" },
+  { word:"scholastic", phonetic:"/scholastic/", pos:"adj", trans:"学术的", ex:"adj 学术的", exCn:"学术的" },
+  { word:"scholarship", phonetic:"/scholarship/", pos:"n", trans:"学问，学术（研究）；奖学金", ex:"n 学问，学术（研究）；奖学金", exCn:"学问，学术（研究）；奖学金" },
+  { word:"submission", phonetic:"/submission/", pos:"n", trans:"提交，呈交；屈服，服从", ex:"n 提交，呈交；屈服，服从", exCn:"提交，呈交；屈服，服从" },
+  { word:"transmit", phonetic:"/transmit/", pos:"v", trans:"传输（信号）,播送；传递，传导；传染", ex:"v 传输（信号）,播送；传递，传导；传染", exCn:"传输（信号）,播送；传递，传导；传染" },
+  { word:"disruptive", phonetic:"/disruptive/", pos:"adj", trans:"破坏性的；制造混乱的", ex:"adj 破坏性的；制造混乱的", exCn:"破坏性的；制造混乱的" },
+  { word:"flattering", phonetic:"/flattering/", pos:"adj", trans:"奉承的，讨好的；谄媚的", ex:"adj 奉承的，讨好的；谄媚的", exCn:"奉承的，讨好的；谄媚的" },
+  { word:"statistical", phonetic:"/statistical/", pos:"adj", trans:"统计（学）的", ex:"adj 统计（学）的", exCn:"统计（学）的" },
+  { word:"ignore", phonetic:"/ignore/", pos:"vt", trans:"不顾，不理会；无视，忽视", ex:"vt 不顾，不理会；无视，忽视", exCn:"不顾，不理会；无视，忽视" },
+  { word:"distinction", phonetic:"/distinction/", pos:"n", trans:"区别；差别；特点；荣誉；卓越", ex:"n 区别；差别；特点；荣誉；卓越", exCn:"区别；差别；特点；荣誉；卓越" },
+  { word:"diffuse", phonetic:"/diffuse/", pos:"adj", trans:"弥漫的；散开的; v. 扩散；传播，散布", ex:"adj 弥漫的；散开的; v. 扩散；传播，散布", exCn:"弥漫的；散开的; v. 扩散；传播，散布" },
+  { word:"contradict", phonetic:"/contradict/", pos:"vt", trans:"反驳，提出论据反对；与···矛盾，与···相抵触", ex:"vt 反驳，提出论据反对；与···矛盾，与···相抵触", exCn:"反驳，提出论据反对；与···矛盾，与···相抵触" },
+  { word:"intellect", phonetic:"/intellect/", pos:"n", trans:"智力；理解力；［总称］知识分子", ex:"n 智力；理解力；［总称］知识分子", exCn:"智力；理解力；［总称］知识分子" },
+  { word:"intellectualize", phonetic:"/intellectualize/", pos:"vt", trans:"使···理智化；对···做理性探讨", ex:"vt 使···理智化；对···做理性探讨", exCn:"使···理智化；对···做理性探讨" },
+  { word:"allowance", phonetic:"/allowance/", pos:"n", trans:"津贴；零花钱", ex:"n 津贴；零花钱", exCn:"津贴；零花钱" },
+  { word:"provision", phonetic:"/provision/", pos:"n", trans:"预防，预备；供应，提供；条款", ex:"n 预防，预备；供应，提供；条款", exCn:"预防，预备；供应，提供；条款" },
+  { word:"provident", phonetic:"/provident/", pos:"adj", trans:"有远见的，深谋远虑的", ex:"adj 有远见的，深谋远虑的", exCn:"有远见的，深谋远虑的" },
+  { word:"provider", phonetic:"/provider/", pos:"n", trans:"供应者，提供者；维持生计者", ex:"n 供应者，提供者；维持生计者", exCn:"供应者，提供者；维持生计者" },
+  { word:"extraordinarily", phonetic:"/extraordinarily/", pos:"adv", trans:"非常地；特别地，极其地", ex:"adv 非常地；特别地，极其地", exCn:"非常地；特别地，极其地" },
+  { word:"contempt", phonetic:"/contempt/", pos:"n", trans:"轻视，轻蔑", ex:"n 轻视，轻蔑", exCn:"轻视，轻蔑" },
+  { word:"contemptuous", phonetic:"/contemptuous/", pos:"adj", trans:"轻视的，蔑视的", ex:"adj 轻视的，蔑视的", exCn:"轻视的，蔑视的" },
+  { word:"ultimate", phonetic:"/ultimate/", pos:"adj", trans:"最后的，最终的", ex:"adj 最后的，最终的", exCn:"最后的，最终的" },
+  { word:"elaborate", phonetic:"/elaborate/", pos:"adj", trans:"精心制作的；详细阐述的; v. 精心制作；详细阐述", ex:"adj 精心制作的；详细阐述的; v. 精心制作；详细阐述", exCn:"精心制作的；详细阐述的; v. 精心制作；详细阐述" },
+  { word:"convey", phonetic:"/convey/", pos:"vt", trans:"运送，搬运；表达，传达；传递，传播", ex:"vt 运送，搬运；表达，传达；传递，传播", exCn:"运送，搬运；表达，传达；传递，传播" },
+  { word:"illustrate", phonetic:"/illustrate/", pos:"vt", trans:"(用图、实例等）说明，阐明", ex:"vt (用图、实例等）说明，阐明", exCn:"(用图、实例等）说明，阐明" },
+  { word:"capable", phonetic:"/capable/", pos:"adj", trans:"有能力的，有本领的", ex:"adj 有能力的，有本领的", exCn:"有能力的，有本领的" },
+  { word:"constituent", phonetic:"/constituent/", pos:"n", trans:"选民；成分，要素; adj. 构成的，组成的", ex:"n 选民；成分，要素; adj. 构成的，组成的", exCn:"选民；成分，要素; adj. 构成的，组成的" },
+  { word:"transparency", phonetic:"/transparency/", pos:"n", trans:"透明；透明度；透明性", ex:"n 透明；透明度；透明性", exCn:"透明；透明度；透明性" },
+  { word:"manipulate", phonetic:"/manipulate/", pos:"vt", trans:"(用手）操纵，操作；（熟练地）使用；（巧妙地）处理", ex:"vt (用手）操纵，操作；（熟练地）使用；（巧妙地）处理", exCn:"(用手）操纵，操作；（熟练地）使用；（巧妙地）处理" },
+  { word:"strike", phonetic:"/strike/", pos:"n", trans:"罢工; v. 罢工；打，击；给···以深刻 印象", ex:"n 罢工; v. 罢工；打，击；给···以深刻 印象", exCn:"罢工; v. 罢工；打，击；给···以深刻 印象" },
+  { word:"coalition", phonetic:"/coalition/", pos:"n", trans:"同盟，联盟；结合（体），联合（政府）", ex:"n 同盟，联盟；结合（体），联合（政府）", exCn:"同盟，联盟；结合（体），联合（政府）" },
+  { word:"yield", phonetic:"/yield/", pos:"n", trans:"产量，收获量；收益; v. 出产；屈服", ex:"n 产量，收获量；收益; v. 出产；屈服", exCn:"产量，收获量；收益; v. 出产；屈服" },
+  { word:"psychiatry", phonetic:"/psychiatry/", pos:"n", trans:"精神病学；精神病疗法", ex:"n 精神病学；精神病疗法", exCn:"精神病学；精神病疗法" },
+  { word:"coordinate", phonetic:"/coordinate/", pos:"v", trans:"(使）成为同等，（使）并列；（使）协调一致; adj. 同等重要的，并列的", ex:"v (使）成为同等，（使）并列；（使）协调一致; adj. 同等重要的，并列的", exCn:"(使）成为同等，（使）并列；（使）协调一致; adj. 同等重要的，并列的" },
+  { word:"coordinator", phonetic:"/coordinator/", pos:"n", trans:"协调者；同等的人或物", ex:"n 协调者；同等的人或物", exCn:"协调者；同等的人或物" },
+  { word:"paralyse/paralyze", phonetic:"/paralyse/paralyze/", pos:"vt", trans:"使瘫痪，使麻痹；使丧失作用", ex:"vt 使瘫痪，使麻痹；使丧失作用", exCn:"使瘫痪，使麻痹；使丧失作用" },
+  { word:"saturate", phonetic:"/saturate/", pos:"vt", trans:"使充满；使饱和；浸透", ex:"vt 使充满；使饱和；浸透", exCn:"使充满；使饱和；浸透" },
+  { word:"immediate", phonetic:"/immediate/", pos:"adj", trans:"直接的；立刻的，马上的；目前的，当前的", ex:"adj 直接的；立刻的，马上的；目前的，当前的", exCn:"直接的；立刻的，马上的；目前的，当前的" },
+  { word:"correlate", phonetic:"/correlate/", pos:"v", trans:"(使）互相关联; n. 相关联的人（或物）", ex:"v (使）互相关联; n. 相关联的人（或物）", exCn:"(使）互相关联; n. 相关联的人（或物）" },
+  { word:"underestimate", phonetic:"/underestimate/", pos:"vt", trans:"低估，对···估计不足; n. 低估，估计不足", ex:"vt 低估，对···估计不足; n. 低估，估计不足", exCn:"低估，对···估计不足; n. 低估，估计不足" },
+  { word:"contend", phonetic:"/contend/", pos:"vi", trans:"竞争，争夺; vt. 坚决主张，声称", ex:"vi 竞争，争夺; vt. 坚决主张，声称", exCn:"竞争，争夺; vt. 坚决主张，声称" },
+  { word:"oblige", phonetic:"/oblige/", pos:"vt", trans:"强制，束缚；施恩惠，使感激", ex:"vt 强制，束缚；施恩惠，使感激", exCn:"强制，束缚；施恩惠，使感激" },
+  { word:"accompany", phonetic:"/accompany/", pos:"vt", trans:"陪伴，陪同；伴随", ex:"vt 陪伴，陪同；伴随", exCn:"陪伴，陪同；伴随" },
+  { word:"neurology", phonetic:"/neurology/", pos:"n", trans:"神经学；神经病学", ex:"n 神经学；神经病学", exCn:"神经学；神经病学" },
+  { word:"eliminate", phonetic:"/eliminate/", pos:"vt", trans:"清除，消除；（比赛中）淘汰；消灭", ex:"vt 清除，消除；（比赛中）淘汰；消灭", exCn:"清除，消除；（比赛中）淘汰；消灭" },
+  { word:"context", phonetic:"/context/", pos:"n", trans:"上下文，文章脉络;（事件的）来龙去脉，背景；环境", ex:"n 上下文，文章脉络;（事件的）来龙去脉，背景；环境", exCn:"上下文，文章脉络;（事件的）来龙去脉，背景；环境" },
+  { word:"fascinate", phonetic:"/fascinate/", pos:"vt", trans:"迷住，强烈地吸引; vi. 入迷", ex:"vt 迷住，强烈地吸引; vi. 入迷", exCn:"迷住，强烈地吸引; vi. 入迷" },
+  { word:"glamo(u)r", phonetic:"/glamo(u)r/", pos:"n", trans:"魅力，诱惑力；妖艳", ex:"n 魅力，诱惑力；妖艳", exCn:"魅力，诱惑力；妖艳" },
+  { word:"unaffordable", phonetic:"/unaffordable/", pos:"adj", trans:"承担不起的；买不起的", ex:"adj 承担不起的；买不起的", exCn:"承担不起的；买不起的" },
+  { word:"abdicate", phonetic:"/abdicate/", pos:"v", trans:"退位；放弃（责任）", ex:"v 退位；放弃（责任）", exCn:"退位；放弃（责任）" },
+  { word:"council", phonetic:"/council/", pos:"n", trans:"议事，商讨；理事会，委员会；地方议会", ex:"n 议事，商讨；理事会，委员会；地方议会", exCn:"议事，商讨；理事会，委员会；地方议会" },
+  { word:"radical", phonetic:"/radical/", pos:"adj", trans:"根本的，彻底的；激进（派）的; n. [R-]激进分子", ex:"adj 根本的，彻底的；激进（派）的; n. [R-]激进分子", exCn:"根本的，彻底的；激进（派）的; n. [R-]激进分子" },
+  { word:"temporary", phonetic:"/temporary/", pos:"adj", trans:"临时的，暂时的n. 临时工；临时房屋", ex:"adj 临时的，暂时的n. 临时工；临时房屋", exCn:"临时的，暂时的n. 临时工；临时房屋" },
+  { word:"hierarchical", phonetic:"/hierarchical/", pos:"adj", trans:"等级制度的；分层的", ex:"adj 等级制度的；分层的", exCn:"等级制度的；分层的" },
+  { word:"subsidiary", phonetic:"/subsidiary/", pos:"adj", trans:"辅助的；补助的，贴补的; n. 辅助者；辅助物", ex:"adj 辅助的；补助的，贴补的; n. 辅助者；辅助物", exCn:"辅助的；补助的，贴补的; n. 辅助者；辅助物" },
+  { word:"subsidize", phonetic:"/subsidize/", pos:"vt", trans:"给···提供津贴，资助", ex:"vt 给···提供津贴，资助", exCn:"给···提供津贴，资助" },
+  { word:"decision-making", phonetic:"/decision-making/", pos:"n", trans:"决策", ex:"n 决策", exCn:"决策" },
+  { word:"implement", phonetic:"/implement/", pos:"n", trans:"工具，器具; vt. 贯彻，实施", ex:"n 工具，器具; vt. 贯彻，实施", exCn:"工具，器具; vt. 贯彻，实施" },
+  { word:"academy", phonetic:"/academy/", pos:"n", trans:"学院；专科院校；研究院，学会", ex:"n 学院；专科院校；研究院，学会", exCn:"学院；专科院校；研究院，学会" },
+  { word:"accustom", phonetic:"/accustom/", pos:"vt", trans:"使习惯", ex:"vt 使习惯", exCn:"使习惯" },
+  { word:"sufficient", phonetic:"/sufficient/", pos:"adj", trans:"足够的，充分的", ex:"adj 足够的，充分的", exCn:"足够的，充分的" },
+  { word:"optimistic", phonetic:"/optimistic/", pos:"adj", trans:"乐观的；乐观主义的", ex:"adj 乐观的；乐观主义的", exCn:"乐观的；乐观主义的" },
+  { word:"acknowledge", phonetic:"/acknowledge/", pos:"vt", trans:"承认；告知收到（信件等）；就···表示感谢，致谢", ex:"vt 承认；告知收到（信件等）；就···表示感谢，致谢", exCn:"承认；告知收到（信件等）；就···表示感谢，致谢" },
+  { word:"dedicate", phonetic:"/dedicate/", pos:"vt", trans:"奉献；致力于", ex:"vt 奉献；致力于", exCn:"奉献；致力于" },
+  { word:"embrace", phonetic:"/embrace/", pos:"vt", trans:"拥抱；包括；包围", ex:"vt 拥抱；包括；包围", exCn:"拥抱；包括；包围" },
+  { word:"coherent", phonetic:"/coherent/", pos:"adj", trans:"连贯的，一致的；条理清楚的", ex:"adj 连贯的，一致的；条理清楚的", exCn:"连贯的，一致的；条理清楚的" },
+  { word:"instinct", phonetic:"/instinct/", pos:"n", trans:"本能，直觉；天分", ex:"n 本能，直觉；天分", exCn:"本能，直觉；天分" },
+  { word:"deduce", phonetic:"/deduce/", pos:"vt", trans:"推断，演绎，推论", ex:"vt 推断，演绎，推论", exCn:"推断，演绎，推论" },
+  { word:"magnificent", phonetic:"/magnificent/", pos:"adj", trans:"壮丽的；宏伟的", ex:"adj 壮丽的；宏伟的", exCn:"壮丽的；宏伟的" },
+  { word:"stereotype", phonetic:"/stereotype/", pos:"n", trans:"固定模式；老套看法；刻板形象; vt. 使定型；使形成固定看法", ex:"n 固定模式；老套看法；刻板形象; vt. 使定型；使形成固定看法", exCn:"固定模式；老套看法；刻板形象; vt. 使定型；使形成固定看法" },
+  { word:"legitimate", phonetic:"/legitimate/", pos:"vt", trans:"使合法；宣布···为合法; adj. 合法的，正当的", ex:"vt 使合法；宣布···为合法; adj. 合法的，正当的", exCn:"使合法；宣布···为合法; adj. 合法的，正当的" },
+  { word:"feature", phonetic:"/feature/", pos:"n", trans:"面貌，相貌；特征，特点；特写; vt. 突出；以·..为特色；由···主演", ex:"n 面貌，相貌；特征，特点；特写; vt. 突出；以·..为特色；由···主演", exCn:"面貌，相貌；特征，特点；特写; vt. 突出；以·..为特色；由···主演" },
+  { word:"supreme", phonetic:"/supreme/", pos:"adj", trans:"极度的；至高的，最高的", ex:"adj 极度的；至高的，最高的", exCn:"极度的；至高的，最高的" },
+  { word:"adapt", phonetic:"/adapt/", pos:"vt", trans:"使适应，使适合；改编，改写；改建，改装", ex:"vt 使适应，使适合；改编，改写；改建，改装", exCn:"使适应，使适合；改编，改写；改建，改装" },
+  { word:"claim", phonetic:"/claim/", pos:"v", trans:"(根据权利）要求；声称，主张; n. (根据权利提出的）要求；声称，主张", ex:"v (根据权利）要求；声称，主张; n. (根据权利提出的）要求；声称，主张", exCn:"(根据权利）要求；声称，主张; n. (根据权利提出的）要求；声称，主张" },
+  { word:"virtue", phonetic:"/virtue/", pos:"n", trans:"美德，德行；优点；贞操", ex:"n 美德，德行；优点；贞操", exCn:"美德，德行；优点；贞操" },
+  { word:"indefensible", phonetic:"/indefensible/", pos:"adj", trans:"站不住脚的；无法防御的", ex:"adj 站不住脚的；无法防御的", exCn:"站不住脚的；无法防御的" },
+  { word:"nondurable", phonetic:"/nondurable/", pos:"adj", trans:"不耐用的，不持久的", ex:"adj 不耐用的，不持久的", exCn:"不耐用的，不持久的" },
+  { word:"susceptible", phonetic:"/susceptible/", pos:"adj", trans:"易受感动的；易受影响的", ex:"adj 易受感动的；易受影响的", exCn:"易受感动的；易受影响的" },
+  { word:"surface", phonetic:"/surface/", pos:"adj", trans:"表面的，肤浅的; n. 表面；外表；地面", ex:"adj 表面的，肤浅的; n. 表面；外表；地面", exCn:"表面的，肤浅的; n. 表面；外表；地面" },
+  { word:"patent", phonetic:"/patent/", pos:"n", trans:"专利（权）；专利证书；专利品; adj. 专利的; vt. 给予···专利权", ex:"n 专利（权）；专利证书；专利品; adj. 专利的; vt. 给予···专利权", exCn:"专利（权）；专利证书；专利品; adj. 专利的; vt. 给予···专利权" },
+  { word:"encompass", phonetic:"/encompass/", pos:"vt", trans:"围绕，包围；包含", ex:"vt 围绕，包围；包含", exCn:"围绕，包围；包含" },
+  { word:"orchestra", phonetic:"/orchestra/", pos:"n", trans:"管弦乐队；管弦乐器", ex:"n 管弦乐队；管弦乐器", exCn:"管弦乐队；管弦乐器" },
+  { word:"recommend", phonetic:"/recommend/", pos:"v", trans:"推荐，介绍；劝告，建议", ex:"v 推荐，介绍；劝告，建议", exCn:"推荐，介绍；劝告，建议" },
+  { word:"collaboration", phonetic:"/collaboration/", pos:"n", trans:"合作，协作；通敌", ex:"n 合作，协作；通敌", exCn:"合作，协作；通敌" },
+  { word:"syndrome", phonetic:"/syndrome/", pos:"n", trans:"(临床）综合症；并发症；（不良事件的）典型表现", ex:"n (临床）综合症；并发症；（不良事件的）典型表现", exCn:"(临床）综合症；并发症；（不良事件的）典型表现" },
+  { word:"ornament", phonetic:"/ornament/", pos:"vt", trans:"装饰，美化; n. 装饰，美化；装饰品", ex:"vt 装饰，美化; n. 装饰，美化；装饰品", exCn:"装饰，美化; n. 装饰，美化；装饰品" },
+  { word:"adhere", phonetic:"/adhere/", pos:"vi", trans:"(to)黏附，粘着；遵守，坚持；依附，追随", ex:"vi (to)黏附，粘着；遵守，坚持；依附，追随", exCn:"(to)黏附，粘着；遵守，坚持；依附，追随" },
+  { word:"deference", phonetic:"/deference/", pos:"n", trans:"顺从；敬意，尊重", ex:"n 顺从；敬意，尊重", exCn:"顺从；敬意，尊重" },
+  { word:"mature", phonetic:"/mature/", pos:"adj", trans:"成熟的；成年人的; v. (使）成熟", ex:"adj 成熟的；成年人的; v. (使）成熟", exCn:"成熟的；成年人的; v. (使）成熟" },
+  { word:"encounter", phonetic:"/encounter/", pos:"v./n", trans:"偶遇；遭遇", ex:"v./n 偶遇；遭遇", exCn:"偶遇；遭遇" },
+  { word:"highlight", phonetic:"/highlight/", pos:"vt", trans:"使显著，使突出；强调; n. 最精彩的部分；强光部分", ex:"vt 使显著，使突出；强调; n. 最精彩的部分；强光部分", exCn:"使显著，使突出；强调; n. 最精彩的部分；强光部分" },
+  { word:"sympathy", phonetic:"/sympathy/", pos:"n", trans:"同情（心）；赞同", ex:"n 同情（心）；赞同", exCn:"同情（心）；赞同" },
+  { word:"outrage", phonetic:"/outrage/", pos:"n", trans:"义愤，愤慨；暴行; vt. 引起···的义愤；虐待，迫害；凌辱", ex:"n 义愤，愤慨；暴行; vt. 引起···的义愤；虐待，迫害；凌辱", exCn:"义愤，愤慨；暴行; vt. 引起···的义愤；虐待，迫害；凌辱" },
+  { word:"notable", phonetic:"/notable/", pos:"adj", trans:"值得注意的，显著的；著名的，显要的; n. 名人，显要人物", ex:"adj 值得注意的，显著的；著名的，显要的; n. 名人，显要人物", exCn:"值得注意的，显著的；著名的，显要的; n. 名人，显要人物" },
+  { word:"endeavo(u)r", phonetic:"/endeavo(u)r/", pos:"vi./n", trans:"努力，尽力，力图", ex:"vi./n 努力，尽力，力图", exCn:"努力，尽力，力图" },
+  { word:"license/licence", phonetic:"/license/licence/", pos:"n", trans:"许可，特许；许可证，执照; vt. 许可，准许；发许可证给", ex:"n 许可，特许；许可证，执照; vt. 许可，准许；发许可证给", exCn:"许可，特许；许可证，执照; vt. 许可，准许；发许可证给" },
+  { word:"forecast", phonetic:"/forecast/", pos:"vt./n", trans:"预报，预测；预言", ex:"vt./n 预报，预测；预言", exCn:"预报，预测；预言" },
+  { word:"enforce", phonetic:"/enforce/", pos:"vt", trans:"执行，实施；强制，强行", ex:"vt 执行，实施；强制，强行", exCn:"执行，实施；强制，强行" },
+  { word:"deliberate", phonetic:"/deliberate/", pos:"v", trans:"仔细考虑，深思熟虑；研讨，商议; adj. 深思熟虑的，慎重的；故意的", ex:"v 仔细考虑，深思熟虑；研讨，商议; adj. 深思熟虑的，慎重的；故意的", exCn:"仔细考虑，深思熟虑；研讨，商议; adj. 深思熟虑的，慎重的；故意的" },
+  { word:"grant", phonetic:"/grant/", pos:"n", trans:"同意，准许；授予物；补助金; vt. 同意，准予；授予", ex:"n 同意，准许；授予物；补助金; vt. 同意，准予；授予", exCn:"同意，准许；授予物；补助金; vt. 同意，准予；授予" },
+  { word:"unprecedented", phonetic:"/unprecedented/", pos:"adj", trans:"空前的，史无前例的", ex:"adj 空前的，史无前例的", exCn:"空前的，史无前例的" },
+  { word:"enhance", phonetic:"/enhance/", pos:"vt", trans:"提高，增强", ex:"vt 提高，增强", exCn:"提高，增强" },
+  { word:"admission", phonetic:"/admission/", pos:"n", trans:"允许进入；承认；入场费，入场券；录取", ex:"n 允许进入；承认；入场费，入场券；录取", exCn:"允许进入；承认；入场费，入场券；录取" },
+  { word:"perspective", phonetic:"/perspective/", pos:"adj", trans:"透视的；透视画的; n. 透视（画法）；视角，看法，观点", ex:"adj 透视的；透视画的; n. 透视（画法）；视角，看法，观点", exCn:"透视的；透视画的; n. 透视（画法）；视角，看法，观点" },
+  { word:"adult", phonetic:"/adult/", pos:"adj", trans:"成年（人）的，成熟的; n. 成年人", ex:"adj 成年（人）的，成熟的; n. 成年人", exCn:"成年（人）的，成熟的; n. 成年人" },
+  { word:"token", phonetic:"/token/", pos:"n", trans:"标志，象征；纪念品；代金券; adj. 作为标志的；象征性的", ex:"n 标志，象征；纪念品；代金券; adj. 作为标志的；象征性的", exCn:"标志，象征；纪念品；代金券; adj. 作为标志的；象征性的" },
+  { word:"lenient", phonetic:"/lenient/", pos:"adj", trans:"宽大的，宽容的；仁慈的", ex:"adj 宽大的，宽容的；仁慈的", exCn:"宽大的，宽容的；仁慈的" },
+  { word:"democratic", phonetic:"/democratic/", pos:"adj", trans:"民主的；民主政体的；大众的", ex:"adj 民主的；民主政体的；大众的", exCn:"民主的；民主政体的；大众的" },
+  { word:"gratify", phonetic:"/gratify/", pos:"vt", trans:"使高兴，使满意；满足", ex:"vt 使高兴，使满意；满足", exCn:"使高兴，使满意；满足" },
+  { word:"character", phonetic:"/character/", pos:"vt", trans:"刻画; n. 性格；特征；人物，角色", ex:"vt 刻画; n. 性格；特征；人物，角色", exCn:"刻画; n. 性格；特征；人物，角色" },
+  { word:"nucleus", phonetic:"/nucleus/", pos:"n", trans:"原子核；细胞核；核心", ex:"n 原子核；细胞核；核心", exCn:"原子核；细胞核；核心" },
+  { word:"withdraw", phonetic:"/withdraw/", pos:"vt", trans:"收回，抽回；撤回; vi. 撤退；离开；退出", ex:"vt 收回，抽回；撤回; vi. 撤退；离开；退出", exCn:"收回，抽回；撤回; vi. 撤退；离开；退出" },
+  { word:"throughout", phonetic:"/throughout/", pos:"prep", trans:"遍及，遍布；贯穿; adv. 到处；始终", ex:"prep 遍及，遍布；贯穿; adv. 到处；始终", exCn:"遍及，遍布；贯穿; adv. 到处；始终" },
+  { word:"set", phonetic:"/set/", pos:"vt", trans:"放；安装；安置 vi. 落，下沉 adj. 规定的; n. 集，全集；（一）套", ex:"vt 放；安装；安置 vi. 落，下沉 adj. 规定的; n. 集，全集；（一）套", exCn:"放；安装；安置 vi. 落，下沉 adj. 规定的; n. 集，全集；（一）套" },
+  { word:"overestimate", phonetic:"/overestimate/", pos:"v", trans:"对···评价过高；对（···)估计过高; n. 过高的评价；过高的估计", ex:"v 对···评价过高；对（···)估计过高; n. 过高的评价；过高的估计", exCn:"对···评价过高；对（···)估计过高; n. 过高的评价；过高的估计" },
+  { word:"regulate", phonetic:"/regulate/", pos:"vt", trans:"管理，控制；调整，调节；使规则化，使条理化", ex:"vt 管理，控制；调整，调节；使规则化，使条理化", exCn:"管理，控制；调整，调节；使规则化，使条理化" },
+  { word:"regulator", phonetic:"/regulator/", pos:"n", trans:"管理者；调整者；调节器", ex:"n 管理者；调整者；调节器", exCn:"管理者；调整者；调节器" },
+  { word:"timescale", phonetic:"/timescale/", pos:"n", trans:"时间规模，时长", ex:"n 时间规模，时长", exCn:"时间规模，时长" },
+  { word:"demonstrate", phonetic:"/demonstrate/", pos:"v", trans:"示威游行；示范；证明，论证", ex:"v 示威游行；示范；证明，论证", exCn:"示威游行；示范；证明，论证" },
+  { word:"appreciative", phonetic:"/appreciative/", pos:"adj", trans:"欣赏的，赞赏的；感谢的，感激的", ex:"adj 欣赏的，赞赏的；感谢的，感激的", exCn:"欣赏的，赞赏的；感谢的，感激的" },
+  { word:"donation", phonetic:"/donation/", pos:"n", trans:"捐赠；捐款；捐赠物", ex:"n 捐赠；捐款；捐赠物", exCn:"捐赠；捐款；捐赠物" },
+  { word:"irrational", phonetic:"/irrational/", pos:"adj", trans:"无理性的；不合逻辑的；荒谬的", ex:"adj 无理性的；不合逻辑的；荒谬的", exCn:"无理性的；不合逻辑的；荒谬的" },
+  { word:"prohibition", phonetic:"/prohibition/", pos:"n", trans:"禁止；禁令", ex:"n 禁止；禁令", exCn:"禁止；禁令" },
+  { word:"unrecognized", phonetic:"/unrecognized/", pos:"adj", trans:"未被承认的；未被认出的", ex:"adj 未被承认的；未被认出的", exCn:"未被承认的；未被认出的" },
+  { word:"perpetual", phonetic:"/perpetual/", pos:"adj", trans:"永久的，永恒的；长期的", ex:"adj 永久的，永恒的；长期的", exCn:"永久的，永恒的；长期的" },
+  { word:"perplex", phonetic:"/perplex/", pos:"vt", trans:"使困惑，使费解；使复杂化", ex:"vt 使困惑，使费解；使复杂化", exCn:"使困惑，使费解；使复杂化" },
+  { word:"entire", phonetic:"/entire/", pos:"adj", trans:"完整的；全部的；完全的，彻底的", ex:"adj 完整的；全部的；完全的，彻底的", exCn:"完整的；全部的；完全的，彻底的" },
+  { word:"peer", phonetic:"/peer/", pos:"n", trans:"同等的人，同辈人；同事；贵族; v. 凝视，盯着看", ex:"n 同等的人，同辈人；同事；贵族; v. 凝视，盯着看", exCn:"同等的人，同辈人；同事；贵族; v. 凝视，盯着看" },
+  { word:"empirical", phonetic:"/empirical/", pos:"adj", trans:"经验（主义）的；以经验为根据的", ex:"adj 经验（主义）的；以经验为根据的", exCn:"经验（主义）的；以经验为根据的" },
+  { word:"ineffective", phonetic:"/ineffective/", pos:"adj", trans:"无效的，不起作用的；无能的；效率低的", ex:"adj 无效的，不起作用的；无能的；效率低的", exCn:"无效的，不起作用的；无能的；效率低的" },
+  { word:"apology", phonetic:"/apology/", pos:"n", trans:"道歉，认错", ex:"n 道歉，认错", exCn:"道歉，认错" },
+  { word:"envision", phonetic:"/envision/", pos:"vt", trans:"想象，设想；预想", ex:"vt 想象，设想；预想", exCn:"想象，设想；预想" },
+  { word:"guarantee", phonetic:"/guarantee/", pos:"n", trans:"保证（书）；担保物; vt. 保证；担保", ex:"n 保证（书）；担保物; vt. 保证；担保", exCn:"保证（书）；担保物; vt. 保证；担保" },
+  { word:"regard", phonetic:"/regard/", pos:"n./v", trans:"注重，关心；注视，凝视；尊敬，尊重", ex:"n./v 注重，关心；注视，凝视；尊敬，尊重", exCn:"注重，关心；注视，凝视；尊敬，尊重" },
+  { word:"ensure", phonetic:"/ensure/", pos:"vt", trans:"保证，确保；使安全", ex:"vt 保证，确保；使安全", exCn:"保证，确保；使安全" },
+  { word:"gratitude", phonetic:"/gratitude/", pos:"n", trans:"感恩，感谢", ex:"n 感恩，感谢", exCn:"感恩，感谢" },
+  { word:"sacred", phonetic:"/sacred/", pos:"adj", trans:"神圣的；宗教的；值得崇敬的", ex:"adj 神圣的；宗教的；值得崇敬的", exCn:"神圣的；宗教的；值得崇敬的" },
+  { word:"arrest", phonetic:"/arrest/", pos:"vt", trans:"逮捕；阻止；吸引; n. 逮捕；监禁", ex:"vt 逮捕；阻止；吸引; n. 逮捕；监禁", exCn:"逮捕；阻止；吸引; n. 逮捕；监禁" },
+  { word:"promising", phonetic:"/promising/", pos:"adj", trans:"有希望的，有前途的", ex:"adj 有希望的，有前途的", exCn:"有希望的，有前途的" },
+  { word:"advisory", phonetic:"/advisory/", pos:"adj", trans:"顾问的，提供咨询的; n. (天气、疾病、危险等的）公告，警告", ex:"adj 顾问的，提供咨询的; n. (天气、疾病、危险等的）公告，警告", exCn:"顾问的，提供咨询的; n. (天气、疾病、危险等的）公告，警告" },
+  { word:"upset", phonetic:"/upset/", pos:"vt", trans:"弄翻；颠覆；使不安，扰乱; adj. 心烦的，苦恼的; n. 推翻；混乱", ex:"vt 弄翻；颠覆；使不安，扰乱; adj. 心烦的，苦恼的; n. 推翻；混乱", exCn:"弄翻；颠覆；使不安，扰乱; adj. 心烦的，苦恼的; n. 推翻；混乱" },
+  { word:"flexible", phonetic:"/flexible/", pos:"adj", trans:"可弯曲的，易弯曲的；灵活的", ex:"adj 可弯曲的，易弯曲的；灵活的", exCn:"可弯曲的，易弯曲的；灵活的" },
+  { word:"flexibility", phonetic:"/flexibility/", pos:"n", trans:"易曲性，柔韧性；灵活性", ex:"n 易曲性，柔韧性；灵活性", exCn:"易曲性，柔韧性；灵活性" },
+  { word:"overturn", phonetic:"/overturn/", pos:"v", trans:"(使）翻转，（使）倾覆，（使）倒下；颠覆，推翻", ex:"v (使）翻转，（使）倾覆，（使）倒下；颠覆，推翻", exCn:"(使）翻转，（使）倾覆，（使）倒下；颠覆，推翻" },
+  { word:"prescribe", phonetic:"/prescribe/", pos:"v", trans:"指示，规定；开处方，开（药）", ex:"v 指示，规定；开处方，开（药）", exCn:"指示，规定；开处方，开（药）" },
+  { word:"relevant", phonetic:"/relevant/", pos:"adj", trans:"有关的，相应的；中肯的", ex:"adj 有关的，相应的；中肯的", exCn:"有关的，相应的；中肯的" },
+  { word:"deserve", phonetic:"/deserve/", pos:"vt", trans:"应得，应受; vi. 应受赏（罚）", ex:"vt 应得，应受; vi. 应受赏（罚）", exCn:"应得，应受; vi. 应受赏（罚）" },
+  { word:"infect", phonetic:"/infect/", pos:"vt", trans:"(病毒）传染，感染；污染", ex:"vt (病毒）传染，感染；污染", exCn:"(病毒）传染，感染；污染" },
+  { word:"equivalent", phonetic:"/equivalent/", pos:"adj", trans:"相等的；等价的，等值的; n. 相等物；等价物", ex:"adj 相等的；等价的，等值的; n. 相等物；等价物", exCn:"相等的；等价的，等值的; n. 相等物；等价物" },
+  { word:"wrinkle", phonetic:"/wrinkle/", pos:"n", trans:"皱纹; vi. 起皱；皱眉", ex:"n 皱纹; vi. 起皱；皱眉", exCn:"皱纹; vi. 起皱；皱眉" },
+  { word:"inferior", phonetic:"/inferior/", pos:"adj", trans:"较低的，次的；下等的，下级的", ex:"adj 较低的，次的；下等的，下级的", exCn:"较低的，次的；下等的，下级的" },
+  { word:"inevitable", phonetic:"/inevitable/", pos:"adj", trans:"不可避免的，必然（发生）的", ex:"adj 不可避免的，必然（发生）的", exCn:"不可避免的，必然（发生）的" },
+  { word:"prestige", phonetic:"/prestige/", pos:"n", trans:"名望，声望，威信", ex:"n 名望，声望，威信", exCn:"名望，声望，威信" },
+  { word:"ethos", phonetic:"/ethos/", pos:"n", trans:"民族精神，民族特质；社会风气，社会思潮", ex:"n 民族精神，民族特质；社会风气，社会思潮", exCn:"民族精神，民族特质；社会风气，社会思潮" },
+  { word:"outline", phonetic:"/outline/", pos:"vt", trans:"概述；描画···的轮廓; n. 概要；轮廓", ex:"vt 概述；描画···的轮廓; n. 概要；轮廓", exCn:"概述；描画···的轮廓; n. 概要；轮廓" },
+  { word:"representative", phonetic:"/representative/", pos:"adj", trans:"(of)典型的，有代表性的；代议制的; n. 代表，代理人；销售代表", ex:"adj (of)典型的，有代表性的；代议制的; n. 代表，代理人；销售代表", exCn:"(of)典型的，有代表性的；代议制的; n. 代表，代理人；销售代表" },
+  { word:"undercover", phonetic:"/undercover/", pos:"adj", trans:"秘密（从事）的；隐蔽的；卧底的", ex:"adj 秘密（从事）的；隐蔽的；卧底的", exCn:"秘密（从事）的；隐蔽的；卧底的" },
+  { word:"conviction", phonetic:"/conviction/", pos:"n", trans:"坚定的信念；坚信；说服；定罪", ex:"n 坚定的信念；坚信；说服；定罪", exCn:"坚定的信念；坚信；说服；定罪" },
+  { word:"alien", phonetic:"/alien/", pos:"n", trans:"外国人，外侨；外星人; adj. 外国（人）的；相异的", ex:"n 外国人，外侨；外星人; adj. 外国（人）的；相异的", exCn:"外国人，外侨；外星人; adj. 外国（人）的；相异的" },
+  { word:"reluctant", phonetic:"/reluctant/", pos:"adj", trans:"不情愿的；勉强的", ex:"adj 不情愿的；勉强的", exCn:"不情愿的；勉强的" },
+  { word:"allege", phonetic:"/allege/", pos:"vt", trans:"断言，宣称；指控", ex:"vt 断言，宣称；指控", exCn:"断言，宣称；指控" },
+  { word:"alleviate", phonetic:"/alleviate/", pos:"vt", trans:"减轻，缓解", ex:"vt 减轻，缓解", exCn:"减轻，缓解" },
+  { word:"loyal", phonetic:"/loyal/", pos:"adj", trans:"忠诚的，忠心的", ex:"adj 忠诚的，忠心的", exCn:"忠诚的，忠心的" },
+  { word:"track", phonetic:"/track/", pos:"n", trans:"足迹；轨道；小道; v. 跟踪；沿着（道路）走", ex:"n 足迹；轨道；小道; v. 跟踪；沿着（道路）走", exCn:"足迹；轨道；小道; v. 跟踪；沿着（道路）走" },
+  { word:"determine", phonetic:"/determine/", pos:"v", trans:"确定；决定，决心", ex:"v 确定；决定，决心", exCn:"确定；决定，决心" },
+  { word:"devastate", phonetic:"/devastate/", pos:"vt", trans:"使变成废墟；毁坏，破坏；使垮掉；使混乱", ex:"vt 使变成废墟；毁坏，破坏；使垮掉；使混乱", exCn:"使变成废墟；毁坏，破坏；使垮掉；使混乱" },
+  { word:"previous", phonetic:"/previous/", pos:"adj", trans:"先前的，以前的；（to)在···之前", ex:"adj 先前的，以前的；（to)在···之前", exCn:"先前的，以前的；（to)在···之前" },
+  { word:"infinite", phonetic:"/infinite/", pos:"adj", trans:"无限的，无穷的；极度的", ex:"adj 无限的，无穷的；极度的", exCn:"无限的，无穷的；极度的" },
+  { word:"monarch", phonetic:"/monarch/", pos:"n", trans:"君主，帝王；统治者", ex:"n 君主，帝王；统治者", exCn:"君主，帝王；统治者" },
+  { word:"subscription", phonetic:"/subscription/", pos:"n", trans:"会员费；捐助款；订阅费", ex:"n 会员费；捐助款；订阅费", exCn:"会员费；捐助款；订阅费" },
+  { word:"undergo", phonetic:"/undergo/", pos:"vt", trans:"经历；遭受，忍受", ex:"vt 经历；遭受，忍受", exCn:"经历；遭受，忍受" },
+  { word:"primary", phonetic:"/primary/", pos:"adj", trans:"最初的，初级的；首要的，基本的", ex:"adj 最初的，初级的；首要的，基本的", exCn:"最初的，初级的；首要的，基本的" },
+  { word:"diagnosis", phonetic:"/diagnosis/", pos:"n", trans:"(疾病）诊断；诊断结果；诊断书", ex:"n (疾病）诊断；诊断结果；诊断书", exCn:"(疾病）诊断；诊断结果；诊断书" },
+  { word:"initial", phonetic:"/initial/", pos:"adj", trans:"开始的，初步的；最初的; n. 第一步；首创精神；主动权，主动性", ex:"adj 开始的，初步的；最初的; n. 第一步；首创精神；主动权，主动性", exCn:"开始的，初步的；最初的; n. 第一步；首创精神；主动权，主动性" },
+  { word:"initiator", phonetic:"/initiator/", pos:"n", trans:"创始者，发起人，首倡者", ex:"n 创始者，发起人，首倡者", exCn:"创始者，发起人，首倡者" },
+  { word:"motion", phonetic:"/motion/", pos:"n", trans:"运动，移动；动作；手势; vt. 使产生动机，激起; n. 动机，目的", ex:"n 运动，移动；动作；手势; vt. 使产生动机，激起; n. 动机，目的", exCn:"运动，移动；动作；手势; vt. 使产生动机，激起; n. 动机，目的" },
+  { word:"motivate", phonetic:"/motivate/", pos:"vt", trans:"成为···的动机，激励", ex:"vt 成为···的动机，激励", exCn:"成为···的动机，激励" },
+  { word:"clause", phonetic:"/clause/", pos:"n", trans:"(正式文件或法律件的）条款，项目", ex:"n (正式文件或法律件的）条款，项目", exCn:"(正式文件或法律件的）条款，项目" },
+  { word:"annual", phonetic:"/annual/", pos:"adj", trans:"每年的，一年一度的; n. 年刊，年鉴", ex:"adj 每年的，一年一度的; n. 年刊，年鉴", exCn:"每年的，一年一度的; n. 年刊，年鉴" },
+  { word:"repository", phonetic:"/repository/", pos:"n", trans:"贮藏室，仓库；智囊团；知识库", ex:"n 贮藏室，仓库；智囊团；知识库", exCn:"贮藏室，仓库；智囊团；知识库" },
+  { word:"privilege", phonetic:"/privilege/", pos:"n", trans:"特权，特许；优待，恩典; vt. 给予···特权（或优待）", ex:"n 特权，特许；优待，恩典; vt. 给予···特权（或优待）", exCn:"特权，特许；优待，恩典; vt. 给予···特权（或优待）" },
+  { word:"mournful", phonetic:"/mournful/", pos:"adj", trans:"悲恸的，悲哀的；忧伤的", ex:"adj 悲恸的，悲哀的；忧伤的", exCn:"悲恸的，悲哀的；忧伤的" },
+  { word:"format", phonetic:"/format/", pos:"n", trans:"版式；格式; vt. 设计；使格式化", ex:"n 版式；格式; vt. 设计；使格式化", exCn:"版式；格式; vt. 设计；使格式化" },
+  { word:"instrument", phonetic:"/instrument/", pos:"n", trans:"工具；仪器；乐器", ex:"n 工具；仪器；乐器", exCn:"工具；仪器；乐器" },
+  { word:"instrumentally", phonetic:"/instrumentally/", pos:"adv", trans:"有益地，有利地；仪器地；用乐器演奏地", ex:"adv 有益地，有利地；仪器地；用乐器演奏地", exCn:"有益地，有利地；仪器地；用乐器演奏地" },
+  { word:"instrumentalist", phonetic:"/instrumentalist/", pos:"n", trans:"乐器演奏家", ex:"n 乐器演奏家", exCn:"乐器演奏家" },
+  { word:"discernible", phonetic:"/discernible/", pos:"adj", trans:"能够辨别的；可认识的", ex:"adj 能够辨别的；可认识的", exCn:"能够辨别的；可认识的" },
+  { word:"portray", phonetic:"/portray/", pos:"vt", trans:"描写，描绘；扮演，饰演", ex:"vt 描写，描绘；扮演，饰演", exCn:"描写，描绘；扮演，饰演" },
+  { word:"upfront", phonetic:"/upfront/", pos:"adj", trans:"诚实的，正直的，不隐瞒的；预付的", ex:"adj 诚实的，正直的，不隐瞒的；预付的", exCn:"诚实的，正直的，不隐瞒的；预付的" },
+  { word:"exaggerate", phonetic:"/exaggerate/", pos:"v", trans:"夸大，夸张", ex:"v 夸大，夸张", exCn:"夸大，夸张" },
+  { word:"reputation", phonetic:"/reputation/", pos:"n", trans:"名誉，名声", ex:"n 名誉，名声", exCn:"名誉，名声" },
+  { word:"instruct", phonetic:"/instruct/", pos:"vt", trans:"教，教授；指示，命令", ex:"vt 教，教授；指示，命令", exCn:"教，教授；指示，命令" },
+  { word:"clinic", phonetic:"/clinic/", pos:"n", trans:"门诊部，诊所", ex:"n 门诊部，诊所", exCn:"门诊部，诊所" },
+  { word:"resent", phonetic:"/resent/", pos:"vt", trans:"憎恶；愤恨；怨恨", ex:"vt 憎恶；愤恨；怨恨", exCn:"憎恶；愤恨；怨恨" },
+  { word:"integer", phonetic:"/integer/", pos:"n", trans:"整数；整体；完整的事物", ex:"n 整数；整体；完整的事物", exCn:"整数；整体；完整的事物" },
+  { word:"intelligence", phonetic:"/intelligence/", pos:"n", trans:"智力，理解力；情报", ex:"n 智力，理解力；情报", exCn:"智力，理解力；情报" },
+  { word:"deliberation", phonetic:"/deliberation/", pos:"n", trans:"仔细考虑，慎重考量；审议，商议；从容", ex:"n 仔细考虑，慎重考量；审议，商议；从容", exCn:"仔细考虑，慎重考量；审议，商议；从容" },
+  { word:"hypotheses", phonetic:"/hypotheses/", pos:"n", trans:"假设；假说（hypothesis［haɪ'pɒθəsis]的复数）", ex:"n 假设；假说（hypothesis［haɪ'pɒθəsis]的复数）", exCn:"假设；假说（hypothesis［haɪ'pɒθəsis]的复数）" },
+  { word:"discontent", phonetic:"/discontent/", pos:"n./adj", trans:"不满（的），不平（的）", ex:"n./adj 不满（的），不平（的）", exCn:"不满（的），不平（的）" },
+  { word:"ambiguous", phonetic:"/ambiguous/", pos:"adj", trans:"模棱两可的，含糊不清的；引起歧义的", ex:"adj 模棱两可的，含糊不清的；引起歧义的", exCn:"模棱两可的，含糊不清的；引起歧义的" },
+  { word:"frame", phonetic:"/frame/", pos:"n", trans:"框架，构架；骨架; vt. 设计；制定", ex:"n 框架，构架；骨架; vt. 设计；制定", exCn:"框架，构架；骨架; vt. 设计；制定" },
+  { word:"tougher", phonetic:"/tougher/", pos:"adj", trans:"(tough的比较级）艰苦的；粗野的；坚韧的；坚固的", ex:"adj (tough的比较级）艰苦的；粗野的；坚韧的；坚固的", exCn:"(tough的比较级）艰苦的；粗野的；坚韧的；坚固的" },
+  { word:"troupe", phonetic:"/troupe/", pos:"n", trans:"(演员等的）一团，一班；剧团，艺术团; vi. 巡回演出", ex:"n (演员等的）一团，一班；剧团，艺术团; vi. 巡回演出", exCn:"(演员等的）一团，一班；剧团，艺术团; vi. 巡回演出" },
+  { word:"exhaust", phonetic:"/exhaust/", pos:"vt", trans:"抽完，排空；使筋疲力尽; vi. 排气; n. 抽完；排空；排气装置", ex:"vt 抽完，排空；使筋疲力尽; vi. 排气; n. 抽完；排空；排气装置", exCn:"抽完，排空；使筋疲力尽; vi. 排气; n. 抽完；排空；排气装置" },
+  { word:"frequent", phonetic:"/frequent/", pos:"adj", trans:"频繁的，经常的；时常发生的", ex:"adj 频繁的，经常的；时常发生的", exCn:"频繁的，经常的；时常发生的" },
+  { word:"contact", phonetic:"/contact/", pos:"n", trans:"接触，触碰；联系; v. (与···)接触；（与···)联系", ex:"n 接触，触碰；联系; v. (与···)接触；（与···)联系", exCn:"接触，触碰；联系; v. (与···)接触；（与···)联系" },
+  { word:"intervention", phonetic:"/intervention/", pos:"n", trans:"介入；干涉，干预", ex:"n 介入；干涉，干预", exCn:"介入；干涉，干预" },
+  { word:"appeal", phonetic:"/appeal/", pos:"vi", trans:"呼吁，恳求；诉诸，求助; n. 呼吁，请求；吸引力，感染力", ex:"vi 呼吁，恳求；诉诸，求助; n. 呼吁，请求；吸引力，感染力", exCn:"呼吁，恳求；诉诸，求助; n. 呼吁，请求；吸引力，感染力" },
+  { word:"bureau", phonetic:"/bureau/", pos:"n", trans:"局，司，处，社，所", ex:"n 局，司，处，社，所", exCn:"局，司，处，社，所" },
+  { word:"client", phonetic:"/client/", pos:"n", trans:"顾客；当事人，委托人", ex:"n 顾客；当事人，委托人", exCn:"顾客；当事人，委托人" },
+  { word:"retreat", phonetic:"/retreat/", pos:"vi./n", trans:"(被迫）撤退，退却; vt. 使后退", ex:"vi./n (被迫）撤退，退却; vt. 使后退", exCn:"(被迫）撤退，退却; vt. 使后退" },
+  { word:"anticipate", phonetic:"/anticipate/", pos:"vt", trans:"预料，期望；先于···前行动；提前支用（薪金等）", ex:"vt 预料，期望；先于···前行动；提前支用（薪金等）", exCn:"预料，期望；先于···前行动；提前支用（薪金等）" },
+  { word:"extend", phonetic:"/extend/", pos:"v", trans:"延长，延伸；扩大，扩展", ex:"v 延长，延伸；扩大，扩展", exCn:"延长，延伸；扩大，扩展" },
+  { word:"extension", phonetic:"/extension/", pos:"n", trans:"伸展，延长；扩大，扩展", ex:"n 伸展，延长；扩大，扩展", exCn:"伸展，延长；扩大，扩展" },
+  { word:"engagement", phonetic:"/engagement/", pos:"n", trans:"婚约，订婚期；约定，契约；战斗，交战", ex:"n 婚约，订婚期；约定，契约；战斗，交战", exCn:"婚约，订婚期；约定，契约；战斗，交战" },
+  { word:"expedite", phonetic:"/expedite/", pos:"vt", trans:"使加快完成；促进，加快发展", ex:"vt 使加快完成；促进，加快发展", exCn:"使加快完成；促进，加快发展" },
+  { word:"frustrate", phonetic:"/frustrate/", pos:"vt", trans:"挫败，使受挫折；使沮丧，使灰心", ex:"vt 挫败，使受挫折；使沮丧，使灰心", exCn:"挫败，使受挫折；使沮丧，使灰心" },
+  { word:"traceable", phonetic:"/traceable/", pos:"adj", trans:"可归因于··的；可追踪的", ex:"adj 可归因于··的；可追踪的", exCn:"可归因于··的；可追踪的" },
+  { word:"display", phonetic:"/display/", pos:"vt", trans:"陈列，展出；显示，显露; n. 陈列（品），展览（品）", ex:"vt 陈列，展出；显示，显露; n. 陈列（品），展览（品）", exCn:"陈列，展出；显示，显露; n. 陈列（品），展览（品）" },
+  { word:"diminish", phonetic:"/diminish/", pos:"v", trans:"缩小；减少，递减", ex:"v 缩小；减少，递减", exCn:"缩小；减少，递减" },
+  { word:"appreciate", phonetic:"/appreciate/", pos:"vt", trans:"欣赏，赏识；感谢，感激；体会，察知", ex:"vt 欣赏，赏识；感谢，感激；体会，察知", exCn:"欣赏，赏识；感谢，感激；体会，察知" },
+  { word:"plausible", phonetic:"/plausible/", pos:"adj", trans:"似乎有道理的；似乎可能的；似乎真实的", ex:"adj 似乎有道理的；似乎可能的；似乎真实的", exCn:"似乎有道理的；似乎可能的；似乎真实的" },
+  { word:"dispute", phonetic:"/dispute/", pos:"v./n", trans:"争论，争执", ex:"v./n 争论，争执", exCn:"争论，争执" },
+  { word:"revenue", phonetic:"/revenue/", pos:"n", trans:"税收收入；财政收入；收益", ex:"n 税收收入；财政收入；收益", exCn:"税收收入；财政收入；收益" },
+  { word:"extreme", phonetic:"/extreme/", pos:"adj", trans:"末端的，尽头的；极端的; n. 末端；极端", ex:"adj 末端的，尽头的；极端的; n. 末端；极端", exCn:"末端的，尽头的；极端的; n. 末端；极端" },
+  { word:"exploit", phonetic:"/exploit/", pos:"vt", trans:"开发；开采；利用；剥削; n. 功绩，伟业", ex:"vt 开发；开采；利用；剥削; n. 功绩，伟业", exCn:"开发；开采；利用；剥削; n. 功绩，伟业" },
+  { word:"prosecute", phonetic:"/prosecute/", pos:"v", trans:"起诉，控告；指控", ex:"v 起诉，控告；指控", exCn:"起诉，控告；指控" },
+  { word:"approximate", phonetic:"/approximate/", pos:"v", trans:"接近；近似; adj. 接近的；近似的，大约的", ex:"v 接近；近似; adj. 接近的；近似的，大约的", exCn:"接近；近似; adj. 接近的；近似的，大约的" },
+  { word:"command", phonetic:"/command/", pos:"v./n", trans:"命令，指挥；掌握，控制", ex:"v./n 命令，指挥；掌握，控制", exCn:"命令，指挥；掌握，控制" },
+  { word:"inventory", phonetic:"/inventory/", pos:"n", trans:"存货清单；存货；详细目录", ex:"n 存货清单；存货；详细目录", exCn:"存货清单；存货；详细目录" },
+  { word:"commend", phonetic:"/commend/", pos:"vt", trans:"推荐；把···委托（给）；称赞，赞赏; vi. 表扬，称赞", ex:"vt 推荐；把···委托（给）；称赞，赞赏; vi. 表扬，称赞", exCn:"推荐；把···委托（给）；称赞，赞赏; vi. 表扬，称赞" },
+  { word:"concrete", phonetic:"/concrete/", pos:"adj", trans:"实在的，具体的；有形的; vt. 用混凝土修筑; vi. 凝结; n. 混凝土", ex:"adj 实在的，具体的；有形的; vt. 用混凝土修筑; vi. 凝结; n. 混凝土", exCn:"实在的，具体的；有形的; vt. 用混凝土修筑; vi. 凝结; n. 混凝土" },
+  { word:"archive", phonetic:"/archive/", pos:"vt", trans:"存档; n. 档案文件；档案馆", ex:"vt 存档; n. 档案文件；档案馆", exCn:"存档; n. 档案文件；档案馆" },
+  { word:"external", phonetic:"/external/", pos:"adj", trans:"外面的，外部的；表面的", ex:"adj 外面的，外部的；表面的", exCn:"外面的，外部的；表面的" },
+  { word:"condemn", phonetic:"/condemn/", pos:"vt", trans:"谴责；宣判···有罪", ex:"vt 谴责；宣判···有罪", exCn:"谴责；宣判···有罪" },
+  { word:"possession", phonetic:"/possession/", pos:"n", trans:"拥有，占有；所有物，财产；领地", ex:"n 拥有，占有；所有物，财产；领地", exCn:"拥有，占有；所有物，财产；领地" },
+  { word:"terminology", phonetic:"/terminology/", pos:"n", trans:"学科术语；措辞，专业用词", ex:"n 学科术语；措辞，专业用词", exCn:"学科术语；措辞，专业用词" },
+  { word:"commitment", phonetic:"/commitment/", pos:"n", trans:"承诺，保证；承担的义务；献身", ex:"n 承诺，保证；承担的义务；献身", exCn:"承诺，保证；承担的义务；献身" },
+  { word:"sovereign", phonetic:"/sovereign/", pos:"n", trans:"君主，元首；最高统治者; adj. 至高无上的；拥有主权的", ex:"n 君主，元首；最高统治者; adj. 至高无上的；拥有主权的", exCn:"君主，元首；最高统治者; adj. 至高无上的；拥有主权的" },
+  { word:"irregular", phonetic:"/irregular/", pos:"adj", trans:"不规则的，不规律的；不对称的；不正规的", ex:"adj 不规则的，不规律的；不对称的；不正规的", exCn:"不规则的，不规律的；不对称的；不正规的" },
+  { word:"disrupt", phonetic:"/disrupt/", pos:"vt", trans:"使分裂，使瓦解；使混乱；使中断; adj. 破裂的；中断的；混乱的", ex:"vt 使分裂，使瓦解；使混乱；使中断; adj. 破裂的；中断的；混乱的", exCn:"使分裂，使瓦解；使混乱；使中断; adj. 破裂的；中断的；混乱的" },
+  { word:"domestic", phonetic:"/domestic/", pos:"adj", trans:"家里的；国内的；驯养的", ex:"adj 家里的；国内的；驯养的", exCn:"家里的；国内的；驯养的" },
+  { word:"companion", phonetic:"/companion/", pos:"n", trans:"同伴，伙伴；共事者", ex:"n 同伴，伙伴；共事者", exCn:"同伴，伙伴；共事者" },
+  { word:"arrogant", phonetic:"/arrogant/", pos:"adj", trans:"傲慢的；自大的，自负的", ex:"adj 傲慢的；自大的，自负的", exCn:"傲慢的；自大的，自负的" },
+  { word:"dose", phonetic:"/dose/", pos:"n", trans:"(药物等的）一剂，一服；剂量; v. (按剂量给…）服药", ex:"n (药物等的）一剂，一服；剂量; v. (按剂量给…）服药", exCn:"(药物等的）一剂，一服；剂量; v. (按剂量给…）服药" },
+  { word:"articulate", phonetic:"/articulate/", pos:"v", trans:"清晰地表达，清晰地发（音）；用关节咬合; adj. 发音清晰的；口才好的；关节咬合的", ex:"v 清晰地表达，清晰地发（音）；用关节咬合; adj. 发音清晰的；口才好的；关节咬合的", exCn:"清晰地表达，清晰地发（音）；用关节咬合; adj. 发音清晰的；口才好的；关节咬合的" },
+  { word:"portrait", phonetic:"/portrait/", pos:"n", trans:"描绘，描画；肖像，画像", ex:"n 描绘，描画；肖像，画像", exCn:"描绘，描画；肖像，画像" },
+  { word:"compassionate", phonetic:"/compassionate/", pos:"vt", trans:"同情；怜悯; adj. 有同情心的；怜悯的", ex:"vt 同情；怜悯; adj. 有同情心的；怜悯的", exCn:"同情；怜悯; adj. 有同情心的；怜悯的" },
+  { word:"comply", phonetic:"/comply/", pos:"vi", trans:"照做，顺从，遵守", ex:"vi 照做，顺从，遵守", exCn:"照做，顺从，遵守" },
+  { word:"conditional", phonetic:"/conditional/", pos:"adj", trans:"有条件的，有前提的；附条件的", ex:"adj 有条件的，有前提的；附条件的", exCn:"有条件的，有前提的；附条件的" },
+  { word:"democracy", phonetic:"/democracy/", pos:"n", trans:"民主；民主制；民主国家", ex:"n 民主；民主制；民主国家", exCn:"民主；民主制；民主国家" },
+  { word:"speculate", phonetic:"/speculate/", pos:"vi", trans:"思索，沉思；推测；投机; vt. 推测；在（风险企业）中投入（资金）", ex:"vi 思索，沉思；推测；投机; vt. 推测；在（风险企业）中投入（资金）", exCn:"思索，沉思；推测；投机; vt. 推测；在（风险企业）中投入（资金）" },
+  { word:"lingual", phonetic:"/lingual/", pos:"adj", trans:"语言的；舌（音）的", ex:"adj 语言的；舌（音）的", exCn:"语言的；舌（音）的" },
+  { word:"phenomenon", phonetic:"/phenomenon/", pos:"n", trans:"现象", ex:"n 现象", exCn:"现象" },
+  { word:"assert", phonetic:"/assert/", pos:"vt", trans:"断言，宣称；坚决主张（权利等）", ex:"vt 断言，宣称；坚决主张（权利等）", exCn:"断言，宣称；坚决主张（权利等）" },
+  { word:"component", phonetic:"/component/", pos:"adj", trans:"组成的，合成的; n. 组成部分；成分；元件", ex:"adj 组成的，合成的; n. 组成部分；成分；元件", exCn:"组成的，合成的; n. 组成部分；成分；元件" },
+  { word:"concentrate", phonetic:"/concentrate/", pos:"v", trans:"集中；聚集；浓缩；（on) 全神贯注", ex:"v 集中；聚集；浓缩；（on) 全神贯注", exCn:"集中；聚集；浓缩；（on) 全神贯注" },
+  { word:"compromise", phonetic:"/compromise/", pos:"v./n", trans:"妥协，让步；连累，危及", ex:"v./n 妥协，让步；连累，危及", exCn:"妥协，让步；连累，危及" },
+  { word:"potential", phonetic:"/potential/", pos:"adj", trans:"潜在的，可能的; n. 潜力，潜能；可能性", ex:"adj 潜在的，可能的; n. 潜力，潜能；可能性", exCn:"潜在的，可能的; n. 潜力，潜能；可能性" },
+  { word:"associate", phonetic:"/associate/", pos:"v", trans:"(使）联合，（使）结合；（使）有联系", ex:"v (使）联合，（使）结合；（使）有联系", exCn:"(使）联合，（使）结合；（使）有联系" },
+  { word:"assume", phonetic:"/assume/", pos:"vt", trans:"承担；采取；认为；假定，设想", ex:"vt 承担；采取；认为；假定，设想", exCn:"承担；采取；认为；假定，设想" },
+  { word:"concession", phonetic:"/concession/", pos:"n", trans:"让步，妥协；给予；特许（权）", ex:"n 让步，妥协；给予；特许（权）", exCn:"让步，妥协；给予；特许（权）" },
+  { word:"conclude", phonetic:"/conclude/", pos:"v", trans:"结束，终止；推断出，得出结论", ex:"v 结束，终止；推断出，得出结论", exCn:"结束，终止；推断出，得出结论" },
+  { word:"rough", phonetic:"/rough/", pos:"adj", trans:"未加工的，天然的；粗糙的；粗野的", ex:"adj 未加工的，天然的；粗糙的；粗野的", exCn:"未加工的，天然的；粗糙的；粗野的" },
+  { word:"duplicate", phonetic:"/duplicate/", pos:"v", trans:"复制；复写; n. 复制品 adj. 复制的", ex:"v 复制；复写; n. 复制品 adj. 复制的", exCn:"复制；复写; n. 复制品 adj. 复制的" },
+  { word:"dirt-cheap", phonetic:"/dirt-cheap/", pos:"adj", trans:"毫无价值的；非常便宜的; adv. 非常便宜地", ex:"adj 毫无价值的；非常便宜的; adv. 非常便宜地", exCn:"毫无价值的；非常便宜的; adv. 非常便宜地" },
+  { word:"atmosphere", phonetic:"/atmosphere/", pos:"n", trans:"大气层；（特定场所的）气氛", ex:"n 大气层；（特定场所的）气氛", exCn:"大气层；（特定场所的）气氛" },
+  { word:"confirm", phonetic:"/confirm/", pos:"v", trans:"证实；确定，确认；批准", ex:"v 证实；确定，确认；批准", exCn:"证实；确定，确认；批准" },
+  { word:"tribute", phonetic:"/tribute/", pos:"n", trans:"贡品；颂词，称赞", ex:"n 贡品；颂词，称赞", exCn:"贡品；颂词，称赞" },
+  { word:"preliminary", phonetic:"/preliminary/", pos:"adj", trans:"预备的，初步的", ex:"adj 预备的，初步的", exCn:"预备的，初步的" },
+  { word:"conform", phonetic:"/conform/", pos:"v", trans:"(使）符合，（使）相一致；服从，遵从；顺应", ex:"v (使）符合，（使）相一致；服从，遵从；顺应", exCn:"(使）符合，（使）相一致；服从，遵从；顺应" },
+  { word:"preoccupy", phonetic:"/preoccupy/", pos:"vt", trans:"抢先占据，抢先占有；使···盘踞心头；使全神贯注", ex:"vt 抢先占据，抢先占有；使···盘踞心头；使全神贯注", exCn:"抢先占据，抢先占有；使···盘踞心头；使全神贯注" },
+  { word:"entitle", phonetic:"/entitle/", pos:"vt", trans:"给予···权利，赋予···资格；给···题名，命名", ex:"vt 给予···权利，赋予···资格；给···题名，命名", exCn:"给予···权利，赋予···资格；给···题名，命名" },
+  { word:"mortgage", phonetic:"/mortgage/", pos:"n", trans:"房屋抵押贷款; vt. 抵押（房屋、土地等）借款", ex:"n 房屋抵押贷款; vt. 抵押（房屋、土地等）借款", exCn:"房屋抵押贷款; vt. 抵押（房屋、土地等）借款" },
+  { word:"authentic", phonetic:"/authentic/", pos:"adj", trans:"真正的，真实的；可靠的，可信的", ex:"adj 真正的，真实的；可靠的，可信的", exCn:"真正的，真实的；可靠的，可信的" },
+  { word:"statute", phonetic:"/statute/", pos:"n", trans:"法令，法规；章程，条例", ex:"n 法令，法规；章程，条例", exCn:"法令，法规；章程，条例" },
+  { word:"autobiography", phonetic:"/autobiography/", pos:"n", trans:"自传；自传文学", ex:"n 自传；自传文学", exCn:"自传；自传文学" },
+  { word:"consolidate", phonetic:"/consolidate/", pos:"v", trans:"合并；（使）变坚固；巩固，加强", ex:"v 合并；（使）变坚固；巩固，加强", exCn:"合并；（使）变坚固；巩固，加强" },
+  { word:"humble", phonetic:"/humble/", pos:"adj", trans:"谦卑的，谦逊的；地位低下的", ex:"adj 谦卑的，谦逊的；地位低下的", exCn:"谦卑的，谦逊的；地位低下的" },
+  { word:"constant", phonetic:"/constant/", pos:"adj", trans:"固定的，不变的；持续的，永恒的", ex:"adj 固定的，不变的；持续的，永恒的", exCn:"固定的，不变的；持续的，永恒的" },
+  { word:"stiff", phonetic:"/stiff/", pos:"adj", trans:"僵直的，硬的；拘谨的; n. 僵尸", ex:"adj 僵直的，硬的；拘谨的; n. 僵尸", exCn:"僵直的，硬的；拘谨的; n. 僵尸" },
+  { word:"collaborate", phonetic:"/collaborate/", pos:"vi", trans:"共同协作，合作", ex:"vi 共同协作，合作", exCn:"共同协作，合作" },
+  { word:"collaboratively", phonetic:"/collaboratively/", pos:"adv", trans:"合作地", ex:"adv 合作地", exCn:"合作地" },
+  { word:"exquisitely", phonetic:"/exquisitely/", pos:"adv", trans:"精美地，精致地；剧烈地，极度地", ex:"adv 精美地，精致地；剧烈地，极度地", exCn:"精美地，精致地；剧烈地，极度地" },
+  { word:"predecessor", phonetic:"/predecessor/", pos:"n", trans:"前任，前辈；前身", ex:"n 前任，前辈；前身", exCn:"前任，前辈；前身" },
+  { word:"connotation", phonetic:"/connotation/", pos:"n", trans:"含义，内涵；言外之意，暗示", ex:"n 含义，内涵；言外之意，暗示", exCn:"含义，内涵；言外之意，暗示" },
+  { word:"conscience", phonetic:"/conscience/", pos:"n", trans:"良心，良知；道德心", ex:"n 良心，良知；道德心", exCn:"良心，良知；道德心" },
+  { word:"navigate", phonetic:"/navigate/", pos:"v", trans:"奔波，行动；航行；驾驶", ex:"v 奔波，行动；航行；驾驶", exCn:"奔波，行动；航行；驾驶" },
+  { word:"regime", phonetic:"/regime/", pos:"n", trans:"政权，政体；管理体制", ex:"n 政权，政体；管理体制", exCn:"政权，政体；管理体制" },
+  { word:"eager", phonetic:"/eager/", pos:"adj", trans:"渴望的，热切的", ex:"adj 渴望的，热切的", exCn:"渴望的，热切的" },
+  { word:"target", phonetic:"/target/", pos:"n", trans:"目标；对象；靶子; vt. 瞄准", ex:"n 目标；对象；靶子; vt. 瞄准", exCn:"目标；对象；靶子; vt. 瞄准" },
+  { word:"unbiased", phonetic:"/unbiased/", pos:"adj", trans:"公正的，无偏见的", ex:"adj 公正的，无偏见的", exCn:"公正的，无偏见的" },
+  { word:"vaccine", phonetic:"/vaccine/", pos:"n", trans:"牛痘苗；疫苗; adj. 牛痘的；疫苗的", ex:"n 牛痘苗；疫苗; adj. 牛痘的；疫苗的", exCn:"牛痘苗；疫苗; adj. 牛痘的；疫苗的" },
+  { word:"judge", phonetic:"/judge/", pos:"n", trans:"法官，审判员；裁判员; v. 裁决，评定；审判", ex:"n 法官，审判员；裁判员; v. 裁决，评定；审判", exCn:"法官，审判员；裁判员; v. 裁决，评定；审判" },
+  { word:"ideal", phonetic:"/ideal/", pos:"adj", trans:"理想的；观念的; n. 理想；典范", ex:"adj 理想的；观念的; n. 理想；典范", exCn:"理想的；观念的; n. 理想；典范" },
+  { word:"idealize", phonetic:"/idealize/", pos:"vt", trans:"使理想化；理想化地描述（或反应）", ex:"vt 使理想化；理想化地描述（或反应）", exCn:"使理想化；理想化地描述（或反应）" },
+  { word:"idealist", phonetic:"/idealist/", pos:"n", trans:"理想主义者，空想家；唯心论者", ex:"n 理想主义者，空想家；唯心论者", exCn:"理想主义者，空想家；唯心论者" },
+  { word:"tactic(s)", phonetic:"/tactic(s)/", pos:"n", trans:"战术；策略", ex:"n 战术；策略", exCn:"战术；策略" },
+  { word:"identify", phonetic:"/identify/", pos:"vt", trans:"确认，鉴定，识别；认出", ex:"vt 确认，鉴定，识别；认出", exCn:"确认，鉴定，识别；认出" },
+  { word:"propose", phonetic:"/propose/", pos:"v", trans:"提议，建议；提名，推荐；求婚", ex:"v 提议，建议；提名，推荐；求婚", exCn:"提议，建议；提名，推荐；求婚" },
+  { word:"vague", phonetic:"/vague/", pos:"adj", trans:"不确定的，游移的；模糊的，含糊不清的；暧昧的", ex:"adj 不确定的，游移的；模糊的，含糊不清的；暧昧的", exCn:"不确定的，游移的；模糊的，含糊不清的；暧昧的" },
+  { word:"account", phonetic:"/account/", pos:"n", trans:"账目，账户；解释，说明；描述; vi. 报账；解释，说明原因", ex:"n 账目，账户；解释，说明；描述; vi. 报账；解释，说明原因", exCn:"账目，账户；解释，说明；描述; vi. 报账；解释，说明原因" },
+  { word:"accounting", phonetic:"/accounting/", pos:"n", trans:"会计（学）", ex:"n 会计（学）", exCn:"会计（学）" },
+  { word:"accountability", phonetic:"/accountability/", pos:"n", trans:"负有责任；负有义务；可说明性", ex:"n 负有责任；负有义务；可说明性", exCn:"负有责任；负有义务；可说明性" },
+  { word:"garment", phonetic:"/garment/", pos:"n", trans:"衣服，服装，衣着", ex:"n 衣服，服装，衣着", exCn:"衣服，服装，衣着" },
+  { word:"magic", phonetic:"/magic/", pos:"n", trans:"魔法；魔术；魔力; adj. (=magical['mædʒɪkəl]) 魔术的；有魔力的，不可思议的", ex:"n 魔法；魔术；魔力; adj. (=magical['mædʒɪkəl]) 魔术的；有魔力的，不可思议的", exCn:"魔法；魔术；魔力; adj. (=magical['mædʒɪkəl]) 魔术的；有魔力的，不可思议的" },
+  { word:"contest", phonetic:"/contest/", pos:"n", trans:"竞争，比赛；争论，争辩; v. 竞争，比赛；争论，争辩", ex:"n 竞争，比赛；争论，争辩; v. 竞争，比赛；争论，争辩", exCn:"竞争，比赛；争论，争辩; v. 竞争，比赛；争论，争辩" },
+  { word:"obsess", phonetic:"/obsess/", pos:"vt", trans:"迷住，使着迷；使困扰", ex:"vt 迷住，使着迷；使困扰", exCn:"迷住，使着迷；使困扰" },
+  { word:"protein", phonetic:"/protein/", pos:"n", trans:"蛋白质", ex:"n 蛋白质", exCn:"蛋白质" },
+  { word:"straight", phonetic:"/straight/", pos:"adj./adv", trans:"笔直的（地），挺直的（地）；正直的（地），坦率的（地）；直接的（地）", ex:"adj./adv 笔直的（地），挺直的（地）；正直的（地），坦率的（地）；直接的（地）", exCn:"笔直的（地），挺直的（地）；正直的（地），坦率的（地）；直接的（地）" },
+  { word:"undesirable", phonetic:"/undesirable/", pos:"adj", trans:"不需要的；不受欢迎的，讨厌的", ex:"adj 不需要的；不受欢迎的，讨厌的", exCn:"不需要的；不受欢迎的，讨厌的" },
+  { word:"allegiance", phonetic:"/allegiance/", pos:"n", trans:"忠诚；效忠，拥护", ex:"n 忠诚；效忠，拥护", exCn:"忠诚；效忠，拥护" },
+  { word:"immigrant", phonetic:"/immigrant/", pos:"n", trans:"(自外国移入的）移民; adj. 移民的；自外国移入的", ex:"n (自外国移入的）移民; adj. 移民的；自外国移入的", exCn:"(自外国移入的）移民; adj. 移民的；自外国移入的" },
+  { word:"automatic", phonetic:"/automatic/", pos:"adj", trans:"自动（化）的；无意识的；不假思索的", ex:"adj 自动（化）的；无意识的；不假思索的", exCn:"自动（化）的；无意识的；不假思索的" },
+  { word:"entrepreneur", phonetic:"/entrepreneur/", pos:"n", trans:"企业家", ex:"n 企业家", exCn:"企业家" },
+  { word:"abide", phonetic:"/abide/", pos:"v", trans:"容忍，忍受；（by)遵守，坚持", ex:"v 容忍，忍受；（by)遵守，坚持", exCn:"容忍，忍受；（by)遵守，坚持" },
+  { word:"transition", phonetic:"/transition/", pos:"n", trans:"转变，变革；过渡；变迁", ex:"n 转变，变革；过渡；变迁", exCn:"转变，变革；过渡；变迁" },
+  { word:"obstacle", phonetic:"/obstacle/", pos:"n", trans:"障碍（物）；妨碍，阻碍", ex:"n 障碍（物）；妨碍，阻碍", exCn:"障碍（物）；妨碍，阻碍" },
+  { word:"protect", phonetic:"/protect/", pos:"vt", trans:"保护，防护", ex:"vt 保护，防护", exCn:"保护，防护" },
+  { word:"protector", phonetic:"/protector/", pos:"n", trans:"保护者，防御者", ex:"n 保护者，防御者", exCn:"保护者，防御者" },
+  { word:"straightforward", phonetic:"/straightforward/", pos:"adj./adv", trans:"一直向前的（地），径直的（地）；", ex:"adj./adv 一直向前的（地），径直的（地）；", exCn:"一直向前的（地），径直的（地）；" },
+  { word:"unattractive", phonetic:"/unattractive/", pos:"adj", trans:"无魅力的，不美的；枯燥乏味的", ex:"adj 无魅力的，不美的；枯燥乏味的", exCn:"无魅力的，不美的；枯燥乏味的" },
+  { word:"valid", phonetic:"/valid/", pos:"adj", trans:"有效的；令人信服的，有根据的", ex:"adj 有效的；令人信服的，有根据的", exCn:"有效的；令人信服的，有根据的" },
+  { word:"lame", phonetic:"/lame/", pos:"adj", trans:"跛的，瘸的；（辩解、论据等）无说服力的，站不住脚的", ex:"adj 跛的，瘸的；（辩解、论据等）无说服力的，站不住脚的", exCn:"跛的，瘸的；（辩解、论据等）无说服力的，站不住脚的" },
+  { word:"eligible", phonetic:"/eligible/", pos:"adj", trans:"有资格的，符合条件的；（婚姻等）合意的，相配的", ex:"adj 有资格的，符合条件的；（婚姻等）合意的，相配的", exCn:"有资格的，符合条件的；（婚姻等）合意的，相配的" },
+  { word:"strain", phonetic:"/strain/", pos:"v", trans:"尽力拉，拉紧; n. 拉紧；（身心的）紧张状态", ex:"v 尽力拉，拉紧; n. 拉紧；（身心的）紧张状态", exCn:"尽力拉，拉紧; n. 拉紧；（身心的）紧张状态" },
+  { word:"contrary", phonetic:"/contrary/", pos:"n./adj", trans:"相反（的），矛盾（的）", ex:"n./adj 相反（的），矛盾（的）", exCn:"相反（的），矛盾（的）" },
+  { word:"obtain", phonetic:"/obtain/", pos:"v", trans:"获得，得到", ex:"v 获得，得到", exCn:"获得，得到" },
+  { word:"machine", phonetic:"/machine/", pos:"n", trans:"机器，机械", ex:"n 机器，机械", exCn:"机器，机械" },
+  { word:"mechanism", phonetic:"/mechanism/", pos:"n", trans:"机械装置；机构；机制", ex:"n 机械装置；机构；机制", exCn:"机械装置；机构；机制" },
+  { word:"vanish", phonetic:"/vanish/", pos:"vi", trans:"消失，不见；消逝，灭绝", ex:"vi 消失，不见；消逝，灭绝", exCn:"消失，不见；消逝，灭绝" },
+  { word:"contrast", phonetic:"/contrast/", pos:"n", trans:"对比，对照; v. (使）对比，（使）对照", ex:"n 对比，对照; v. (使）对比，（使）对照", exCn:"对比，对照; v. (使）对比，（使）对照" },
+  { word:"illiquid", phonetic:"/illiquid/", pos:"adj", trans:"流动性不足的；缺少现金的，无流动资金的", ex:"adj 流动性不足的；缺少现金的，无流动资金的", exCn:"流动性不足的；缺少现金的，无流动资金的" },
+  { word:"obvious", phonetic:"/obvious/", pos:"adj", trans:"明显的，清楚的，显而易见的", ex:"adj 明显的，清楚的，显而易见的", exCn:"明显的，清楚的，显而易见的" },
+  { word:"provocation", phonetic:"/provocation/", pos:"n", trans:"挑衅，激怒；挑衅行为", ex:"n 挑衅，激怒；挑衅行为", exCn:"挑衅，激怒；挑衅行为" },
+  { word:"provoke", phonetic:"/provoke/", pos:"vt", trans:"对··挑衅，煽动；激怒", ex:"vt 对··挑衅，煽动；激怒", exCn:"对··挑衅，煽动；激怒" },
+  { word:"vary", phonetic:"/vary/", pos:"v", trans:"改变，变化；（使）多样化; n. 变量", ex:"v 改变，变化；（使）多样化; n. 变量", exCn:"改变，变化；（使）多样化; n. 变量" },
+  { word:"variation", phonetic:"/variation/", pos:"n", trans:"变化，变动；变异", ex:"n 变化，变动；变异", exCn:"变化，变动；变异" },
+  { word:"variety", phonetic:"/variety/", pos:"n", trans:"变种；种类，品种；多样化", ex:"n 变种；种类，品种；多样化", exCn:"变种；种类，品种；多样化" },
+  { word:"absorb", phonetic:"/absorb/", pos:"vt", trans:"吸收；吸引（注意力等）", ex:"vt 吸收；吸引（注意力等）", exCn:"吸收；吸引（注意力等）" },
+  { word:"efficient", phonetic:"/efficient/", pos:"adj", trans:"有效率的，效率高的", ex:"adj 有效率的，效率高的", exCn:"有效率的，效率高的" },
+  { word:"elevate", phonetic:"/elevate/", pos:"vt", trans:"举起；提拔，提升", ex:"vt 举起；提拔，提升", exCn:"举起；提拔，提升" },
+  { word:"prudent", phonetic:"/prudent/", pos:"adj", trans:"谨慎的，小心的；精明的", ex:"adj 谨慎的，小心的；精明的", exCn:"谨慎的，小心的；精明的" },
+  { word:"bureaucratic", phonetic:"/bureaucratic/", pos:"adj", trans:"官僚主义的，官僚作风的", ex:"adj 官僚主义的，官僚作风的", exCn:"官僚主义的，官僚作风的" },
+  { word:"innovator", phonetic:"/innovator/", pos:"n", trans:"创新者；改革者", ex:"n 创新者；改革者", exCn:"创新者；改革者" },
+  { word:"intrusion", phonetic:"/intrusion/", pos:"n", trans:"侵入，侵扰；干扰，影响", ex:"n 侵入，侵扰；干扰，影响", exCn:"侵入，侵扰；干扰，影响" },
+  { word:"gene", phonetic:"/gene/", pos:"n", trans:"【生】基因", ex:"n 【生】基因", exCn:"【生】基因" },
+  { word:"genetically", phonetic:"/genetically/", pos:"adv", trans:"从遗传（基因）方面", ex:"adv 从遗传（基因）方面", exCn:"从遗传（基因）方面" },
+  { word:"genetics", phonetic:"/genetics/", pos:"n", trans:"遗传学", ex:"n 遗传学", exCn:"遗传学" },
+  { word:"illusion", phonetic:"/illusion/", pos:"n", trans:"错觉，幻觉；幻想", ex:"n 错觉，幻觉；幻想", exCn:"错觉，幻觉；幻想" },
+  { word:"facile", phonetic:"/facile/", pos:"adj", trans:"容易做的，易做到的；熟练的，灵巧的", ex:"adj 容易做的，易做到的；熟练的，灵巧的", exCn:"容易做的，易做到的；熟练的，灵巧的" },
+  { word:"facilitate", phonetic:"/facilitate/", pos:"vt", trans:"使变得（更）容易；使便利", ex:"vt 使变得（更）容易；使便利", exCn:"使变得（更）容易；使便利" },
+  { word:"habitat", phonetic:"/habitat/", pos:"n", trans:"(动物的）栖息地；（植物的）产地", ex:"n (动物的）栖息地；（植物的）产地", exCn:"(动物的）栖息地；（植物的）产地" },
+  { word:"margin", phonetic:"/margin/", pos:"n", trans:"页边空白；幅度", ex:"n 页边空白；幅度", exCn:"页边空白；幅度" },
+  { word:"occur", phonetic:"/occur/", pos:"vi", trans:"发生；出现；被想起", ex:"vi 发生；出现；被想起", exCn:"发生；出现；被想起" },
+  { word:"random", phonetic:"/random/", pos:"adj", trans:"胡乱的，随意的；随机的; n. 随意；随机", ex:"adj 胡乱的，随意的；随机的; n. 随意；随机", exCn:"胡乱的，随意的；随机的; n. 随意；随机" },
+  { word:"vast", phonetic:"/vast/", pos:"adj", trans:"大量的，巨额的；巨大的，辽阔的", ex:"adj 大量的，巨额的；巨大的，辽阔的", exCn:"大量的，巨额的；巨大的，辽阔的" },
+  { word:"handle", phonetic:"/handle/", pos:"n", trans:"柄，把手; vt. 触，摸；拿；操作，处理", ex:"n 柄，把手; vt. 触，摸；拿；操作，处理", exCn:"柄，把手; vt. 触，摸；拿；操作，处理" },
+  { word:"panel", phonetic:"/panel/", pos:"n", trans:"面板；控制板，仪表盘；座谈小组，专门小组", ex:"n 面板；控制板，仪表盘；座谈小组，专门小组", exCn:"面板；控制板，仪表盘；座谈小组，专门小组" },
+  { word:"psychology", phonetic:"/psychology/", pos:"n", trans:"心理学；心理状态", ex:"n 心理学；心理状态", exCn:"心理学；心理状态" },
+  { word:"psychologically", phonetic:"/psychologically/", pos:"adv", trans:"心理上地；心理学地", ex:"adv 心理上地；心理学地", exCn:"心理上地；心理学地" },
+  { word:"psychologist", phonetic:"/psychologist/", pos:"n", trans:"心理学家", ex:"n 心理学家", exCn:"心理学家" },
+  { word:"neglect", phonetic:"/neglect/", pos:"vt./n", trans:"忽视，忽略；疏忽", ex:"vt./n 忽视，忽略；疏忽", exCn:"忽视，忽略；疏忽" },
+  { word:"bargain", phonetic:"/bargain/", pos:"n", trans:"交易，买卖；特价商品，便宜货; vi. 讨价还价；达成协议，成交", ex:"n 交易，买卖；特价商品，便宜货; vi. 讨价还价；达成协议，成交", exCn:"交易，买卖；特价商品，便宜货; vi. 讨价还价；达成协议，成交" },
+  { word:"convince", phonetic:"/convince/", pos:"vt", trans:"使确信，使信服；说服", ex:"vt 使确信，使信服；说服", exCn:"使确信，使信服；说服" },
+  { word:"convincingly", phonetic:"/convincingly/", pos:"adv", trans:"令人信服地，有说服力地", ex:"adv 令人信服地，有说服力地", exCn:"令人信服地，有说服力地" },
+  { word:"range", phonetic:"/range/", pos:"n", trans:"山脉；排，列；一系列; vi. 绵亘，延伸；列成一行", ex:"n 山脉；排，列；一系列; vi. 绵亘，延伸；列成一行", exCn:"山脉；排，列；一系列; vi. 绵亘，延伸；列成一行" },
+  { word:"general", phonetic:"/general/", pos:"adj", trans:"全体的，总的；普遍的; n. 将军", ex:"adj 全体的，总的；普遍的; n. 将军", exCn:"全体的，总的；普遍的; n. 将军" },
+  { word:"odd", phonetic:"/odd/", pos:"adj", trans:"古怪的，奇特的；奇数的；单只的", ex:"adj 古怪的，奇特的；奇数的；单只的", exCn:"古怪的，奇特的；奇数的；单只的" },
+  { word:"panic", phonetic:"/panic/", pos:"n./adj", trans:"恐慌（的），惊慌（的）；可怕（的）; v. (使）恐慌，（使）害怕", ex:"n./adj 恐慌（的），惊慌（的）；可怕（的）; v. (使）恐慌，（使）害怕", exCn:"恐慌（的），惊慌（的）；可怕（的）; v. (使）恐慌，（使）害怕" },
+  { word:"stress", phonetic:"/stress/", pos:"n", trans:"压力，重压；着重，重要性; vt. 加重压于；强调，着重；使紧张", ex:"n 压力，重压；着重，重要性; vt. 加重压于；强调，着重；使紧张", exCn:"压力，重压；着重，重要性; vt. 加重压于；强调，着重；使紧张" },
+  { word:"verify", phonetic:"/verify/", pos:"vt", trans:"证实，查证；证明", ex:"vt 证实，查证；证明", exCn:"证实，查证；证明" },
+  { word:"capacity", phonetic:"/capacity/", pos:"n", trans:"能力，才能；能量；容量", ex:"n 能力，才能；能量；容量", exCn:"能力，才能；能量；容量" },
+  { word:"cooperate", phonetic:"/cooperate/", pos:"vi", trans:"合作，协作", ex:"vi 合作，协作", exCn:"合作，协作" },
+  { word:"cooperative/co-operative", phonetic:"/cooperative/co-operative/", pos:"adj", trans:"合作的 n. 合作社；合作企业", ex:"adj 合作的 n. 合作社；合作企业", exCn:"合作的 n. 合作社；合作企业" },
+  { word:"dazzle", phonetic:"/dazzle/", pos:"vt", trans:"使目眩，使眼花; n. 耀眼的光", ex:"vt 使目眩，使眼花; n. 耀眼的光", exCn:"使目眩，使眼花; n. 耀眼的光" },
+  { word:"satisfy", phonetic:"/satisfy/", pos:"vt", trans:"使满意，使满足；使相信，说服", ex:"vt 使满意，使满足；使相信，说服", exCn:"使满意，使满足；使相信，说服" },
+  { word:"version", phonetic:"/version/", pos:"n", trans:"译文；译本；版本", ex:"n 译文；译本；版本", exCn:"译文；译本；版本" },
+  { word:"designate", phonetic:"/designate/", pos:"vt", trans:"指明，标示；指派，委任; adj. 指定的，选定的", ex:"vt 指明，标示；指派，委任; adj. 指定的，选定的", exCn:"指明，标示；指派，委任; adj. 指定的，选定的" },
+  { word:"familiar", phonetic:"/familiar/", pos:"adj", trans:"熟悉的；亲密的", ex:"adj 熟悉的；亲密的", exCn:"熟悉的；亲密的" },
+  { word:"paradox", phonetic:"/paradox/", pos:"n", trans:"反论，逆说；似是而非的话，自相矛盾的话", ex:"n 反论，逆说；似是而非的话，自相矛盾的话", exCn:"反论，逆说；似是而非的话，自相矛盾的话" },
+  { word:"technology", phonetic:"/technology/", pos:"n", trans:"技术学，工艺学；应用科学；科学技术", ex:"n 技术学，工艺学；应用科学；科学技术", exCn:"技术学，工艺学；应用科学；科学技术" },
+  { word:"capture", phonetic:"/capture/", pos:"vt", trans:"捕获，俘获；占领，夺得; n. 俘虏；捕获物；战利品", ex:"vt 捕获，俘获；占领，夺得; n. 俘虏；捕获物；战利品", exCn:"捕获，俘获；占领，夺得; n. 俘虏；捕获物；战利品" },
+  { word:"elect", phonetic:"/elect/", pos:"vt", trans:"选举，推选; adj. 被选的，选出的; n. 当选人", ex:"vt 选举，推选; adj. 被选的，选出的; n. 当选人", exCn:"选举，推选; adj. 被选的，选出的; n. 当选人" },
+  { word:"electoral", phonetic:"/electoral/", pos:"adj", trans:"选举的，选举人的", ex:"adj 选举的，选举人的", exCn:"选举的，选举人的" },
+  { word:"stripe", phonetic:"/stripe/", pos:"n", trans:"条纹（布），线条；种类; vt. 加条纹于", ex:"n 条纹（布），线条；种类; vt. 加条纹于", exCn:"条纹（布），线条；种类; vt. 加条纹于" },
+  { word:"vessel", phonetic:"/vessel/", pos:"n", trans:"脉管，血管；容器；舰船", ex:"n 脉管，血管；容器；舰船", exCn:"脉管，血管；容器；舰船" },
+  { word:"accommodate", phonetic:"/accommodate/", pos:"vt", trans:"向···提供（膳宿）；容纳；给···提供方便", ex:"vt 向···提供（膳宿）；容纳；给···提供方便", exCn:"向···提供（膳宿）；容纳；给···提供方便" },
+  { word:"immense", phonetic:"/immense/", pos:"adj", trans:"广大的，巨大的；无边无际的", ex:"adj 广大的，巨大的；无边无际的", exCn:"广大的，巨大的；无边无际的" },
+  { word:"nerve", phonetic:"/nerve/", pos:"n", trans:"神经；勇敢，胆量", ex:"n 神经；勇敢，胆量", exCn:"神经；勇敢，胆量" },
+  { word:"purpose", phonetic:"/purpose/", pos:"n", trans:"目的，意图；用途，效果", ex:"n 目的，意图；用途，效果", exCn:"目的，意图；用途，效果" },
+  { word:"temper", phonetic:"/temper/", pos:"n", trans:"心情，情绪；脾气; v. 调和，（使）缓和", ex:"n 心情，情绪；脾气; v. 调和，（使）缓和", exCn:"心情，情绪；脾气; v. 调和，（使）缓和" },
+  { word:"correspond", phonetic:"/correspond/", pos:"vi", trans:"符合，一致；相当于；通信", ex:"vi 符合，一致；相当于；通信", exCn:"符合，一致；相当于；通信" },
+  { word:"pursuit", phonetic:"/pursuit/", pos:"n", trans:"追赶；追求；职业", ex:"n 追赶；追求；职业", exCn:"追赶；追求；职业" },
+  { word:"temperament", phonetic:"/temperament/", pos:"n", trans:"气质；性情，性格", ex:"n 气质；性情，性格", exCn:"气质；性情，性格" },
+  { word:"accomplish", phonetic:"/accomplish/", pos:"vt", trans:"完成（任务），实现（计划）；达到（目的）", ex:"vt 完成（任务），实现（计划）；达到（目的）", exCn:"完成（任务），实现（计划）；达到（目的）" },
+  { word:"immune", phonetic:"/immune/", pos:"adj", trans:"免除的；免疫的，有免疫力的；不受影响的; n. 免除者；免疫者", ex:"adj 免除的；免疫的，有免疫力的；不受影响的; n. 免除者；免疫者", exCn:"免除的；免疫的，有免疫力的；不受影响的; n. 免除者；免疫者" },
+  { word:"immunity", phonetic:"/immunity/", pos:"n", trans:"免疫；豁免", ex:"n 免疫；豁免", exCn:"免疫；豁免" },
+  { word:"subject", phonetic:"/subject/", pos:"n", trans:"主题，题目；学科; adj. 隶属的，受支配的; vt. 使隶属；使服从", ex:"n 主题，题目；学科; adj. 隶属的，受支配的; vt. 使隶属；使服从", exCn:"主题，题目；学科; adj. 隶属的，受支配的; vt. 使隶属；使服从" },
+  { word:"academic", phonetic:"/academic/", pos:"adj", trans:"学院的；学术的；学究的，空谈的; n. 大学教师；大学科研人员", ex:"adj 学院的；学术的；学究的，空谈的; n. 大学教师；大学科研人员", exCn:"学院的；学术的；学究的，空谈的; n. 大学教师；大学科研人员" },
+  { word:"construction", phonetic:"/construction/", pos:"n", trans:"建筑，建造；结构；构建，创建", ex:"n 建筑，建造；结构；构建，创建", exCn:"建筑，建造；结构；构建，创建" },
+  { word:"distraction", phonetic:"/distraction/", pos:"n", trans:"分散注意力之事；娱乐，消遣", ex:"n 分散注意力之事；娱乐，消遣", exCn:"分散注意力之事；娱乐，消遣" },
+  { word:"inappropriate", phonetic:"/inappropriate/", pos:"adj", trans:"不恰当的，不合适的；不适当的；不相称的", ex:"adj 不恰当的，不合适的；不适当的；不相称的", exCn:"不恰当的，不合适的；不适当的；不相称的" },
+  { word:"invade", phonetic:"/invade/", pos:"v", trans:"侵略，侵袭；大量涌入", ex:"v 侵略，侵袭；大量涌入", exCn:"侵略，侵袭；大量涌入" },
+  { word:"counterpart", phonetic:"/counterpart/", pos:"n", trans:"对应的人（或物）；互为补充的人（或物）", ex:"n 对应的人（或物）；互为补充的人（或物）", exCn:"对应的人（或物）；互为补充的人（或物）" },
+  { word:"deceptive", phonetic:"/deceptive/", pos:"adj", trans:"欺诈的，骗人的", ex:"adj 欺诈的，骗人的", exCn:"欺诈的，骗人的" },
+  { word:"impartial", phonetic:"/impartial/", pos:"adj", trans:"公正的，无偏见的", ex:"adj 公正的，无偏见的", exCn:"公正的，无偏见的" },
+  { word:"subscribe", phonetic:"/subscribe/", pos:"v", trans:"(在文件等下面）签（名）；捐赠；订购（书籍等）", ex:"v (在文件等下面）签（名）；捐赠；订购（书籍等）", exCn:"(在文件等下面）签（名）；捐赠；订购（书籍等）" },
+  { word:"seldom", phonetic:"/seldom/", pos:"adv", trans:"很少，不常；难得", ex:"adv 很少，不常；难得", exCn:"很少，不常；难得" },
+  { word:"victim", phonetic:"/victim/", pos:"n", trans:"牺牲者，遇难者；牺牲（品）", ex:"n 牺牲者，遇难者；牺牲（品）", exCn:"牺牲者，遇难者；牺牲（品）" },
+  { word:"accurate", phonetic:"/accurate/", pos:"adj", trans:"准确的，正确无误的", ex:"adj 准确的，正确无误的", exCn:"准确的，正确无误的" },
+  { word:"behalf", phonetic:"/behalf/", pos:"n", trans:"代表；利益", ex:"n 代表；利益", exCn:"代表；利益" },
+  { word:"participate", phonetic:"/participate/", pos:"vi", trans:"参加，参与；分享; adj. 参与的；有关系的", ex:"vi 参加，参与；分享; adj. 参与的；有关系的", exCn:"参加，参与；分享; adj. 参与的；有关系的" },
+  { word:"substantial", phonetic:"/substantial/", pos:"adj", trans:"本质的，实在的；坚固的，结实的；大量的", ex:"adj 本质的，实在的；坚固的，结实的；大量的", exCn:"本质的，实在的；坚固的，结实的；大量的" },
+  { word:"accuse", phonetic:"/accuse/", pos:"vt", trans:"指责；控告", ex:"vt 指责；控告", exCn:"指责；控告" },
+  { word:"scold", phonetic:"/scold/", pos:"v", trans:"责骂，训斥", ex:"v 责骂，训斥", exCn:"责骂，训斥" },
+  { word:"glance", phonetic:"/glance/", pos:"v./n", trans:"匆匆看，一瞥，扫视", ex:"v./n 匆匆看，一瞥，扫视", exCn:"匆匆看，一瞥，扫视" },
+  { word:"oppose", phonetic:"/oppose/", pos:"v", trans:"(使）对立，（使）相对；反对，反抗; prep. 在···对面 adv. 在对面", ex:"v (使）对立，（使）相对；反对，反抗; prep. 在···对面 adv. 在对面", exCn:"(使）对立，（使）相对；反对，反抗; prep. 在···对面 adv. 在对面" },
+  { word:"opposition", phonetic:"/opposition/", pos:"n", trans:"反对，反抗；阻力", ex:"n 反对，反抗；阻力", exCn:"反对，反抗；阻力" },
+  { word:"consultant", phonetic:"/consultant/", pos:"n", trans:"顾问；咨询员；会诊医生", ex:"n 顾问；咨询员；会诊医生", exCn:"顾问；咨询员；会诊医生" },
+  { word:"instance", phonetic:"/instance/", pos:"n", trans:"实例；情况；建议; vt. 举···为例", ex:"n 实例；情况；建议; vt. 举···为例", exCn:"实例；情况；建议; vt. 举···为例" },
+  { word:"recipient", phonetic:"/recipient/", pos:"adj", trans:"乐于接受的，愿意接受的；感受性强的; n. 接受者，受领者；接收器，容器", ex:"adj 乐于接受的，愿意接受的；感受性强的; n. 接受者，受领者；接收器，容器", exCn:"乐于接受的，愿意接受的；感受性强的; n. 接受者，受领者；接收器，容器" },
+  { word:"acute", phonetic:"/acute/", pos:"adj", trans:"尖的；（头脑）敏锐的；（声音）尖锐的；（病情）急性的", ex:"adj 尖的；（头脑）敏锐的；（声音）尖锐的；（病情）急性的", exCn:"尖的；（头脑）敏锐的；（声音）尖锐的；（病情）急性的" },
+  { word:"cursory", phonetic:"/cursory/", pos:"adj", trans:"匆忙的，草率的；粗略的", ex:"adj 匆忙的，草率的；粗略的", exCn:"匆忙的，草率的；粗略的" },
+  { word:"feedback", phonetic:"/feedback/", pos:"n", trans:"回应；回馈，反馈", ex:"n 回应；回馈，反馈", exCn:"回应；回馈，反馈" },
+  { word:"employ", phonetic:"/employ/", pos:"vt", trans:"雇用；使用，利用", ex:"vt 雇用；使用，利用", exCn:"雇用；使用，利用" },
+  { word:"employer", phonetic:"/employer/", pos:"n", trans:"雇主，老板", ex:"n 雇主，老板", exCn:"雇主，老板" },
+  { word:"employee", phonetic:"/employee/", pos:"n", trans:"受雇者，雇工，雇员", ex:"n 受雇者，雇工，雇员", exCn:"受雇者，雇工，雇员" },
+  { word:"indifferent", phonetic:"/indifferent/", pos:"adj", trans:"漠不关心的，冷漠的；中立的；不重要的，无关紧要的", ex:"adj 漠不关心的，冷漠的；中立的；不重要的，无关紧要的", exCn:"漠不关心的，冷漠的；中立的；不重要的，无关紧要的" },
+  { word:"lineage", phonetic:"/lineage/", pos:"n", trans:"血统，世系；宗族", ex:"n 血统，世系；宗族", exCn:"血统，世系；宗族" },
+  { word:"affect", phonetic:"/affect/", pos:"vt", trans:"影响；感动；（疾病）侵袭", ex:"vt 影响；感动；（疾病）侵袭", exCn:"影响；感动；（疾病）侵袭" },
+  { word:"impose", phonetic:"/impose/", pos:"vt", trans:"(on)把···强加给；征（税）", ex:"vt (on)把···强加给；征（税）", exCn:"(on)把···强加给；征（税）" },
+  { word:"scrutiny", phonetic:"/scrutiny/", pos:"n", trans:"周密的调查；细看", ex:"n 周密的调查；细看", exCn:"周密的调查；细看" },
+  { word:"acquaint", phonetic:"/acquaint/", pos:"vt", trans:"使认识，介绍；使了解，使熟悉", ex:"vt 使认识，介绍；使了解，使熟悉", exCn:"使认识，介绍；使了解，使熟悉" },
+  { word:"critical", phonetic:"/critical/", pos:"adj", trans:"批评的；评论性的；危急的；关键性的", ex:"adj 批评的；评论性的；危急的；关键性的", exCn:"批评的；评论性的；危急的；关键性的" },
+  { word:"criticise/criticize", phonetic:"/criticise/criticize/", pos:"v", trans:"批评，批判；评论，评价", ex:"v 批评，批判；评论，评价", exCn:"批评，批判；评论，评价" },
+  { word:"criticism", phonetic:"/criticism/", pos:"n", trans:"批评；评论", ex:"n 批评；评论", exCn:"批评；评论" },
+  { word:"critique", phonetic:"/critique/", pos:"n", trans:"批评性的分析，评论文章", ex:"n 批评性的分析，评论文章", exCn:"批评性的分析，评论文章" },
+  { word:"emerge", phonetic:"/emerge/", pos:"vi", trans:"出现，涌现，浮现", ex:"vi 出现，涌现，浮现", exCn:"出现，涌现，浮现" },
+  { word:"emergency", phonetic:"/emergency/", pos:"n", trans:"紧急情况，突发事件", ex:"n 紧急情况，突发事件", exCn:"紧急情况，突发事件" },
+  { word:"emerging", phonetic:"/emerging/", pos:"adj", trans:"新兴的，刚出现的", ex:"adj 新兴的，刚出现的", exCn:"新兴的，刚出现的" },
+  { word:"particle", phonetic:"/particle/", pos:"n", trans:"微粒，颗粒；极小量", ex:"n 微粒，颗粒；极小量", exCn:"微粒，颗粒；极小量" },
+  { word:"supervise", phonetic:"/supervise/", pos:"v", trans:"监视，监督；管理，指导", ex:"v 监视，监督；管理，指导", exCn:"监视，监督；管理，指导" },
+  { word:"inclusive", phonetic:"/inclusive/", pos:"adj", trans:"包括在内的，包罗万象的；包容性强的", ex:"adj 包括在内的，包罗万象的；包容性强的", exCn:"包括在内的，包罗万象的；包容性强的" },
+  { word:"violence", phonetic:"/violence/", pos:"n", trans:"猛烈，激烈；暴力（行为）", ex:"n 猛烈，激烈；暴力（行为）", exCn:"猛烈，激烈；暴力（行为）" },
+  { word:"particular", phonetic:"/particular/", pos:"adj", trans:"个别的；特殊的，独特的", ex:"adj 个别的；特殊的，独特的", exCn:"个别的；特殊的，独特的" },
+  { word:"acquire", phonetic:"/acquire/", pos:"v", trans:"获得，取得；学到，习得", ex:"v 获得，取得；学到，习得", exCn:"获得，取得；学到，习得" },
+  { word:"suppose", phonetic:"/suppose/", pos:"v", trans:"猜想，料想；假定", ex:"v 猜想，料想；假定", exCn:"猜想，料想；假定" },
+  { word:"violate", phonetic:"/violate/", pos:"vt", trans:"违背；冒犯，侵犯", ex:"vt 违背；冒犯，侵犯", exCn:"违背；冒犯，侵犯" },
+  { word:"remain", phonetic:"/remain/", pos:"v", trans:"保持，仍然是；剩余，留下", ex:"v 保持，仍然是；剩余，留下", exCn:"保持，仍然是；剩余，留下" },
+  { word:"cruel", phonetic:"/cruel/", pos:"adj", trans:"残忍的，残酷的；惨痛的", ex:"adj 残忍的，残酷的；惨痛的", exCn:"残忍的，残酷的；惨痛的" },
+  { word:"deduction", phonetic:"/deduction/", pos:"n", trans:"扣除（额），减除（额）；推论，演绎（法）", ex:"n 扣除（额），减除（额）；推论，演绎（法）", exCn:"扣除（额），减除（额）；推论，演绎（法）" },
+  { word:"deductible", phonetic:"/deductible/", pos:"adj", trans:"可扣除的 n. 可减免的东西；扣除条款", ex:"adj 可扣除的 n. 可减免的东西；扣除条款", exCn:"可扣除的 n. 可减免的东西；扣除条款" },
+  { word:"emphasize", phonetic:"/emphasize/", pos:"vt", trans:"强调，着重；使显得突出", ex:"vt 强调，着重；使显得突出", exCn:"强调，着重；使显得突出" },
+  { word:"virtual", phonetic:"/virtual/", pos:"adj", trans:"实际上的，事实上的", ex:"adj 实际上的，事实上的", exCn:"实际上的，事实上的" },
+  { word:"tremendous", phonetic:"/tremendous/", pos:"adj", trans:"极大的，巨大的；惊人的；极好的", ex:"adj 极大的，巨大的；惊人的；极好的", exCn:"极大的，巨大的；惊人的；极好的" },
+  { word:"prioritize", phonetic:"/prioritize/", pos:"vt", trans:"给···优先权；优先考虑；按优先顺序排列", ex:"vt 给···优先权；优先考虑；按优先顺序排列", exCn:"给···优先权；优先考虑；按优先顺序排列" },
+  { word:"symbol", phonetic:"/symbol/", pos:"n", trans:"象征，标志；代表，符号", ex:"n 象征，标志；代表，符号", exCn:"象征，标志；代表，符号" },
+  { word:"cultivate", phonetic:"/cultivate/", pos:"vt", trans:"耕种；培育，栽培；培养", ex:"vt 耕种；培育，栽培；培养", exCn:"耕种；培育，栽培；培养" },
+  { word:"marvel", phonetic:"/marvel/", pos:"n", trans:"奇事；奇迹; v. 惊异", ex:"n 奇事；奇迹; v. 惊异", exCn:"奇事；奇迹; v. 惊异" },
+  { word:"non-controversial", phonetic:"/non-controversial/", pos:"adj", trans:"无争议的", ex:"adj 无争议的", exCn:"无争议的" },
+  { word:"surround", phonetic:"/surround/", pos:"vt", trans:"围绕，包围，圈住", ex:"vt 围绕，包围，圈住", exCn:"围绕，包围，圈住" },
+  { word:"credible", phonetic:"/credible/", pos:"adj", trans:"可信的，可靠的", ex:"adj 可信的，可靠的", exCn:"可信的，可靠的" },
+  { word:"incredible", phonetic:"/incredible/", pos:"adj", trans:"难以置信的，不可信的；不可思议的", ex:"adj 难以置信的，不可信的；不可思议的", exCn:"难以置信的，不可信的；不可思议的" },
+  { word:"current", phonetic:"/current/", pos:"adj", trans:"当前的；流行的；流通的，通用的; n. 流动；（水／气／电）流；趋势，潮流", ex:"adj 当前的；流行的；流通的，通用的; n. 流动；（水／气／电）流；趋势，潮流", exCn:"当前的；流行的；流通的，通用的; n. 流动；（水／气／电）流；趋势，潮流" },
+  { word:"declaration", phonetic:"/declaration/", pos:"n", trans:"宣布，宣告；宣言，声明", ex:"n 宣布，宣告；宣言，声明", exCn:"宣布，宣告；宣言，声明" },
+  { word:"encode", phonetic:"/encode/", pos:"vt", trans:"编码，译码", ex:"vt 编码，译码", exCn:"编码，译码" },
+  { word:"inadequate", phonetic:"/inadequate/", pos:"adj", trans:"不充分的；不能胜任的", ex:"adj 不充分的；不能胜任的", exCn:"不充分的；不能胜任的" },
+  { word:"casual", phonetic:"/casual/", pos:"adj", trans:"偶然的，碰巧的；随便的，漫不经心的；临时的，非正式的; n. 临时工", ex:"adj 偶然的，碰巧的；随便的，漫不经心的；临时的，非正式的; n. 临时工", exCn:"偶然的，碰巧的；随便的，漫不经心的；临时的，非正式的; n. 临时工" },
+  { word:"implicate", phonetic:"/implicate/", pos:"vt", trans:"牵连，连累；暗指，意味着", ex:"vt 牵连，连累；暗指，意味着", exCn:"牵连，连累；暗指，意味着" },
+  { word:"implication", phonetic:"/implication/", pos:"n", trans:"牵连，涉及；暗示，含蓄", ex:"n 牵连，涉及；暗示，含蓄", exCn:"牵连，涉及；暗示，含蓄" },
+  { word:"organize", phonetic:"/organize/", pos:"vt", trans:"组织；安排", ex:"vt 组织；安排", exCn:"组织；安排" },
+  { word:"disorganized", phonetic:"/disorganized/", pos:"adj", trans:"紊乱的，杂乱无章的", ex:"adj 紊乱的，杂乱无章的", exCn:"紊乱的，杂乱无章的" },
+  { word:"secure", phonetic:"/secure/", pos:"v", trans:"(使）变得安全 adj. 安全的，无危险的", ex:"v (使）变得安全 adj. 安全的，无危险的", exCn:"(使）变得安全 adj. 安全的，无危险的" },
+  { word:"sustain", phonetic:"/sustain/", pos:"vt", trans:"支撑，撑住；忍耐", ex:"vt 支撑，撑住；忍耐", exCn:"支撑，撑住；忍耐" },
+  { word:"sustainable", phonetic:"/sustainable/", pos:"adj", trans:"可持续的，合理利用的；可承受的", ex:"adj 可持续的，合理利用的；可承受的", exCn:"可持续的，合理利用的；可承受的" },
+  { word:"sustainably", phonetic:"/sustainably/", pos:"adv", trans:"可持续地；可承受地", ex:"adv 可持续地；可承受地", exCn:"可持续地；可承受地" },
+  { word:"sustainability", phonetic:"/sustainability/", pos:"n", trans:"可持续性，持续利用", ex:"n 可持续性，持续利用", exCn:"可持续性，持续利用" },
+  { word:"contract", phonetic:"/contract/", pos:"n", trans:"合同，协议; v. 签订合同，订立契约（做某事）；（使）收缩，（使）缩小", ex:"n 合同，协议; v. 签订合同，订立契约（做某事）；（使）收缩，（使）缩小", exCn:"合同，协议; v. 签订合同，订立契约（做某事）；（使）收缩，（使）缩小" },
+  { word:"differentiate", phonetic:"/differentiate/", pos:"v", trans:"区分，辨别；（使）有差别", ex:"v 区分，辨别；（使）有差别", exCn:"区分，辨别；（使）有差别" },
+  { word:"mandate", phonetic:"/mandate/", pos:"vt", trans:"授权，委任；颁布，批准; n. 授权，委任；任期，统治期", ex:"vt 授权，委任；颁布，批准; n. 授权，委任；任期，统治期", exCn:"授权，委任；颁布，批准; n. 授权，委任；任期，统治期" },
+  { word:"unrepresentative", phonetic:"/unrepresentative/", pos:"adj", trans:"不具有代表性的；非典型的", ex:"adj 不具有代表性的；非典型的", exCn:"不具有代表性的；非典型的" },
+  { word:"swamp", phonetic:"/swamp/", pos:"n", trans:"沼泽，湿地; vt. 淹没；使沉没，吞没", ex:"n 沼泽，湿地; vt. 淹没；使沉没，吞没", exCn:"沼泽，湿地; vt. 淹没；使沉没，吞没" },
+  { word:"visual", phonetic:"/visual/", pos:"adj", trans:"视力的，视觉的；光学的; n. 画面，图像", ex:"adj 视力的，视觉的；光学的; n. 画面，图像", exCn:"视力的，视觉的；光学的; n. 画面，图像" },
+  { word:"vision", phonetic:"/vision/", pos:"n", trans:"视力，视觉；幻觉，幻想", ex:"n 视力，视觉；幻觉，幻想", exCn:"视力，视觉；幻觉，幻想" },
+  { word:"adequate", phonetic:"/adequate/", pos:"adj", trans:"足够的，充足的；有能力的，能够胜任的", ex:"adj 足够的，充足的；有能力的，能够胜任的", exCn:"足够的，充足的；有能力的，能够胜任的" },
+  { word:"defend", phonetic:"/defend/", pos:"v", trans:"防御，防守；（为···)辩护", ex:"v 防御，防守；（为···)辩护", exCn:"防御，防守；（为···)辩护" },
+  { word:"defence/defense", phonetic:"/defence/defense/", pos:"n", trans:"防御（物），防护（物）；抗辩，辩护；被告方", ex:"n 防御（物），防护（物）；抗辩，辩护；被告方", exCn:"防御（物），防护（物）；抗辩，辩护；被告方" },
+  { word:"defensive", phonetic:"/defensive/", pos:"adj", trans:"防御的，防卫的；辩护的", ex:"adj 防御的，防卫的；辩护的", exCn:"防御的，防卫的；辩护的" },
+  { word:"defensible", phonetic:"/defensible/", pos:"adj", trans:"可防卫的；可辩护的", ex:"adj 可防卫的；可辩护的", exCn:"可防卫的；可辩护的" },
+  { word:"swell", phonetic:"/swell/", pos:"n./v", trans:"肿胀，膨胀；增多，扩大", ex:"n./v 肿胀，膨胀；增多，扩大", exCn:"肿胀，膨胀；增多，扩大" },
+  { word:"widespread", phonetic:"/widespread/", pos:"adj", trans:"分布广泛的，散布广的；普遍的", ex:"adj 分布广泛的，散布广的；普遍的", exCn:"分布广泛的，散布广的；普遍的" },
+  { word:"incident", phonetic:"/incident/", pos:"n", trans:"事件，事变；插曲", ex:"n 事件，事变；插曲", exCn:"事件，事变；插曲" },
+  { word:"record", phonetic:"/record/", pos:"n", trans:"记录，记载；最高纪录，最佳成绩; adj. 空前的，创纪录的; v. 记录，记载", ex:"n 记录，记载；最高纪录，最佳成绩; adj. 空前的，创纪录的; v. 记录，记载", exCn:"记录，记载；最高纪录，最佳成绩; adj. 空前的，创纪录的; v. 记录，记载" },
+  { word:"switch", phonetic:"/switch/", pos:"v", trans:"转变，转换；抽打; n. 转换；开关；鞭子", ex:"v 转变，转换；抽打; n. 转换；开关；鞭子", exCn:"转变，转换；抽打; n. 转换；开关；鞭子" },
+  { word:"definite", phonetic:"/definite/", pos:"adj", trans:"明确的，确切的；（立场、意志等）坚定的", ex:"adj 明确的，确切的；（立场、意志等）坚定的", exCn:"明确的，确切的；（立场、意志等）坚定的" },
+  { word:"define", phonetic:"/define/", pos:"vt", trans:"给···下定义；限定，规定；使明确", ex:"vt 给···下定义；限定，规定；使明确", exCn:"给···下定义；限定，规定；使明确" },
+  { word:"incidence", phonetic:"/incidence/", pos:"n", trans:"影响范围；发生率", ex:"n 影响范围；发生率", exCn:"影响范围；发生率" },
+  { word:"outcome", phonetic:"/outcome/", pos:"n", trans:"结果，结局；成果", ex:"n 结果，结局；成果", exCn:"结果，结局；成果" },
+  { word:"adjust", phonetic:"/adjust/", pos:"vi", trans:"(to)适应 vt.调整，调节；校正，校准", ex:"vi (to)适应 vt.调整，调节；校正，校准", exCn:"(to)适应 vt.调整，调节；校正，校准" },
+  { word:"certify", phonetic:"/certify/", pos:"vt", trans:"证明，证实; n. 证书，证件；执照", ex:"vt 证明，证实; n. 证书，证件；执照", exCn:"证明，证实; n. 证书，证件；执照" },
+  { word:"incline", phonetic:"/incline/", pos:"v", trans:"(使）倾斜；（使）弯腰；（使）倾向于", ex:"v (使）倾斜；（使）弯腰；（使）倾向于", exCn:"(使）倾斜；（使）弯腰；（使）倾向于" },
+  { word:"inclination", phonetic:"/inclination/", pos:"n", trans:"倾斜；趋势；（性格上的）倾向，爱好", ex:"n 倾斜；趋势；（性格上的）倾向，爱好", exCn:"倾斜；趋势；（性格上的）倾向，爱好" },
+  { word:"select", phonetic:"/select/", pos:"v", trans:"挑选，选拔; adj. 挑选出来的，精选的; n. 被挑选出来的人（或物）", ex:"v 挑选，选拔; adj. 挑选出来的，精选的; n. 被挑选出来的人（或物）", exCn:"挑选，选拔; adj. 挑选出来的，精选的; n. 被挑选出来的人（或物）" },
+  { word:"profile", phonetic:"/profile/", pos:"n", trans:"侧面（像）；轮廓；人物传略; vt. 简要描述；描画···的轮廓；给···做传略", ex:"n 侧面（像）；轮廓；人物传略; vt. 简要描述；描画···的轮廓；给···做传略", exCn:"侧面（像）；轮廓；人物传略; vt. 简要描述；描画···的轮廓；给···做传略" },
+  { word:"sentiment", phonetic:"/sentiment/", pos:"n", trans:"观点，见解；感情，情绪", ex:"n 观点，见解；感情，情绪", exCn:"观点，见解；感情，情绪" },
+  { word:"administer", phonetic:"/administer/", pos:"v", trans:"管理，掌管；给予", ex:"v 管理，掌管；给予", exCn:"管理，掌管；给予" },
+  { word:"biography", phonetic:"/biography/", pos:"n", trans:"传记；传记文学", ex:"n 传记；传记文学", exCn:"传记；传记文学" },
+  { word:"include", phonetic:"/include/", pos:"vt", trans:"包括，包含；把···列为一部分", ex:"vt 包括，包含；把···列为一部分", exCn:"包括，包含；把···列为一部分" },
+  { word:"admire", phonetic:"/admire/", pos:"vt", trans:"羡慕，钦佩；赞赏", ex:"vt 羡慕，钦佩；赞赏", exCn:"羡慕，钦佩；赞赏" },
+  { word:"admirable", phonetic:"/admirable/", pos:"adj", trans:"人钦佩的，值得赞扬的", ex:"adj 人钦佩的，值得赞扬的", exCn:"人钦佩的，值得赞扬的" },
+  { word:"biology", phonetic:"/biology/", pos:"n", trans:"生物学；生命机理", ex:"n 生物学；生命机理", exCn:"生物学；生命机理" },
+  { word:"biologically", phonetic:"/biologically/", pos:"adv", trans:"生物学上，生物学地", ex:"adv 生物学上，生物学地", exCn:"生物学上，生物学地" },
+  { word:"peak", phonetic:"/peak/", pos:"n", trans:"山峰，山顶；最高点; adj. 高峰的；最高的", ex:"n 山峰，山顶；最高点; adj. 高峰的；最高的", exCn:"山峰，山顶；最高点; adj. 高峰的；最高的" },
+  { word:"chamber", phonetic:"/chamber/", pos:"n", trans:"房间；（动植物体内的）室，腔", ex:"n 房间；（动植物体内的）室，腔", exCn:"房间；（动植物体内的）室，腔" },
+  { word:"peculiar", phonetic:"/peculiar/", pos:"adj", trans:"古怪的；独特的；特殊的", ex:"adj 古怪的；独特的；特殊的", exCn:"古怪的；独特的；特殊的" },
+  { word:"reduce", phonetic:"/reduce/", pos:"v", trans:"减少，缩小；减（重）；［医］使复位", ex:"v 减少，缩小；减（重）；［医］使复位", exCn:"减少，缩小；减（重）；［医］使复位" },
+  { word:"adolescent", phonetic:"/adolescent/", pos:"adj", trans:"青春期的；青少年的，未成熟的; n. 青少年", ex:"adj 青春期的；青少年的，未成熟的; n. 青少年", exCn:"青春期的；青少年的，未成熟的; n. 青少年" },
+  { word:"figure", phonetic:"/figure/", pos:"n", trans:"数字；人物，名人; vt. 描绘，描述；计算", ex:"n 数字；人物，名人; vt. 描绘，描述；计算", exCn:"数字；人物，名人; vt. 描绘，描述；计算" },
+  { word:"mental", phonetic:"/mental/", pos:"adj", trans:"精神的；智力的", ex:"adj 精神的；智力的", exCn:"精神的；智力的" },
+  { word:"redundant", phonetic:"/redundant/", pos:"adj", trans:"多余的，过剩的", ex:"adj 多余的，过剩的", exCn:"多余的，过剩的" },
+  { word:"wisdom", phonetic:"/wisdom/", pos:"n", trans:"智慧，才智；（古人的）名言", ex:"n 智慧，才智；（古人的）名言", exCn:"智慧，才智；（古人的）名言" },
+  { word:"chancellor", phonetic:"/chancellor/", pos:"n", trans:"大臣，总理；大法官；（大学）校长", ex:"n 大臣，总理；大法官；（大学）校长", exCn:"大臣，总理；大法官；（大学）校长" },
+  { word:"delicate", phonetic:"/delicate/", pos:"adj", trans:"精美的，精致的；娇贵的；易碎的", ex:"adj 精美的，精致的；娇贵的；易碎的", exCn:"精美的，精致的；娇贵的；易碎的" },
+  { word:"penalty", phonetic:"/penalty/", pos:"n", trans:"刑罚；罚金", ex:"n 刑罚；罚金", exCn:"刑罚；罚金" },
+  { word:"impel", phonetic:"/impel/", pos:"vt", trans:"推进，推动；敦促", ex:"vt 推进，推动；敦促", exCn:"推进，推动；敦促" },
+  { word:"impulsive", phonetic:"/impulsive/", pos:"adj", trans:"推进的；冲动的", ex:"adj 推进的；冲动的", exCn:"推进的；冲动的" },
+  { word:"threaten", phonetic:"/threaten/", pos:"v", trans:"威胁，恐吓", ex:"v 威胁，恐吓", exCn:"威胁，恐吓" },
+  { word:"threatened", phonetic:"/threatened/", pos:"adj", trans:"受到威胁的", ex:"adj 受到威胁的", exCn:"受到威胁的" },
+  { word:"merge", phonetic:"/merge/", pos:"v", trans:"(使）结合，（使）合并", ex:"v (使）结合，（使）合并", exCn:"(使）结合，（使）合并" },
+  { word:"universe", phonetic:"/universe/", pos:"n", trans:"宇宙；天地万物；全世界", ex:"n 宇宙；天地万物；全世界", exCn:"宇宙；天地万物；全世界" },
+  { word:"channel", phonetic:"/channel/", pos:"n", trans:"海峡；水道，航道；渠道；频道", ex:"n 海峡；水道，航道；渠道；频道", exCn:"海峡；水道，航道；渠道；频道" },
+  { word:"financial", phonetic:"/financial/", pos:"adj", trans:"财政的；金融的", ex:"adj 财政的；金融的", exCn:"财政的；金融的" },
+  { word:"charter", phonetic:"/charter/", pos:"n", trans:"特许状；许可证，营业执照；契约；宪章; vt. 特许设立；发执照给", ex:"n 特许状；许可证，营业执照；契约；宪章; vt. 特许设立；发执照给", exCn:"特许状；许可证，营业执照；契约；宪章; vt. 特许设立；发执照给" },
+  { word:"pension", phonetic:"/pension/", pos:"n", trans:"养老金，退休金; vt. 发给···退休金（或养老金等）", ex:"n 养老金，退休金; vt. 发给···退休金（或养老金等）", exCn:"养老金，退休金; vt. 发给···退休金（或养老金等）" },
+  { word:"reflect", phonetic:"/reflect/", pos:"v", trans:"反射；反映；反省", ex:"v 反射；反映；反省", exCn:"反射；反映；反省" },
+  { word:"conversation", phonetic:"/conversation/", pos:"n", trans:"交谈，会话", ex:"n 交谈，会话", exCn:"交谈，会话" },
+  { word:"donate", phonetic:"/donate/", pos:"v", trans:"捐赠（钱物、器官等）；献（血）", ex:"v 捐赠（钱物、器官等）；献（血）", exCn:"捐赠（钱物、器官等）；献（血）" },
+  { word:"insult", phonetic:"/insult/", pos:"vt", trans:"侮辱，辱骂; n. 侮辱，辱骂", ex:"vt 侮辱，辱骂; n. 侮辱，辱骂", exCn:"侮辱，辱骂; n. 侮辱，辱骂" },
+  { word:"stretch", phonetic:"/stretch/", pos:"v", trans:"延伸，伸展；延续，持续；拉长; n. 一段（时间）; adj. 有弹性的", ex:"v 延伸，伸展；延续，持续；拉长; n. 一段（时间）; adj. 有弹性的", exCn:"延伸，伸展；延续，持续；拉长; n. 一段（时间）; adj. 有弹性的" },
+  { word:"advantage", phonetic:"/advantage/", pos:"n", trans:"优点，长处；有利条件", ex:"n 优点，长处；有利条件", exCn:"优点，长处；有利条件" },
+  { word:"substitute", phonetic:"/substitute/", pos:"n", trans:"代替者；代替物，代用品; v. 代替，替换", ex:"n 代替者；代替物，代用品; v. 代替，替换", exCn:"代替者；代替物，代用品; v. 代替，替换" },
+  { word:"chaos", phonetic:"/chaos/", pos:"n", trans:"混乱；杂乱的一团（或一堆等）", ex:"n 混乱；杂乱的一团（或一堆等）", exCn:"混乱；杂乱的一团（或一堆等）" },
+  { word:"enlist", phonetic:"/enlist/", pos:"vi", trans:"参军，入伍; vt. 使入伍；谋取，赢得（支持等）", ex:"vi 参军，入伍; vt. 使入伍；谋取，赢得（支持等）", exCn:"参军，入伍; vt. 使入伍；谋取，赢得（支持等）" },
+  { word:"nurture", phonetic:"/nurture/", pos:"n./vt", trans:"养育，培育；教育，教养", ex:"n./vt 养育，培育；教育，教养", exCn:"养育，培育；教育，教养" },
+  { word:"demand", phonetic:"/demand/", pos:"n./v", trans:"请求，要求；需要，需求", ex:"n./v 请求，要求；需要，需求", exCn:"请求，要求；需要，需求" },
+  { word:"independent", phonetic:"/independent/", pos:"adj", trans:"独立的，自主的；自立的; n. 独立自主的人；无党派者", ex:"adj 独立的，自主的；自立的; n. 独立自主的人；无党派者", exCn:"独立的，自主的；自立的; n. 独立自主的人；无党派者" },
+  { word:"independence", phonetic:"/independence/", pos:"n", trans:"独立，自主；自立", ex:"n 独立，自主；自立", exCn:"独立，自主；自立" },
+  { word:"perform", phonetic:"/perform/", pos:"v", trans:"履行，执行；表演，演出", ex:"v 履行，执行；表演，演出", exCn:"履行，执行；表演，演出" },
+  { word:"hostage", phonetic:"/hostage/", pos:"n", trans:"人质", ex:"n 人质", exCn:"人质" },
+  { word:"advise", phonetic:"/advise/", pos:"v", trans:"劝告，建议；通知，告知", ex:"v 劝告，建议；通知，告知", exCn:"劝告，建议；通知，告知" },
+  { word:"indicate", phonetic:"/indicate/", pos:"vt", trans:"指示，显示；表明，暗示", ex:"vt 指示，显示；表明，暗示", exCn:"指示，显示；表明，暗示" },
+  { word:"index", phonetic:"/index/", pos:"n", trans:"(书、文献等的）索引，目录；指数; v. (把···)编入索引；指示，表明", ex:"n (书、文献等的）索引，目录；指数; v. (把···)编入索引；指示，表明", exCn:"(书、文献等的）索引，目录；指数; v. (把···)编入索引；指示，表明" },
+  { word:"series", phonetic:"/series/", pos:"n", trans:"连续，一系列；（系列）丛书", ex:"n 连续，一系列；（系列）丛书", exCn:"连续，一系列；（系列）丛书" },
+  { word:"nutrient", phonetic:"/nutrient/", pos:"adj", trans:"有营养的; n. 营养品；滋养物", ex:"adj 有营养的; n. 营养品；滋养物", exCn:"有营养的; n. 营养品；滋养物" },
+  { word:"withhold", phonetic:"/withhold/", pos:"vt", trans:"拒绝，不给；阻止，制止", ex:"vt 拒绝，不给；阻止，制止", exCn:"拒绝，不给；阻止，制止" },
+  { word:"merit", phonetic:"/merit/", pos:"n", trans:"优点，长处；功绩; v. 值得，应受", ex:"n 优点，长处；功绩; v. 值得，应受", exCn:"优点，长处；功绩; v. 值得，应受" },
+  { word:"region", phonetic:"/region/", pos:"n", trans:"地区，地域；范围，幅度", ex:"n 地区，地域；范围，幅度", exCn:"地区，地域；范围，幅度" },
+  { word:"withstand", phonetic:"/withstand/", pos:"v", trans:"经受，承受；抵挡，反抗", ex:"v 经受，承受；抵挡，反抗", exCn:"经受，承受；抵挡，反抗" },
+  { word:"affair", phonetic:"/affair/", pos:"n", trans:"事情；事件；［pl.]事务；风流韵事", ex:"n 事情；事件；［pl.]事务；风流韵事", exCn:"事情；事件；［pl.]事务；风流韵事" },
+  { word:"decorate", phonetic:"/decorate/", pos:"vt", trans:"装饰，装潢；授勋章给", ex:"vt 装饰，装潢；授勋章给", exCn:"装饰，装潢；授勋章给" },
+  { word:"denote", phonetic:"/denote/", pos:"vt", trans:"表示，意思是···;指示", ex:"vt 表示，意思是···;指示", exCn:"表示，意思是···;指示" },
+  { word:"enroll", phonetic:"/enroll/", pos:"v", trans:"招收，登记；入学；参军；成为会员", ex:"v 招收，登记；入学；参军；成为会员", exCn:"招收，登记；入学；参军；成为会员" },
+  { word:"realise/realize", phonetic:"/realise/realize/", pos:"vt", trans:"领悟，认识到；使成为事实，实现", ex:"vt 领悟，认识到；使成为事实，实现", exCn:"领悟，认识到；使成为事实，实现" },
+  { word:"indignant", phonetic:"/indignant/", pos:"adj", trans:"愤怒的，愤慨的", ex:"adj 愤怒的，愤慨的", exCn:"愤怒的，愤慨的" },
+  { word:"affiliate", phonetic:"/affiliate/", pos:"vt", trans:"使隶属于；使成为···的分支机构; n. 分支机构，附属机构；分公司，子公司", ex:"vt 使隶属于；使成为···的分支机构; n. 分支机构，附属机构；分公司，子公司", exCn:"使隶属于；使成为···的分支机构; n. 分支机构，附属机构；分公司，子公司" },
+  { word:"sequence", phonetic:"/sequence/", pos:"n", trans:"先后，次序；连续事件", ex:"n 先后，次序；连续事件", exCn:"先后，次序；连续事件" },
+  { word:"persist", phonetic:"/persist/", pos:"vi", trans:"持续；坚持", ex:"vi 持续；坚持", exCn:"持续；坚持" },
+  { word:"persistently", phonetic:"/persistently/", pos:"adv", trans:"持续地；坚持不懈地", ex:"adv 持续地；坚持不懈地", exCn:"持续地；坚持不懈地" },
+  { word:"severe", phonetic:"/severe/", pos:"adj", trans:"严重的；剧烈的；严峻的；严格的", ex:"adj 严重的；剧烈的；严峻的；严格的", exCn:"严重的；剧烈的；严峻的；严格的" },
+  { word:"prominent", phonetic:"/prominent/", pos:"adj", trans:"突出的，显著的；杰出的; adj. 租用的，租赁的; n. 租用，租赁；租金", ex:"adj 突出的，显著的；杰出的; adj. 租用的，租赁的; n. 租用，租赁；租金", exCn:"突出的，显著的；杰出的; adj. 租用的，租赁的; n. 租用，租赁；租金" },
+  { word:"sorrow", phonetic:"/sorrow/", pos:"n", trans:"悲伤，悲痛；悲哀；悔恨", ex:"n 悲伤，悲痛；悲哀；悔恨", exCn:"悲伤，悲痛；悲哀；悔恨" },
+  { word:"afford", phonetic:"/afford/", pos:"vt", trans:"承担得起；买得起；给予", ex:"vt 承担得起；买得起；给予", exCn:"承担得起；买得起；给予" },
+  { word:"firm", phonetic:"/firm/", pos:"adj. /adv", trans:"坚固的（地），牢固的（地）；坚定的（地）; v. (使）变牢固；（使）变稳固; n. 商号，公司", ex:"adj. /adv 坚固的（地），牢固的（地）；坚定的（地）; v. (使）变牢固；（使）变稳固; n. 商号，公司", exCn:"坚固的（地），牢固的（地）；坚定的（地）; v. (使）变牢固；（使）变稳固; n. 商号，公司" },
+  { word:"beneficial", phonetic:"/beneficial/", pos:"adj", trans:"有益的，有利的; vt. 对···有益，有益于; vi. 受益，得益", ex:"adj 有益的，有利的; vt. 对···有益，有益于; vi. 受益，得益", exCn:"有益的，有利的; vt. 对···有益，有益于; vi. 受益，得益" },
+  { word:"aggravate", phonetic:"/aggravate/", pos:"vt", trans:"加重，加剧，使恶化", ex:"vt 加重，加剧，使恶化", exCn:"加重，加剧，使恶化" },
+  { word:"regular", phonetic:"/regular/", pos:"adj", trans:"定期的；规则的，有规律的；整齐的，匀称的", ex:"adj 定期的；规则的，有规律的；整齐的，匀称的", exCn:"定期的；规则的，有规律的；整齐的，匀称的" },
+  { word:"regularly", phonetic:"/regularly/", pos:"adv", trans:"有规律地；整齐地；经常地；定期地", ex:"adv 有规律地；整齐地；经常地；定期地", exCn:"有规律地；整齐地；经常地；定期地" },
+  { word:"agency", phonetic:"/agency/", pos:"n", trans:"经办，代理；代理行，代办处；服务机构", ex:"n 经办，代理；代理行，代办处；服务机构", exCn:"经办，代理；代理行，代办处；服务机构" },
+  { word:"department", phonetic:"/department/", pos:"n", trans:"(行政机构、企业等的）部，部门；（大学的）系", ex:"n (行政机构、企业等的）部，部门；（大学的）系", exCn:"(行政机构、企业等的）部，部门；（大学的）系" },
+  { word:"literary", phonetic:"/literary/", pos:"adj", trans:"文学（上）的；精通文学的", ex:"adj 文学（上）的；精通文学的", exCn:"文学（上）的；精通文学的" },
+  { word:"permission", phonetic:"/permission/", pos:"n", trans:"允许；许可，同意", ex:"n 允许；许可，同意", exCn:"允许；许可，同意" },
+  { word:"permit", phonetic:"/permit/", pos:"v", trans:"允许，准许；许可 ［'pɜːmɪt] n. 许可证，执照", ex:"v 允许，准许；许可 ［'pɜːmɪt] n. 许可证，执照", exCn:"允许，准许；许可 ［'pɜːmɪt] n. 许可证，执照" },
+  { word:"misery", phonetic:"/misery/", pos:"n", trans:"痛苦；悲惨，不幸", ex:"n 痛苦；悲惨，不幸", exCn:"痛苦；悲惨，不幸" },
+  { word:"induce", phonetic:"/induce/", pos:"vt", trans:"引诱，劝诱；引起，导致", ex:"vt 引诱，劝诱；引起，导致", exCn:"引诱，劝诱；引起，导致" },
+  { word:"environment", phonetic:"/environment/", pos:"n", trans:"环境；外界，周围状况", ex:"n 环境；外界，周围状况", exCn:"环境；外界，周围状况" },
+  { word:"overstate", phonetic:"/overstate/", pos:"v", trans:"夸大叙述，夸张", ex:"v 夸大叙述，夸张", exCn:"夸大叙述，夸张" },
+  { word:"aggressive", phonetic:"/aggressive/", pos:"adj", trans:"侵略（性）的；有闯劲的，有进取精神的", ex:"adj 侵略（性）的；有闯劲的，有进取精神的", exCn:"侵略（性）的；有闯劲的，有进取精神的" },
+  { word:"uphold", phonetic:"/uphold/", pos:"vt", trans:"举起，高举；支撑；支持，赞成", ex:"vt 举起，高举；支撑；支持，赞成", exCn:"举起，高举；支撑；支持，赞成" },
+  { word:"flare", phonetic:"/flare/", pos:"v", trans:"(火焰）闪耀；（摇曳不定地）燃烧; n. 闪耀；摇曳的火焰；照明弹（灯）；太阳耀斑", ex:"v (火焰）闪耀；（摇曳不定地）燃烧; n. 闪耀；摇曳的火焰；照明弹（灯）；太阳耀斑", exCn:"(火焰）闪耀；（摇曳不定地）燃烧; n. 闪耀；摇曳的火焰；照明弹（灯）；太阳耀斑" },
+  { word:"misinterpret", phonetic:"/misinterpret/", pos:"v", trans:"误解，曲解", ex:"v 误解，曲解", exCn:"误解，曲解" },
+  { word:"pessimistic", phonetic:"/pessimistic/", pos:"adj", trans:"悲观（主义）的；厌世的", ex:"adj 悲观（主义）的；厌世的", exCn:"悲观（主义）的；厌世的" },
+  { word:"cement", phonetic:"/cement/", pos:"vt", trans:"巩固，加强；粘结，黏合; n. 水泥；胶合剂；纽带", ex:"vt 巩固，加强；粘结，黏合; n. 水泥；胶合剂；纽带", exCn:"巩固，加强；粘结，黏合; n. 水泥；胶合剂；纽带" },
+  { word:"commute", phonetic:"/commute/", pos:"n", trans:"上下班往返路程; v. 上下班往返；减刑", ex:"n 上下班往返路程; v. 上下班往返；减刑", exCn:"上下班往返路程; v. 上下班往返；减刑" },
+  { word:"intangible", phonetic:"/intangible/", pos:"adj", trans:"无形的；难以捉摸的，不易理解的；难以确定的", ex:"adj 无形的；难以捉摸的，不易理解的；难以确定的", exCn:"无形的；难以捉摸的，不易理解的；难以确定的" },
+  { word:"material", phonetic:"/material/", pos:"n", trans:"物资；材料；原料；资料，素材; adj. 物质的，实体的；重要的，实质性的", ex:"n 物资；材料；原料；资料，素材; adj. 物质的，实体的；重要的，实质性的", exCn:"物资；材料；原料；资料，素材; adj. 物质的，实体的；重要的，实质性的" },
+  { word:"convert", phonetic:"/convert/", pos:"v", trans:"(使）转变，（使）改变；（使）皈依；兑换，换算; n. 皈依者", ex:"v (使）转变，（使）改变；（使）皈依；兑换，换算; n. 皈依者", exCn:"(使）转变，（使）改变；（使）皈依；兑换，换算; n. 皈依者" },
+  { word:"establishment", phonetic:"/establishment/", pos:"n", trans:"确立；创立，制定；机构，团体；权威，当权派", ex:"n 确立；创立，制定；机构，团体；权威，当权派", exCn:"确立；创立，制定；机构，团体；权威，当权派" },
+  { word:"renovation", phonetic:"/renovation/", pos:"n", trans:"更新；修复；翻新", ex:"n 更新；修复；翻新", exCn:"更新；修复；翻新" },
+  { word:"safeguard", phonetic:"/safeguard/", pos:"vt", trans:"保护，维护; n. 预防性措施；保障措施", ex:"vt 保护，维护; n. 预防性措施；保障措施", exCn:"保护，维护; n. 预防性措施；保障措施" },
+  { word:"unsurpassed", phonetic:"/unsurpassed/", pos:"adj", trans:"无与伦比的；卓越的，未被超越的", ex:"adj 无与伦比的；卓越的，未被超越的", exCn:"无与伦比的；卓越的，未被超越的" },
+  { word:"unexpected", phonetic:"/unexpected/", pos:"adj", trans:"意想不到的，意外的", ex:"adj 意想不到的，意外的", exCn:"意想不到的，意外的" },
+  { word:"depute", phonetic:"/depute/", pos:"vt", trans:"委任，指派···为代表（或代理人）；授权给", ex:"vt 委任，指派···为代表（或代理人）；授权给", exCn:"委任，指派···为代表（或代理人）；授权给" },
+  { word:"philharmonic", phonetic:"/philharmonic/", pos:"adj", trans:"爱好音乐的；交响乐团的; n. 音乐爱好者；交响乐团；爱乐团体", ex:"adj 爱好音乐的；交响乐团的; n. 音乐爱好者；交响乐团；爱乐团体", exCn:"爱好音乐的；交响乐团的; n. 音乐爱好者；交响乐团；爱乐团体" },
+  { word:"tolerate", phonetic:"/tolerate/", pos:"vt", trans:"容忍，忍受；耐受（药物、毒品等）", ex:"vt 容忍，忍受；耐受（药物、毒品等）", exCn:"容忍，忍受；耐受（药物、毒品等）" },
+  { word:"tolerant", phonetic:"/tolerant/", pos:"adj", trans:"宽容的，容忍的", ex:"adj 宽容的，容忍的", exCn:"宽容的，容忍的" },
+  { word:"episode", phonetic:"/episode/", pos:"n", trans:"插曲，片断；事件；一节，一集", ex:"n 插曲，片断；事件；一节，一集", exCn:"插曲，片断；事件；一节，一集" },
+  { word:"grieve", phonetic:"/grieve/", pos:"v", trans:"(使）悲痛，（使）伤心", ex:"v (使）悲痛，（使）伤心", exCn:"(使）悲痛，（使）伤心" },
+  { word:"relate", phonetic:"/relate/", pos:"vt", trans:"叙述；使有联系; vi. 有关，涉及", ex:"vt 叙述；使有联系; vi. 有关，涉及", exCn:"叙述；使有联系; vi. 有关，涉及" },
+  { word:"relatively", phonetic:"/relatively/", pos:"adv", trans:"相关地；相对地；相比较而言，比较地", ex:"adv 相关地；相对地；相比较而言，比较地", exCn:"相关地；相对地；相比较而言，比较地" },
+  { word:"relation", phonetic:"/relation/", pos:"n", trans:"关系，关联；亲戚；叙述（的事）", ex:"n 关系，关联；亲戚；叙述（的事）", exCn:"关系，关联；亲戚；叙述（的事）" },
+  { word:"relational", phonetic:"/relational/", pos:"adj", trans:"有关系的；亲属的", ex:"adj 有关系的；亲属的", exCn:"有关系的；亲属的" },
+  { word:"relationship", phonetic:"/relationship/", pos:"n", trans:"关系，关联；亲属关系", ex:"n 关系，关联；亲属关系", exCn:"关系，关联；亲属关系" },
+  { word:"unrelated", phonetic:"/unrelated/", pos:"adj", trans:"不相关的，无关的", ex:"adj 不相关的，无关的", exCn:"不相关的，无关的" },
+  { word:"regret", phonetic:"/regret/", pos:"v./n", trans:"懊悔，悔恨；遗憾", ex:"v./n 懊悔，悔恨；遗憾", exCn:"懊悔，悔恨；遗憾" },
+  { word:"depart", phonetic:"/depart/", pos:"vi", trans:"离开；出发，启程", ex:"vi 离开；出发，启程", exCn:"离开；出发，启程" },
+  { word:"philosophy", phonetic:"/philosophy/", pos:"n", trans:"哲学；哲理；人生观", ex:"n 哲学；哲理；人生观", exCn:"哲学；哲理；人生观" },
+  { word:"philosopher", phonetic:"/philosopher/", pos:"n", trans:"哲学家；思想家，学者", ex:"n 哲学家；思想家，学者", exCn:"哲学家；思想家，学者" },
+  { word:"worship", phonetic:"/worship/", pos:"n", trans:"礼拜（仪式）；崇拜，崇敬; vi. 做礼拜; vt. 崇拜，敬仰", ex:"n 礼拜（仪式）；崇拜，崇敬; vi. 做礼拜; vt. 崇拜，敬仰", exCn:"礼拜（仪式）；崇拜，崇敬; vi. 做礼拜; vt. 崇拜，敬仰" },
+  { word:"derive", phonetic:"/derive/", pos:"vi", trans:"(from)起源，源自; vt. 导出；取得", ex:"vi (from)起源，源自; vt. 导出；取得", exCn:"(from)起源，源自; vt. 导出；取得" },
+  { word:"hunt", phonetic:"/hunt/", pos:"n", trans:"狩猎；搜寻 vt. 打猎；搜寻", ex:"n 狩猎；搜寻 vt. 打猎；搜寻", exCn:"狩猎；搜寻 vt. 打猎；搜寻" },
+  { word:"release", phonetic:"/release/", pos:"vt./n", trans:"释放；赦免，免除；发行，发表", ex:"vt./n 释放；赦免，免除；发行，发表", exCn:"释放；赦免，免除；发行，发表" },
+  { word:"recession", phonetic:"/recession/", pos:"n", trans:"退却；衰退，不景气", ex:"n 退却；衰退，不景气", exCn:"退却；衰退，不景气" },
+  { word:"descend", phonetic:"/descend/", pos:"v", trans:"下来，下降；下倾，下斜；世代相传; adj. 下降的；祖传的，世袭的", ex:"v 下来，下降；下倾，下斜；世代相传; adj. 下降的；祖传的，世袭的", exCn:"下来，下降；下倾，下斜；世代相传; adj. 下降的；祖传的，世袭的" },
+  { word:"present", phonetic:"/present/", pos:"adj", trans:"出席的，在场的; n. 现在，目前；礼物，赠品; vt. 赠送；提出；呈现", ex:"adj 出席的，在场的; n. 现在，目前；礼物，赠品; vt. 赠送；提出；呈现", exCn:"出席的，在场的; n. 现在，目前；礼物，赠品; vt. 赠送；提出；呈现" },
+  { word:"equip", phonetic:"/equip/", pos:"vt", trans:"装备，配备", ex:"vt 装备，配备", exCn:"装备，配备" },
+  { word:"shareholder", phonetic:"/shareholder/", pos:"n", trans:"股东", ex:"n 股东", exCn:"股东" },
+  { word:"infer", phonetic:"/infer/", pos:"v", trans:"推论，推断", ex:"v 推论，推断", exCn:"推论，推断" },
+  { word:"bound", phonetic:"/bound/", pos:"adj", trans:"被缚住的，受束缚的; vi. 跳跃，蹦哒; n. 跳跃，蹦逖；边界", ex:"adj 被缚住的，受束缚的; vi. 跳跃，蹦哒; n. 跳跃，蹦逖；边界", exCn:"被缚住的，受束缚的; vi. 跳跃，蹦哒; n. 跳跃，蹦逖；边界" },
+  { word:"relieve", phonetic:"/relieve/", pos:"v", trans:"减轻；解除；缓解；救济", ex:"v 减轻；解除；缓解；救济", exCn:"减轻；解除；缓解；救济" },
+  { word:"press", phonetic:"/press/", pos:"vt", trans:"压，按，挤; n. 报刊；新闻界；印刷机; n. 压，压制；唱片", ex:"vt 压，按，挤; n. 报刊；新闻界；印刷机; n. 压，压制；唱片", exCn:"压，按，挤; n. 报刊；新闻界；印刷机; n. 压，压制；唱片" },
+  { word:"pressure", phonetic:"/pressure/", pos:"n", trans:"按，压，挤；压迫；压力；压强", ex:"n 按，压，挤；压迫；压力；压强", exCn:"按，压，挤；压迫；压力；压强" },
+  { word:"compact", phonetic:"/compact/", pos:"adj", trans:"紧凑的；小巧的；简洁的; v. 压紧，压实; n. [美］小汽车；契约，协议", ex:"adj 紧凑的；小巧的；简洁的; v. 压紧，压实; n. [美］小汽车；契约，协议", exCn:"紧凑的；小巧的；简洁的; v. 压紧，压实; n. [美］小汽车；契约，协议" },
+  { word:"disastrous", phonetic:"/disastrous/", pos:"adj", trans:"灾难性的；极糟糕的，损失惨重的", ex:"adj 灾难性的；极糟糕的，损失惨重的", exCn:"灾难性的；极糟糕的，损失惨重的" },
+  { word:"integrity", phonetic:"/integrity/", pos:"n", trans:"正直，诚实；完整", ex:"n 正直，诚实；完整", exCn:"正直，诚实；完整" },
+  { word:"lounge", phonetic:"/lounge/", pos:"n", trans:"休息室；躺椅，卧榻; vi. (懒洋洋地）倚靠，躺", ex:"n 休息室；躺椅，卧榻; vi. (懒洋洋地）倚靠，躺", exCn:"休息室；躺椅，卧榻; vi. (懒洋洋地）倚靠，躺" },
+  { word:"prompt", phonetic:"/prompt/", pos:"vt", trans:"促使，推动; adj. 迅速的，立即的；敏捷的", ex:"vt 促使，推动; adj. 迅速的，立即的；敏捷的", exCn:"促使，推动; adj. 迅速的，立即的；敏捷的" },
+  { word:"structure", phonetic:"/structure/", pos:"n", trans:"结构；建筑物; vt. 精心建造；系统安排", ex:"n 结构；建筑物; vt. 精心建造；系统安排", exCn:"结构；建筑物; vt. 精心建造；系统安排" },
+  { word:"inflate", phonetic:"/inflate/", pos:"vt", trans:"使充气；使（通货）膨胀", ex:"vt 使充气；使（通货）膨胀", exCn:"使充气；使（通货）膨胀" },
+  { word:"chronology", phonetic:"/chronology/", pos:"n", trans:"年代学；年表", ex:"n 年代学；年表", exCn:"年代学；年表" },
+  { word:"influence", phonetic:"/influence/", pos:"n", trans:"(on)影响（力），作用; vt. 影响；感化", ex:"n (on)影响（力），作用; vt. 影响；感化", exCn:"(on)影响（力），作用; vt. 影响；感化" },
+  { word:"desperate", phonetic:"/desperate/", pos:"adj", trans:"绝望的；极度渴望的，不顾一切的", ex:"adj 绝望的；极度渴望的，不顾一切的", exCn:"绝望的；极度渴望的，不顾一切的" },
+  { word:"desire", phonetic:"/desire/", pos:"v", trans:"渴望；要求; n. 欲望；愿望；性欲", ex:"v 渴望；要求; n. 欲望；愿望；性欲", exCn:"渴望；要求; n. 欲望；愿望；性欲" },
+  { word:"desirable", phonetic:"/desirable/", pos:"adj", trans:"值得拥有的，合意的，有吸引力的；性感的", ex:"adj 值得拥有的，合意的，有吸引力的；性感的", exCn:"值得拥有的，合意的，有吸引力的；性感的" },
+  { word:"pretend", phonetic:"/pretend/", pos:"v", trans:"假装，装作", ex:"v 假装，装作", exCn:"假装，装作" },
+  { word:"brand", phonetic:"/brand/", pos:"n", trans:"商标，品牌；烙印；商品; vt. 加烙印于；印···商标；铭刻于", ex:"n 商标，品牌；烙印；商品; vt. 加烙印于；印···商标；铭刻于", exCn:"商标，品牌；烙印；商品; vt. 加烙印于；印···商标；铭刻于" },
+  { word:"destruct", phonetic:"/destruct/", pos:"v", trans:"有意破坏", ex:"v 有意破坏", exCn:"有意破坏" },
+  { word:"destroy", phonetic:"/destroy/", pos:"vt", trans:"毁坏，破坏；打破（希望、计划），使失败", ex:"vt 毁坏，破坏；打破（希望、计划），使失败", exCn:"毁坏，破坏；打破（希望、计划），使失败" },
+  { word:"essential", phonetic:"/essential/", pos:"adj", trans:"本质的，实质的；必需的，不可或缺的", ex:"adj 本质的，实质的；必需的，不可或缺的", exCn:"本质的，实质的；必需的，不可或缺的" },
+  { word:"essentially", phonetic:"/essentially/", pos:"adv", trans:"本质上，根本上；大体上，基本上", ex:"adv 本质上，根本上；大体上，基本上", exCn:"本质上，根本上；大体上，基本上" },
+  { word:"remark", phonetic:"/remark/", pos:"n./v", trans:"评论，谈论；注意", ex:"n./v 评论，谈论；注意", exCn:"评论，谈论；注意" },
+  { word:"prevent", phonetic:"/prevent/", pos:"v", trans:"预防，防止；阻止，妨碍", ex:"v 预防，防止；阻止，妨碍", exCn:"预防，防止；阻止，妨碍" },
+  { word:"inform", phonetic:"/inform/", pos:"vt", trans:"通知，告知; vi. 告发，告密", ex:"vt 通知，告知; vi. 告发，告密", exCn:"通知，告知; vi. 告发，告密" },
+  { word:"informed", phonetic:"/informed/", pos:"adj", trans:"见多识广的；消息灵通的；有学问的；显著的，非凡的", ex:"adj 见多识广的；消息灵通的；有学问的；显著的，非凡的", exCn:"见多识广的；消息灵通的；有学问的；显著的，非凡的" },
+  { word:"trace", phonetic:"/trace/", pos:"n", trans:"痕迹，踪迹；遗迹；丝毫，微量; vt. 跟踪，追踪；查出，探出", ex:"n 痕迹，踪迹；遗迹；丝毫，微量; vt. 跟踪，追踪；查出，探出", exCn:"痕迹，踪迹；遗迹；丝毫，微量; vt. 跟踪，追踪；查出，探出" },
+  { word:"establish", phonetic:"/establish/", pos:"vt", trans:"建立，设立；确立", ex:"vt 建立，设立；确立", exCn:"建立，设立；确立" },
+  { word:"prevail", phonetic:"/prevail/", pos:"vi", trans:"胜过，占优势；流行，盛行", ex:"vi 胜过，占优势；流行，盛行", exCn:"胜过，占优势；流行，盛行" },
+  { word:"prevalent", phonetic:"/prevalent/", pos:"adj", trans:"流行的，盛行的；普遍的", ex:"adj 流行的，盛行的；普遍的", exCn:"流行的，盛行的；普遍的" },
+  { word:"detail", phonetic:"/detail/", pos:"n", trans:"细节，详情; vt. 详述，详细说明", ex:"n 细节，详情; vt. 详述，详细说明", exCn:"细节，详情; vt. 详述，详细说明" },
+  { word:"ally", phonetic:"/ally/", pos:"vt", trans:"使结盟；使联姻; n. 盟友，同盟者；同盟国", ex:"vt 使结盟；使联姻; n. 盟友，同盟者；同盟国", exCn:"使结盟；使联姻; n. 盟友，同盟者；同盟国" },
+  { word:"estimate", phonetic:"/estimate/", pos:"n", trans:"估计；估价；评价，判断; v. 估计；估价；评价，判断", ex:"n 估计；估价；评价，判断; v. 估计；估价；评价，判断", exCn:"估计；估价；评价，判断; v. 估计；估价；评价，判断" },
+  { word:"allocate", phonetic:"/allocate/", pos:"v", trans:"分配，分派；部署", ex:"v 分配，分派；部署", exCn:"分配，分派；部署" },
+  { word:"molecule", phonetic:"/molecule/", pos:"n", trans:"分子", ex:"n 分子", exCn:"分子" },
+  { word:"ethics", phonetic:"/ethics/", pos:"n", trans:"伦理学，道德学；行为准则", ex:"n 伦理学，道德学；行为准则", exCn:"伦理学，道德学；行为准则" },
+  { word:"modify", phonetic:"/modify/", pos:"vt", trans:"修改，更改；修饰；缓和，减轻", ex:"vt 修改，更改；修饰；缓和，减轻", exCn:"修改，更改；修饰；缓和，减轻" },
+  { word:"circumstance", phonetic:"/circumstance/", pos:"n", trans:"环境，境况；情况，形势", ex:"n 环境，境况；情况，形势", exCn:"环境，境况；情况，形势" },
+  { word:"modest", phonetic:"/modest/", pos:"adj", trans:"谦虚的；适度的，有节制的", ex:"adj 谦虚的；适度的，有节制的", exCn:"谦虚的；适度的，有节制的" },
+  { word:"modestly", phonetic:"/modestly/", pos:"adv", trans:"谦虚地；适度地，有节制地", ex:"adv 谦虚地；适度地，有节制地", exCn:"谦虚地；适度地，有节制地" },
+  { word:"tradition", phonetic:"/tradition/", pos:"n", trans:"传统，惯例；传说", ex:"n 传统，惯例；传说", exCn:"传统，惯例；传说" },
+  { word:"traditionally", phonetic:"/traditionally/", pos:"adv", trans:"传统上地，照惯例地", ex:"adv 传统上地，照惯例地", exCn:"传统上地，照惯例地" },
+  { word:"mass", phonetic:"/mass/", pos:"n", trans:"众多，大量；团，块，堆；大众; adj. 大量的，大规模的；大众的", ex:"n 众多，大量；团，块，堆；大众; adj. 大量的，大规模的；大众的", exCn:"众多，大量；团，块，堆；大众; adj. 大量的，大规模的；大众的" },
+  { word:"drastic", phonetic:"/drastic/", pos:"adj", trans:"(变化、行为等）激烈的，极端的；（药效）猛烈的", ex:"adj (变化、行为等）激烈的，极端的；（药效）猛烈的", exCn:"(变化、行为等）激烈的，极端的；（药效）猛烈的" },
+  { word:"humanity", phonetic:"/humanity/", pos:"n", trans:"(总称）人类；人性；人道；", ex:"n (总称）人类；人性；人道；", exCn:"(总称）人类；人性；人道；" },
+  { word:"pave", phonetic:"/pave/", pos:"vt", trans:"铺设", ex:"vt 铺设", exCn:"铺设" },
+  { word:"rectify", phonetic:"/rectify/", pos:"vt", trans:"纠正，改正；修正", ex:"vt 纠正，改正；修正", exCn:"纠正，改正；修正" },
+  { word:"render", phonetic:"/render/", pos:"v", trans:"呈递；归还；呈报，提出", ex:"v 呈递；归还；呈报，提出", exCn:"呈递；归还；呈报，提出" },
+  { word:"correspondence", phonetic:"/correspondence/", pos:"n", trans:"通信；信件；符合，一致；相似", ex:"n 通信；信件；符合，一致；相似", exCn:"通信；信件；符合，一致；相似" },
+  { word:"updated", phonetic:"/updated/", pos:"adj", trans:"最新的，现代化的", ex:"adj 最新的，现代化的", exCn:"最新的，现代化的" },
+  { word:"institute", phonetic:"/institute/", pos:"vt", trans:"创立，设立，建立；制定; n. 学会；研究所", ex:"vt 创立，设立，建立；制定; n. 学会；研究所", exCn:"创立，设立，建立；制定; n. 学会；研究所" },
+  { word:"institutional", phonetic:"/institutional/", pos:"adj", trans:"机构的；学会的；制度上的；惯例的", ex:"adj 机构的；学会的；制度上的；惯例的", exCn:"机构的；学会的；制度上的；惯例的" },
+  { word:"alphabet", phonetic:"/alphabet/", pos:"n", trans:"字母表；初步，入门", ex:"n 字母表；初步，入门", exCn:"字母表；初步，入门" },
+  { word:"innovation", phonetic:"/innovation/", pos:"n", trans:"改革，创新；新方法；新事物", ex:"n 改革，创新；新方法；新事物", exCn:"改革，创新；新方法；新事物" },
+  { word:"innovativeness", phonetic:"/innovativeness/", pos:"n", trans:"创新性", ex:"n 创新性", exCn:"创新性" },
+  { word:"enquiry/inquiry", phonetic:"/enquiry/inquiry/", pos:"n", trans:"询问，打听；调查，探究", ex:"n 询问，打听；调查，探究", exCn:"询问，打听；调查，探究" },
+  { word:"monopoly", phonetic:"/monopoly/", pos:"n", trans:"垄断，独占；专卖（权）；垄断企业", ex:"n 垄断，独占；专卖（权）；垄断企业", exCn:"垄断，独占；专卖（权）；垄断企业" },
+  { word:"alter", phonetic:"/alter/", pos:"vt", trans:"改变，变更", ex:"vt 改变，变更", exCn:"改变，变更" },
+  { word:"alternative", phonetic:"/alternative/", pos:"adj", trans:"二选一的；供选择的; n. 二选一；供选择的事物，替代品", ex:"adj 二选一的；供选择的; n. 二选一；供选择的事物，替代品", exCn:"二选一的；供选择的; n. 二选一；供选择的事物，替代品" },
+  { word:"replace", phonetic:"/replace/", pos:"vt", trans:"把···放回（原处），归还；取代，以···代替", ex:"vt 把···放回（原处），归还；取代，以···代替", exCn:"把···放回（原处），归还；取代，以···代替" },
+  { word:"replaceable", phonetic:"/replaceable/", pos:"adj", trans:"可放在原处的；可替换的，可置换的", ex:"adj 可放在原处的；可替换的，可置换的", exCn:"可放在原处的；可替换的，可置换的" },
+  { word:"transform", phonetic:"/transform/", pos:"vt", trans:"改变，变换；变压；改造", ex:"vt 改变，变换；变压；改造", exCn:"改变，变换；变压；改造" },
+  { word:"dialect", phonetic:"/dialect/", pos:"n", trans:"方言，土语", ex:"n 方言，土语", exCn:"方言，土语" },
+  { word:"prime", phonetic:"/prime/", pos:"adj", trans:"最初的，原始的；首要的，主要的；最好的，一流的; n. 最初，初期；精华；全盛时期", ex:"adj 最初的，原始的；首要的，主要的；最好的，一流的; n. 最初，初期；精华；全盛时期", exCn:"最初的，原始的；首要的，主要的；最好的，一流的; n. 最初，初期；精华；全盛时期" },
+  { word:"classical", phonetic:"/classical/", pos:"adj", trans:"古典的；经典的; n. 古典著作，名著；大文豪，大艺术家", ex:"adj 古典的；经典的; n. 古典著作，名著；大文豪，大艺术家", exCn:"古典的；经典的; n. 古典著作，名著；大文豪，大艺术家" },
+  { word:"transplant", phonetic:"/transplant/", pos:"v", trans:"移植; n. 移植", ex:"v 移植; n. 移植", exCn:"移植; n. 移植" },
+  { word:"ancestor", phonetic:"/ancestor/", pos:"n", trans:"祖先，祖宗", ex:"n 祖先，祖宗", exCn:"祖先，祖宗" },
+  { word:"amount", phonetic:"/amount/", pos:"vi", trans:"合计，共计; n. 总数，总额；数量", ex:"vi 合计，共计; n. 总数，总额；数量", exCn:"合计，共计; n. 总数，总额；数量" },
+  { word:"intention", phonetic:"/intention/", pos:"n", trans:"意图，目的", ex:"n 意图，目的", exCn:"意图，目的" },
+  { word:"analyse/analyze", phonetic:"/analyse/analyze/", pos:"vt", trans:"分解；分析，解析", ex:"vt 分解；分析，解析", exCn:"分解；分析，解析" },
+  { word:"analytic(al)", phonetic:"/analytic(al)/", pos:"adj", trans:"分解的；分析的，解析的", ex:"adj 分解的；分析的，解析的", exCn:"分解的；分析的，解析的" },
+  { word:"analytically", phonetic:"/analytically/", pos:"adv", trans:"分析地，解析地", ex:"adv 分析地，解析地", exCn:"分析地，解析地" },
+  { word:"dilemma", phonetic:"/dilemma/", pos:"n", trans:"窘境，困境", ex:"n 窘境，困境", exCn:"窘境，困境" },
+  { word:"represent", phonetic:"/represent/", pos:"v", trans:"描述，阐述；代表，代理", ex:"v 描述，阐述；代表，代理", exCn:"描述，阐述；代表，代理" },
+  { word:"prior", phonetic:"/prior/", pos:"adj", trans:"优先的；在前的；（to)在···之前", ex:"adj 优先的；在前的；（to)在···之前", exCn:"优先的；在前的；（to)在···之前" },
+  { word:"analogue", phonetic:"/analogue/", pos:"n", trans:"相似情况；类似物，相似物", ex:"n 相似情况；类似物，相似物", exCn:"相似情况；类似物，相似物" },
+  { word:"multiple", phonetic:"/multiple/", pos:"adj", trans:"复合的，多重的；多样的; n. 倍数", ex:"adj 复合的，多重的；多样的; n. 倍数", exCn:"复合的，多重的；多样的; n. 倍数" },
+  { word:"propaganda", phonetic:"/propaganda/", pos:"n", trans:"(政治团体的）宣传", ex:"n (政治团体的）宣传", exCn:"(政治团体的）宣传" },
+  { word:"substance", phonetic:"/substance/", pos:"n", trans:"物质；物品；实质；主旨；重要性；事实根据", ex:"n 物质；物品；实质；主旨；重要性；事实根据", exCn:"物质；物品；实质；主旨；重要性；事实根据" },
+  { word:"procedure", phonetic:"/procedure/", pos:"n", trans:"程序，手续；步骤", ex:"n 程序，手续；步骤", exCn:"程序，手续；步骤" },
+  { word:"broadcast", phonetic:"/broadcast/", pos:"v", trans:"广播，播送；散布; adj. 广播的；散布的; n. 广播（节目）；散布; adv. 广泛地，散布地", ex:"v 广播，播送；散布; adj. 广播的；散布的; n. 广播（节目）；散布; adv. 广泛地，散布地", exCn:"广播，播送；散布; adj. 广播的；散布的; n. 广播（节目）；散布; adv. 广泛地，散布地" },
+  { word:"charity", phonetic:"/charity/", pos:"n", trans:"慈善机构；慈善事业；救济金；宽容，仁慈", ex:"n 慈善机构；慈善事业；救济金；宽容，仁慈", exCn:"慈善机构；慈善事业；救济金；宽容，仁慈" },
+  { word:"legislation", phonetic:"/legislation/", pos:"n", trans:"立法，法律的制定；法律，法规; n. 立法机构；立法权", ex:"n 立法，法律的制定；法律，法规; n. 立法机构；立法权", exCn:"立法，法律的制定；法律，法规; n. 立法机构；立法权" },
+  { word:"insist", phonetic:"/insist/", pos:"vt", trans:"坚持，坚持认为；坚决要求，坚决主张", ex:"vt 坚持，坚持认为；坚决要求，坚决主张", exCn:"坚持，坚持认为；坚决要求，坚决主张" },
+  { word:"affirm", phonetic:"/affirm/", pos:"vt", trans:"证实，确认；肯定；断言，坚称", ex:"vt 证实，确认；肯定；断言，坚称", exCn:"证实，确认；肯定；断言，坚称" },
+  { word:"turnover", phonetic:"/turnover/", pos:"n", trans:"人员调整；营业额，成交量；周转率", ex:"n 人员调整；营业额，成交量；周转率", exCn:"人员调整；营业额，成交量；周转率" },
+  { word:"turnaround", phonetic:"/turnaround/", pos:"n", trans:"周转；转向，转身；归航", ex:"n 周转；转向，转身；归航", exCn:"周转；转向，转身；归航" },
+  { word:"disorder", phonetic:"/disorder/", pos:"n", trans:"混乱，无秩序；紊乱，失调; vt. 使混乱；使紊乱", ex:"n 混乱，无秩序；紊乱，失调; vt. 使混乱；使紊乱", exCn:"混乱，无秩序；紊乱，失调; vt. 使混乱；使紊乱" },
+  { word:"dismiss", phonetic:"/dismiss/", pos:"vt", trans:"解雇；解散；开除；不再考虑; vi. 解散", ex:"vt 解雇；解散；开除；不再考虑; vi. 解散", exCn:"解雇；解散；开除；不再考虑; vi. 解散" },
+  { word:"colleague", phonetic:"/colleague/", pos:"n", trans:"同事，同僚", ex:"n 同事，同僚", exCn:"同事，同僚" },
+  { word:"recognise/recognize", phonetic:"/recognise/recognize/", pos:"vt", trans:"认出，识别出；认可，承认", ex:"vt 认出，识别出；认可，承认", exCn:"认出，识别出；认可，承认" },
+  { word:"physical", phonetic:"/physical/", pos:"adj", trans:"自然（界）的；物质的；物理（学）的；身体的，肉体的", ex:"adj 自然（界）的；物质的；物理（学）的；身体的，肉体的", exCn:"自然（界）的；物质的；物理（学）的；身体的，肉体的" },
+  { word:"spectrum", phonetic:"/spectrum/", pos:"n", trans:"(可见）光谱；范围，领域", ex:"n (可见）光谱；范围，领域", exCn:"(可见）光谱；范围，领域" },
+  { word:"anthropology", phonetic:"/anthropology/", pos:"n", trans:"人类学", ex:"n 人类学", exCn:"人类学" },
+  { word:"exhibit", phonetic:"/exhibit/", pos:"v", trans:"展出，陈列; n. 展览品；展览会", ex:"v 展出，陈列; n. 展览品；展览会", exCn:"展出，陈列; n. 展览品；展览会" },
+  { word:"infrastructure", phonetic:"/infrastructure/", pos:"n", trans:"基础设施；基础构造", ex:"n 基础设施；基础构造", exCn:"基础设施；基础构造" },
+  { word:"turbulent", phonetic:"/turbulent/", pos:"adj", trans:"骚乱的，混乱的；动荡的", ex:"adj 骚乱的，混乱的；动荡的", exCn:"骚乱的，混乱的；动荡的" },
+  { word:"intend", phonetic:"/intend/", pos:"vt", trans:"打算；想要；意欲", ex:"vt 打算；想要；意欲", exCn:"打算；想要；意欲" },
+  { word:"fragile", phonetic:"/fragile/", pos:"adj", trans:"易碎的，易损坏的；脆弱的", ex:"adj 易碎的，易损坏的；脆弱的", exCn:"易碎的，易损坏的；脆弱的" },
+  { word:"respect", phonetic:"/respect/", pos:"n./vt", trans:"尊敬，尊重；重视", ex:"n./vt 尊敬，尊重；重视", exCn:"尊敬，尊重；重视" },
+  { word:"intense", phonetic:"/intense/", pos:"adj", trans:"强烈的；剧烈的；热烈的", ex:"adj 强烈的；剧烈的；热烈的", exCn:"强烈的；剧烈的；热烈的" },
+  { word:"intensify", phonetic:"/intensify/", pos:"v", trans:"(使）增强，（使）加剧", ex:"v (使）增强，（使）加剧", exCn:"(使）增强，（使）加剧" },
+  { word:"affordable", phonetic:"/affordable/", pos:"adj", trans:"负担得起的；支付得起的，买得起的", ex:"adj 负担得起的；支付得起的，买得起的", exCn:"负担得起的；支付得起的，买得起的" },
+  { word:"resist", phonetic:"/resist/", pos:"v", trans:"抵抗，抵制；忍耐，忍住", ex:"v 抵抗，抵制；忍耐，忍住", exCn:"抵抗，抵制；忍耐，忍住" },
+  { word:"dropout", phonetic:"/dropout/", pos:"adj", trans:"退学的；辍学的; n. 中途退学者；失学儿童", ex:"adj 退学的；辍学的; n. 中途退学者；失学儿童", exCn:"退学的；辍学的; n. 中途退学者；失学儿童" },
+  { word:"coincide", phonetic:"/coincide/", pos:"vi", trans:"同时发生；相符合，相一致", ex:"vi 同时发生；相符合，相一致", exCn:"同时发生；相符合，相一致" },
+  { word:"endurance", phonetic:"/endurance/", pos:"n", trans:"忍耐力", ex:"n 忍耐力", exCn:"忍耐力" },
+  { word:"restore", phonetic:"/restore/", pos:"vt", trans:"恢复，使复原；归还，复还；使复职", ex:"vt 恢复，使复原；归还，复还；使复职", exCn:"恢复，使复原；归还，复还；使复职" },
+  { word:"restrict", phonetic:"/restrict/", pos:"vt", trans:"限制，约束", ex:"vt 限制，约束", exCn:"限制，约束" },
+  { word:"restrictive", phonetic:"/restrictive/", pos:"adj", trans:"限制的；拘束的", ex:"adj 限制的；拘束的", exCn:"限制的；拘束的" },
+  { word:"apart", phonetic:"/apart/", pos:"adv", trans:"相隔，分开；有距离地", ex:"adv 相隔，分开；有距离地", exCn:"相隔，分开；有距离地" },
+  { word:"found", phonetic:"/found/", pos:"vt", trans:"建造，创立；为···打基础", ex:"vt 建造，创立；为···打基础", exCn:"建造，创立；为···打基础" },
+  { word:"fundamental", phonetic:"/fundamental/", pos:"adj", trans:"基础的；基本的 n.[pl.]基本原则；基本原理", ex:"adj 基础的；基本的 n.[pl.]基本原则；基本原理", exCn:"基础的；基本的 n.[pl.]基本原则；基本原理" },
+  { word:"monitor", phonetic:"/monitor/", pos:"vt", trans:"监控，监测；监视; n. 监控器；监视器；监督员；班长", ex:"vt 监控，监测；监视; n. 监控器；监视器；监督员；班长", exCn:"监控，监测；监视; n. 监控器；监视器；监督员；班长" },
+  { word:"reflection", phonetic:"/reflection/", pos:"n", trans:"反映，显示；（光、热等）反射；映像，倒影；深思；评论", ex:"n 反映，显示；（光、热等）反射；映像，倒影；深思；评论", exCn:"反映，显示；（光、热等）反射；映像，倒影；深思；评论" },
+  { word:"tension", phonetic:"/tension/", pos:"n", trans:"紧张，焦虑；冲突；拉力，张力", ex:"n 紧张，焦虑；冲突；拉力，张力", exCn:"紧张，焦虑；冲突；拉力，张力" },
+  { word:"survive", phonetic:"/survive/", pos:"vi", trans:"幸存; vt. 幸免于；比···活得长", ex:"vi 幸存; vt. 幸免于；比···活得长", exCn:"幸存; vt. 幸免于；比···活得长" },
+  { word:"fulfil(l)", phonetic:"/fulfil(l)/", pos:"vt", trans:"履行（诺言）；完成（任务）；达到（目的）；满足（愿望）", ex:"vt 履行（诺言）；完成（任务）；达到（目的）；满足（愿望）", exCn:"履行（诺言）；完成（任务）；达到（目的）；满足（愿望）" },
+  { word:"fulfilling", phonetic:"/fulfilling/", pos:"adj", trans:"令人高兴的，令人满意的", ex:"adj 令人高兴的，令人满意的", exCn:"令人高兴的，令人满意的" },
+  { word:"apprehend", phonetic:"/apprehend/", pos:"vt", trans:"逮捕；理解，领会", ex:"vt 逮捕；理解，领会", exCn:"逮捕；理解，领会" },
+  { word:"intimate", phonetic:"/intimate/", pos:"adj", trans:"亲密的，密切的；环境范围小而幽静的，无人打扰的; n. 密友，熟人; vt. 暗示；告诉", ex:"adj 亲密的，密切的；环境范围小而幽静的，无人打扰的; n. 密友，熟人; vt. 暗示；告诉", exCn:"亲密的，密切的；环境范围小而幽静的，无人打扰的; n. 密友，熟人; vt. 暗示；告诉" },
+  { word:"plate", phonetic:"/plate/", pos:"n", trans:"金属板，薄板；门牌，车牌；盘子，碟子; vt. 把···制成平板（或薄板）", ex:"n 金属板，薄板；门牌，车牌；盘子，碟子; vt. 把···制成平板（或薄板）", exCn:"金属板，薄板；门牌，车牌；盘子，碟子; vt. 把···制成平板（或薄板）" },
+  { word:"approach", phonetic:"/approach/", pos:"vt", trans:"接近，靠近; n. 接近，靠近；途径，方法", ex:"vt 接近，靠近; n. 接近，靠近；途径，方法", exCn:"接近，靠近; n. 接近，靠近；途径，方法" },
+  { word:"appoint", phonetic:"/appoint/", pos:"vt", trans:"任命，委任；指派；约定", ex:"vt 任命，委任；指派；约定", exCn:"任命，委任；指派；约定" },
+  { word:"applicable", phonetic:"/applicable/", pos:"adj", trans:"适当的，合适的；适用的，可应用的", ex:"adj 适当的，合适的；适用的，可应用的", exCn:"适当的，合适的；适用的，可应用的" },
+  { word:"apply", phonetic:"/apply/", pos:"v", trans:"应用，使用；实施；申请，请求", ex:"v 应用，使用；实施；申请，请求", exCn:"应用，使用；实施；申请，请求" },
+  { word:"applicant", phonetic:"/applicant/", pos:"n", trans:"申请人", ex:"n 申请人", exCn:"申请人" },
+  { word:"type", phonetic:"/type/", pos:"vt", trans:"用打字机打（字）；作为（···的）典型; n. 类型，样式；典型", ex:"vt 用打字机打（字）；作为（···的）典型; n. 类型，样式；典型", exCn:"用打字机打（字）；作为（···的）典型; n. 类型，样式；典型" },
+  { word:"typically", phonetic:"/typically/", pos:"adv", trans:"典型地，有代表性地", ex:"adv 典型地，有代表性地", exCn:"典型地，有代表性地" },
+  { word:"explicit", phonetic:"/explicit/", pos:"adj", trans:"坦率的，直白的；详尽的；清楚的，明确的", ex:"adj 坦率的，直白的；详尽的；清楚的，明确的", exCn:"坦率的，直白的；详尽的；清楚的，明确的" },
+  { word:"intuition", phonetic:"/intuition/", pos:"n", trans:"直觉；凭直觉而知的事物", ex:"n 直觉；凭直觉而知的事物", exCn:"直觉；凭直觉而知的事物" },
+  { word:"intuitively", phonetic:"/intuitively/", pos:"adv", trans:"直觉地；直观地", ex:"adv 直觉地；直观地", exCn:"直觉地；直观地" },
+  { word:"counter-intuitive", phonetic:"/counter-intuitive/", pos:"adj", trans:"违反直觉的，有悖常理的", ex:"adj 违反直觉的，有悖常理的", exCn:"违反直觉的，有悖常理的" },
+  { word:"approval", phonetic:"/approval/", pos:"n", trans:"赞成，同意；批准，认可", ex:"n 赞成，同意；批准，认可", exCn:"赞成，同意；批准，认可" },
+  { word:"reverse", phonetic:"/reverse/", pos:"v", trans:"颠倒；倒转; n. 相反；背面; adj. 相反的；背面的", ex:"v 颠倒；倒转; n. 相反；背面; adj. 相反的；背面的", exCn:"颠倒；倒转; n. 相反；背面; adj. 相反的；背面的" },
+  { word:"pledge", phonetic:"/pledge/", pos:"n", trans:"誓约；保证; vt. 发誓；保证", ex:"n 誓约；保证; vt. 发誓；保证", exCn:"誓约；保证; vt. 发誓；保证" },
+  { word:"diverse", phonetic:"/diverse/", pos:"adj", trans:"多种多样的；不同的", ex:"adj 多种多样的；不同的", exCn:"多种多样的；不同的" },
+  { word:"invert", phonetic:"/invert/", pos:"vt", trans:"使···颠倒；使前后倒置; n. 颠倒的事物，倒转物", ex:"vt 使···颠倒；使前后倒置; n. 颠倒的事物，倒转物", exCn:"使···颠倒；使前后倒置; n. 颠倒的事物，倒转物" },
+  { word:"distant", phonetic:"/distant/", pos:"adj", trans:"远离的；（关系）疏远的；冷淡的", ex:"adj 远离的；（关系）疏远的；冷淡的", exCn:"远离的；（关系）疏远的；冷淡的" },
+  { word:"explore", phonetic:"/explore/", pos:"vt", trans:"探险；探测；探究，探索", ex:"vt 探险；探测；探究，探索", exCn:"探险；探测；探究，探索" },
+  { word:"astronomer", phonetic:"/astronomer/", pos:"n", trans:"天文学家", ex:"n 天文学家", exCn:"天文学家" },
+  { word:"illuminate", phonetic:"/illuminate/", pos:"vt", trans:"阐明，说明；照亮；启发", ex:"vt 阐明，说明；照亮；启发", exCn:"阐明，说明；照亮；启发" },
+  { word:"prosecution", phonetic:"/prosecution/", pos:"n", trans:"起诉，控告；公诉方律师", ex:"n 起诉，控告；公诉方律师", exCn:"起诉，控告；公诉方律师" },
+  { word:"distribute", phonetic:"/distribute/", pos:"v", trans:"分发；分配；分布", ex:"v 分发；分配；分布", exCn:"分发；分配；分布" },
+  { word:"express", phonetic:"/express/", pos:"vt", trans:"表达，陈述；快递; n. 快车；快递; adj. 明确的，明白表示的；快递的；直达的; adv. 用快递；由直达快车", ex:"vt 表达，陈述；快递; n. 快车；快递; adj. 明确的，明白表示的；快递的；直达的; adv. 用快递；由直达快车", exCn:"表达，陈述；快递; n. 快车；快递; adj. 明确的，明白表示的；快递的；直达的; adv. 用快递；由直达快车" },
+  { word:"revolution", phonetic:"/revolution/", pos:"n", trans:"起义，革命（运动）；运行，公转", ex:"n 起义，革命（运动）；运行，公转", exCn:"起义，革命（运动）；运行，公转" },
+  { word:"commercial", phonetic:"/commercial/", pos:"adj", trans:"商业的; n. 商业广告", ex:"adj 商业的; n. 商业广告", exCn:"商业的; n. 商业广告" },
+  { word:"investigate", phonetic:"/investigate/", pos:"vt", trans:"调查；研究", ex:"vt 调查；研究", exCn:"调查；研究" },
+  { word:"irony", phonetic:"/irony/", pos:"n", trans:"反讽，讽刺；反语", ex:"n 反讽，讽刺；反语", exCn:"反讽，讽刺；反语" },
+  { word:"ironically", phonetic:"/ironically/", pos:"adv", trans:"具有讽刺意味地；嘲讽地，讽刺地", ex:"adv 具有讽刺意味地；嘲讽地，讽刺地", exCn:"具有讽刺意味地；嘲讽地，讽刺地" },
+  { word:"extinguish", phonetic:"/extinguish/", pos:"vt", trans:"消灭，使灭绝；熄灭（火等）；使（希望等）破灭", ex:"vt 消灭，使灭绝；熄灭（火等）；使（希望等）破灭", exCn:"消灭，使灭绝；熄灭（火等）；使（希望等）破灭" },
+  { word:"extinction", phonetic:"/extinction/", pos:"n", trans:"消灭，灭绝", ex:"n 消灭，灭绝", exCn:"消灭，灭绝" },
+  { word:"extravagant", phonetic:"/extravagant/", pos:"adj", trans:"过分的；放肆的；奢侈的", ex:"adj 过分的；放肆的；奢侈的", exCn:"过分的；放肆的；奢侈的" },
+  { word:"communicate", phonetic:"/communicate/", pos:"vt", trans:"传达，传递；交流思想（或感情等）; vi. 通讯；沟通，联系；交流", ex:"vt 传达，传递；交流思想（或感情等）; vi. 通讯；沟通，联系；交流", exCn:"传达，传递；交流思想（或感情等）; vi. 通讯；沟通，联系；交流" },
+  { word:"array", phonetic:"/array/", pos:"n", trans:"排；一系列; vt. 排列，列阵", ex:"n 排；一系列; vt. 排列，列阵", exCn:"排；一系列; vt. 排列，列阵" },
+  { word:"address", phonetic:"/address/", pos:"n", trans:"住址，地址；演说，演讲；谈吐; vt. 处理，解决", ex:"n 住址，地址；演说，演讲；谈吐; vt. 处理，解决", exCn:"住址，地址；演说，演讲；谈吐; vt. 处理，解决" },
+  { word:"compel", phonetic:"/compel/", pos:"vt", trans:"强迫；强求", ex:"vt 强迫；强求", exCn:"强迫；强求" },
+  { word:"compulsory", phonetic:"/compulsory/", pos:"adj", trans:"强迫的；义务的，必须做的", ex:"adj 强迫的；义务的，必须做的", exCn:"强迫的；义务的，必须做的" },
+  { word:"compensate", phonetic:"/compensate/", pos:"v", trans:"(for)补偿，赔偿", ex:"v (for)补偿，赔偿", exCn:"(for)补偿，赔偿" },
+  { word:"special", phonetic:"/special/", pos:"adj", trans:"特别的；专门的; n. 特别的东西；特派人员", ex:"adj 特别的；专门的; n. 特别的东西；特派人员", exCn:"特别的；专门的; n. 特别的东西；特派人员" },
+  { word:"specialize", phonetic:"/specialize/", pos:"vi", trans:"专攻，专门从事；成为···专家; vt. 使专门化", ex:"vi 专攻，专门从事；成为···专家; vt. 使专门化", exCn:"专攻，专门从事；成为···专家; vt. 使专门化" },
+  { word:"specialization", phonetic:"/specialization/", pos:"n", trans:"专门化，特殊化", ex:"n 专门化，特殊化", exCn:"专门化，特殊化" },
+  { word:"speciality", phonetic:"/speciality/", pos:"n", trans:"专业；专长，特长；特产", ex:"n 专业；专长，特长；特产", exCn:"专业；专长，特长；特产" },
+  { word:"specify", phonetic:"/specify/", pos:"vt", trans:"详细说明；具体指定", ex:"vt 详细说明；具体指定", exCn:"详细说明；具体指定" },
+  { word:"incentive", phonetic:"/incentive/", pos:"adj", trans:"刺激的；鼓励的; n. 刺激；鼓励", ex:"adj 刺激的；鼓励的; n. 刺激；鼓励", exCn:"刺激的；鼓励的; n. 刺激；鼓励" },
+  { word:"dominate", phonetic:"/dominate/", pos:"v", trans:"统治，支配；（在···中）占优势", ex:"v 统治，支配；（在···中）占优势", exCn:"统治，支配；（在···中）占优势" },
+  { word:"dominant", phonetic:"/dominant/", pos:"adj", trans:"占优势的；支配的，统治的", ex:"adj 占优势的；支配的，统治的", exCn:"占优势的；支配的，统治的" },
+  { word:"dominance", phonetic:"/dominance/", pos:"n", trans:"统治，支配；优势", ex:"n 统治，支配；优势", exCn:"统治，支配；优势" },
+  { word:"male-dominated", phonetic:"/male-dominated/", pos:"adj", trans:"男权至上的；由男性主宰的", ex:"adj 男权至上的；由男性主宰的", exCn:"男权至上的；由男性主宰的" },
+  { word:"risk", phonetic:"/risk/", pos:"n", trans:"风险；危险；冒险; vt. 冒···的风险；使遭受危险", ex:"n 风险；危险；冒险; vt. 冒···的风险；使遭受危险", exCn:"风险；危险；冒险; vt. 冒···的风险；使遭受危险" },
+  { word:"aspiring", phonetic:"/aspiring/", pos:"adj", trans:"有抱负的，有志向的", ex:"adj 有抱负的，有志向的", exCn:"有抱负的，有志向的" },
+  { word:"drama", phonetic:"/drama/", pos:"n", trans:"戏剧；剧本", ex:"n 戏剧；剧本", exCn:"戏剧；剧本" },
+  { word:"dramatically", phonetic:"/dramatically/", pos:"adv", trans:"戏剧（性）地；显著地，引人注目地", ex:"adv 戏剧（性）地；显著地，引人注目地", exCn:"戏剧（性）地；显著地，引人注目地" },
+  { word:"aspect", phonetic:"/aspect/", pos:"n", trans:"外观，样子；外表，相貌；（问题等的）方面，观点", ex:"n 外观，样子；外表，相貌；（问题等的）方面，观点", exCn:"外观，样子；外表，相貌；（问题等的）方面，观点" },
+  { word:"enrollment", phonetic:"/enrollment/", pos:"n", trans:"登记，注册；登记人数；入学人数", ex:"n 登记，注册；登记人数；入学人数", exCn:"登记，注册；登记人数；入学人数" },
+  { word:"prosperity", phonetic:"/prosperity/", pos:"n", trans:"繁荣，兴旺", ex:"n 繁荣，兴旺", exCn:"繁荣，兴旺" },
+  { word:"aspire", phonetic:"/aspire/", pos:"vi", trans:"渴望；追求，有志于", ex:"vi 渴望；追求，有志于", exCn:"渴望；追求，有志于" },
+  { word:"schedule", phonetic:"/schedule/", pos:"vt", trans:"安排（时间）; n. 时间表；日程安排；明细表", ex:"vt 安排（时间）; n. 时间表；日程安排；明细表", exCn:"安排（时间）; n. 时间表；日程安排；明细表" },
+  { word:"possess", phonetic:"/possess/", pos:"vt", trans:"占有，拥有", ex:"vt 占有，拥有", exCn:"占有，拥有" },
+  { word:"aggressively", phonetic:"/aggressively/", pos:"adv", trans:"积极进取地，有闯劲地；侵略地，攻击地；激烈地", ex:"adv 积极进取地，有闯劲地；侵略地，攻击地；激烈地", exCn:"积极进取地，有闯劲地；侵略地，攻击地；激烈地" },
+  { word:"tragic", phonetic:"/tragic/", pos:"adj", trans:"悲惨的；悲剧的", ex:"adj 悲惨的；悲剧的", exCn:"悲惨的；悲剧的" },
+  { word:"assimilate", phonetic:"/assimilate/", pos:"v", trans:"吸收；同化", ex:"v 吸收；同化", exCn:"吸收；同化" },
+  { word:"assimilative", phonetic:"/assimilative/", pos:"adj", trans:"吸收的；同化作用的", ex:"adj 吸收的；同化作用的", exCn:"吸收的；同化作用的" },
+  { word:"sponsor", phonetic:"/sponsor/", pos:"n", trans:"赞助者；发起者；保证人; vt. 主办，发起；赞助；为···做保证人", ex:"n 赞助者；发起者；保证人; vt. 主办，发起；赞助；为···做保证人", exCn:"赞助者；发起者；保证人; vt. 主办，发起；赞助；为···做保证人" },
+  { word:"asset", phonetic:"/asset/", pos:"n", trans:"[pl.] 资产，财产；有价值的物品；天赋", ex:"n [pl.] 资产，财产；有价值的物品；天赋", exCn:"[pl.] 资产，财产；有价值的物品；天赋" },
+  { word:"compose", phonetic:"/compose/", pos:"v", trans:"组成，构成；创作，作曲", ex:"v 组成，构成；创作，作曲", exCn:"组成，构成；创作，作曲" },
+  { word:"spontaneous", phonetic:"/spontaneous/", pos:"adj", trans:"自愿的，自发的", ex:"adj 自愿的，自发的", exCn:"自愿的，自发的" },
+  { word:"assign", phonetic:"/assign/", pos:"vt", trans:"分配，分派；指定", ex:"vt 分配，分派；指定", exCn:"分配，分派；指定" },
+  { word:"assist", phonetic:"/assist/", pos:"v", trans:"帮助，协助", ex:"v 帮助，协助", exCn:"帮助，协助" },
+  { word:"assistant", phonetic:"/assistant/", pos:"n", trans:"助手，助理；助教 adj. 助理的；辅助的", ex:"n 助手，助理；助教 adj. 助理的；辅助的", exCn:"助手，助理；助教 adj. 助理的；辅助的" },
+  { word:"federal", phonetic:"/federal/", pos:"adj", trans:"联邦的；联盟的", ex:"adj 联邦的；联盟的", exCn:"联邦的；联盟的" },
+  { word:"concern", phonetic:"/concern/", pos:"vt", trans:"使关心，使关切；使担心，使挂念；关系到，涉及; n. 关心，关切（的事）；担心，挂念；利害关系", ex:"vt 使关心，使关切；使担心，使挂念；关系到，涉及; n. 关心，关切（的事）；担心，挂念；利害关系", exCn:"使关心，使关切；使担心，使挂念；关系到，涉及; n. 关心，关切（的事）；担心，挂念；利害关系" },
+  { word:"concerning", phonetic:"/concerning/", pos:"prep", trans:"关于，有关；论及", ex:"prep 关于，有关；论及", exCn:"关于，有关；论及" },
+  { word:"stake", phonetic:"/stake/", pos:"n", trans:"粗桩，标桩；赌金，赌注；股份; v. 系···于桩上；以桩支撑；把···押下打赌；拿···冒险", ex:"n 粗桩，标桩；赌金，赌注；股份; v. 系···于桩上；以桩支撑；把···押下打赌；拿···冒险", exCn:"粗桩，标桩；赌金，赌注；股份; v. 系···于桩上；以桩支撑；把···押下打赌；拿···冒险" },
+  { word:"precedent", phonetic:"/precedent/", pos:"adj", trans:"在前的，前面的; n. 先例，前例；判例，惯例", ex:"adj 在前的，前面的; n. 先例，前例；判例，惯例", exCn:"在前的，前面的; n. 先例，前例；判例，惯例" },
+  { word:"astound", phonetic:"/astound/", pos:"vt", trans:"使惊吓，使大吃一惊", ex:"vt 使惊吓，使大吃一惊", exCn:"使惊吓，使大吃一惊" },
+  { word:"astrology", phonetic:"/astrology/", pos:"n", trans:"占星学，占星术", ex:"n 占星学，占星术", exCn:"占星学，占星术" },
+  { word:"confer", phonetic:"/confer/", pos:"vt", trans:"授予，颁给（勋衔、学位等）; vi. 交换意见；商讨", ex:"vt 授予，颁给（勋衔、学位等）; vi. 交换意见；商讨", exCn:"授予，颁给（勋衔、学位等）; vi. 交换意见；商讨" },
+  { word:"assure", phonetic:"/assure/", pos:"vt", trans:"向···保证；使确信，使放心", ex:"vt 向···保证；使确信，使放心", exCn:"向···保证；使确信，使放心" },
+  { word:"precise", phonetic:"/precise/", pos:"adj", trans:"精确的，准确的", ex:"adj 精确的，准确的", exCn:"精确的，准确的" },
+  { word:"precision", phonetic:"/precision/", pos:"n", trans:"精确，精密（度）", ex:"n 精确，精密（度）", exCn:"精确，精密（度）" },
+  { word:"conflict", phonetic:"/conflict/", pos:"n", trans:"冲突，抵触；斗争; vi. 冲突，抵触；斗争", ex:"n 冲突，抵触；斗争; vi. 冲突，抵触；斗争", exCn:"冲突，抵触；斗争; vi. 冲突，抵触；斗争" },
+  { word:"exclude", phonetic:"/exclude/", pos:"vt", trans:"排除，不包括；拒绝接纳；逐出；排斥; n. 独家新闻；独家经营的项目（或产品）", ex:"vt 排除，不包括；拒绝接纳；逐出；排斥; n. 独家新闻；独家经营的项目（或产品）", exCn:"排除，不包括；拒绝接纳；逐出；排斥; n. 独家新闻；独家经营的项目（或产品）" },
+  { word:"exclusively", phonetic:"/exclusively/", pos:"adv", trans:"专门地；专有地，独占地； 排外地", ex:"adv 专门地；专有地，独占地； 排外地", exCn:"专门地；专有地，独占地； 排外地" },
+  { word:"interrupted", phonetic:"/interrupted/", pos:"adj", trans:"被打断的，被阻断的，中断的", ex:"adj 被打断的，被阻断的，中断的", exCn:"被打断的，被阻断的，中断的" },
+  { word:"pregnant", phonetic:"/pregnant/", pos:"adj", trans:"怀孕的；富有意义的", ex:"adj 怀孕的；富有意义的", exCn:"怀孕的；富有意义的" },
+  { word:"dynamic(al)", phonetic:"/dynamic(al)/", pos:"adj", trans:"动力（学）的；动态的", ex:"adj 动力（学）的；动态的", exCn:"动力（学）的；动态的" },
+  { word:"connect", phonetic:"/connect/", pos:"v", trans:"连接，联结；联系", ex:"v 连接，联结；联系", exCn:"连接，联结；联系" },
+  { word:"classify", phonetic:"/classify/", pos:"vt", trans:"分类，归类", ex:"vt 分类，归类", exCn:"分类，归类" },
+  { word:"scheme", phonetic:"/scheme/", pos:"n", trans:"方案，计划；阴谋，诡计; v. 密谋，秘密策划", ex:"n 方案，计划；阴谋，诡计; v. 密谋，秘密策划", exCn:"方案，计划；阴谋，诡计; v. 密谋，秘密策划" },
+  { word:"attract", phonetic:"/attract/", pos:"v", trans:"吸引；引起（注意，兴趣等）", ex:"v 吸引；引起（注意，兴趣等）", exCn:"吸引；引起（注意，兴趣等）" },
+  { word:"conscious", phonetic:"/conscious/", pos:"adj", trans:"神志清醒的，有知觉的；意识到的，觉察到的", ex:"adj 神志清醒的，有知觉的；意识到的，觉察到的", exCn:"神志清醒的，有知觉的；意识到的，觉察到的" },
+  { word:"unconscious", phonetic:"/unconscious/", pos:"adj", trans:"不省人事的，失去知觉的；无意识的", ex:"adj 不省人事的，失去知觉的；无意识的", exCn:"不省人事的，失去知觉的；无意识的" },
+  { word:"unconsciously", phonetic:"/unconsciously/", pos:"adv", trans:"不省人事地，失去知觉地；无意识地，不知不觉地", ex:"adv 不省人事地，失去知觉地；无意识地，不知不觉地", exCn:"不省人事地，失去知觉地；无意识地，不知不觉地" },
+  { word:"prolong", phonetic:"/prolong/", pos:"vt", trans:"延长，拉长；拖延", ex:"vt 延长，拉长；拖延", exCn:"延长，拉长；拖延" },
+  { word:"stimulate", phonetic:"/stimulate/", pos:"vt", trans:"刺激，使兴奋；激励，鼓舞", ex:"vt 刺激，使兴奋；激励，鼓舞", exCn:"刺激，使兴奋；激励，鼓舞" },
+  { word:"profound", phonetic:"/profound/", pos:"adj", trans:"意义深远的；见解深刻的；深奥的；渊博的", ex:"adj 意义深远的；见解深刻的；深奥的；渊博的", exCn:"意义深远的；见解深刻的；深奥的；渊博的" },
+  { word:"avail", phonetic:"/avail/", pos:"v", trans:"有用；有益，有帮助", ex:"v 有用；有益，有帮助", exCn:"有用；有益，有帮助" },
+  { word:"availability", phonetic:"/availability/", pos:"n", trans:"有效（性）；有益（性）；可用（性）", ex:"n 有效（性）；有益（性）；可用（性）", exCn:"有效（性）；有益（性）；可用（性）" },
+  { word:"promote", phonetic:"/promote/", pos:"vt", trans:"促进，提升；晋升；促销", ex:"vt 促进，提升；晋升；促销", exCn:"促进，提升；晋升；促销" },
+  { word:"conserve", phonetic:"/conserve/", pos:"vt", trans:"保存，保全；保护", ex:"vt 保存，保全；保护", exCn:"保存，保全；保护" },
+  { word:"conservative", phonetic:"/conservative/", pos:"adj", trans:"保存的；防腐的；保守的，守旧的", ex:"adj 保存的；防腐的；保守的，守旧的", exCn:"保存的；防腐的；保守的，守旧的" },
+  { word:"constitution", phonetic:"/constitution/", pos:"n", trans:"宪法；构成，构造", ex:"n 宪法；构成，构造", exCn:"宪法；构成，构造" },
+  { word:"constitutional", phonetic:"/constitutional/", pos:"adj", trans:"构成的；宪法的，符合宪法的；法治的", ex:"adj 构成的；宪法的，符合宪法的；法治的", exCn:"构成的；宪法的，符合宪法的；法治的" },
+  { word:"constitutionality", phonetic:"/constitutionality/", pos:"n", trans:"合宪性", ex:"n 合宪性", exCn:"合宪性" },
+  { word:"stick", phonetic:"/stick/", pos:"n", trans:"细棍，枝条; v. 刺，戮；插牢；粘贴；坚持", ex:"n 细棍，枝条; v. 刺，戮；插牢；粘贴；坚持", exCn:"细棍，枝条; v. 刺，戮；插牢；粘贴；坚持" },
+  { word:"construct", phonetic:"/construct/", pos:"vt", trans:"建造，构造；创立", ex:"vt 建造，构造；创立", exCn:"建造，构造；创立" },
+  { word:"consist", phonetic:"/consist/", pos:"vi", trans:"组成，构成；存在于；一致，符合", ex:"vi 组成，构成；存在于；一致，符合", exCn:"组成，构成；存在于；一致，符合" },
+  { word:"intimidate", phonetic:"/intimidate/", pos:"vt", trans:"恐吓，威胁", ex:"vt 恐吓，威胁", exCn:"恐吓，威胁" },
+  { word:"decline", phonetic:"/decline/", pos:"v", trans:"(使）下降，（使）下跌；谢绝; n. 下降，下跌；斜坡", ex:"v (使）下降，（使）下跌；谢绝; n. 下降，下跌；斜坡", exCn:"(使）下降，（使）下跌；谢绝; n. 下降，下跌；斜坡" },
+  { word:"mention", phonetic:"/mention/", pos:"vt./n", trans:"(简要）提及，说起", ex:"vt./n (简要）提及，说起", exCn:"(简要）提及，说起" },
+  { word:"propagate", phonetic:"/propagate/", pos:"vt", trans:"使繁殖；使传播，使普及", ex:"vt 使繁殖；使传播，使普及", exCn:"使繁殖；使传播，使普及" },
+  { word:"attempt", phonetic:"/attempt/", pos:"vt./n", trans:"试图，企图；尝试", ex:"vt./n 试图，企图；尝试", exCn:"试图，企图；尝试" },
+  { word:"superiority", phonetic:"/superiority/", pos:"n", trans:"优越（性），优势", ex:"n 优越（性），优势", exCn:"优越（性），优势" },
+  { word:"confront", phonetic:"/confront/", pos:"vt", trans:"使面对，使遭遇；使对抗，使对质", ex:"vt 使面对，使遭遇；使对抗，使对质", exCn:"使面对，使遭遇；使对抗，使对质" },
+  { word:"confrontational", phonetic:"/confrontational/", pos:"adj", trans:"对抗的；挑衅的", ex:"adj 对抗的；挑衅的", exCn:"对抗的；挑衅的" },
+  { word:"inherited", phonetic:"/inherited/", pos:"adj", trans:"遗传的，由继承而得到的；继承权的", ex:"adj 遗传的，由继承而得到的；继承权的", exCn:"遗传的，由继承而得到的；继承权的" }
+];
+
+// ══════════════════════════════════════════════
+// State management
+// ══════════════════════════════════════════════
+const STORAGE_KEY = 'ky_vocab_state';
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        knownWords: new Set(parsed.knownWords || []),
+        reviewedCount: parsed.reviewedCount || 0,
+        currentIndex: parsed.currentIndex || 0,
+        shuffleOrder: parsed.shuffleOrder || null,
+      };
+    }
+  } catch(e) {}
+  return { knownWords: new Set(), reviewedCount: 0, currentIndex: 0, shuffleOrder: null };
+}
+
+function saveState() {
+  const data = {
+    knownWords: [...state.knownWords],
+    reviewedCount: state.reviewedCount,
+    currentIndex: state.currentIndex,
+    shuffleOrder: state.shuffleOrder,
+  };
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+}
+
+let state = loadState();
+
+// Ensure shuffle order exists
+if (!state.shuffleOrder || state.shuffleOrder.length !== WORD_BANK.length) {
+  state.shuffleOrder = [...Array(WORD_BANK.length).keys()];
+  shuffleArray(state.shuffleOrder);
+  saveState();
+}
+
+function shuffleArray(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+}
+
+// ══════════════════════════════════════════════
+// Get words not yet known (in shuffled order)
+// ══════════════════════════════════════════════
+function getUnknownIndices() {
+  return state.shuffleOrder.filter(i => !state.knownWords.has(WORD_BANK[i].word));
+}
+
+function getCurrentWord() {
+  const unknown = getUnknownIndices();
+  if (unknown.length === 0) return null;
+  // Clamp currentIndex
+  if (state.currentIndex >= unknown.length) {
+    state.currentIndex = 0;
+  }
+  const wordIdx = unknown[state.currentIndex];
+  return WORD_BANK[wordIdx];
+}
+
+// ══════════════════════════════════════════════
+// DOM refs
+// ══════════════════════════════════════════════
+const $flashcard = document.getElementById('flashcard');
+const $posTag = document.getElementById('posTag');
+const $wordDisplay = document.getElementById('wordDisplay');
+const $phonetic = document.getElementById('phonetic');
+const $translation = document.getElementById('translation');
+const $hintPanel = document.getElementById('hintPanel');
+const $hintEn = document.getElementById('hintEn');
+const $hintCn = document.getElementById('hintCn');
+const $actions = document.getElementById('actions');
+const $congrats = document.getElementById('congrats');
+const $knownCount = document.getElementById('knownCount');
+const $remainCount = document.getElementById('remainCount');
+const $knownList = document.getElementById('knownList');
+const $knownEmpty = document.getElementById('knownEmpty');
+const $knownListCount = document.getElementById('knownListCount');
+const $searchInput = document.getElementById('searchInput');
+const $tabBadge = document.getElementById('tabBadge');
+const $toast = document.getElementById('toast');
+const $viewStudy = document.getElementById('viewStudy');
+const $viewKnown = document.getElementById('viewKnown');
+
+let toastTimer = null;
+
+function showToast(msg) {
+  if (toastTimer) clearTimeout(toastTimer);
+  $toast.textContent = msg;
+  $toast.classList.add('show');
+  toastTimer = setTimeout(() => $toast.classList.remove('show'), 1800);
+}
+
+// ══════════════════════════════════════════════
+// Load current word into the card
+// ══════════════════════════════════════════════
+let currentWordData = null;
+
+function loadWord() {
+  currentWordData = getCurrentWord();
+  if (!currentWordData) {
+    // All known!
+    $flashcard.style.display = 'none';
+    $hintPanel.classList.remove('open');
+    $actions.style.display = 'none';
+    $congrats.classList.add('active');
+    updateStats();
+    return;
+  }
+  $flashcard.style.display = 'flex';
+  $actions.style.display = 'flex';
+  $congrats.classList.remove('active');
+  $hintPanel.classList.remove('open');
+
+  $posTag.textContent = currentWordData.pos;
+  $wordDisplay.textContent = currentWordData.word;
+  $wordDisplay.classList.remove('animating');
+  void $wordDisplay.offsetWidth;
+  $wordDisplay.classList.add('animating');
+  $phonetic.textContent = currentWordData.phonetic;
+  $translation.classList.remove('visible');
+  $translation.textContent = currentWordData.trans;
+  $hintEn.textContent = currentWordData.ex;
+  $hintCn.textContent = currentWordData.exCn;
+
+  updateStats();
+}
+
+function showHint() {
+  $hintPanel.classList.toggle('open');
+  // Also reveal translation when showing hint
+  $translation.classList.add('visible');
+  if ($hintPanel.classList.contains('open')) {
+    $hintPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+}
+
+function markKnown() {
+  if (!currentWordData) return;
+  state.knownWords.add(currentWordData.word);
+  state.reviewedCount++;
+
+  // Animate
+  $flashcard.classList.add('stamping');
+  setTimeout(() => $flashcard.classList.remove('stamping'), 600);
+
+  showToast(`✓ "${currentWordData.word}" 已掌握`);
+
+  // Move to next word
+  advanceToNext();
+}
+
+function markUnknown() {
+  if (!currentWordData) return;
+  state.reviewedCount++;
+  $translation.classList.add('visible'); // reveal answer
+  showToast('继续加油！💪');
+  advanceToNext();
+}
+
+function advanceToNext() {
+  const unknown = getUnknownIndices();
+  if (unknown.length === 0) {
+    saveState();
+    loadWord();
+    return;
+  }
+  // Move to next index in the unknown list
+  state.currentIndex = (state.currentIndex + 1) % unknown.length;
+  saveState();
+  loadWord();
+}
+
+function updateStats() {
+  const known = state.knownWords.size;
+  const remaining = WORD_BANK.length - known;
+  $knownCount.textContent = known;
+  $remainCount.textContent = remaining;
+  $tabBadge.textContent = known;
+}
+
+// ══════════════════════════════════════════════
+// Known words list
+// ══════════════════════════════════════════════
+function getKnownWordObjects() {
+  return WORD_BANK.filter(w => state.knownWords.has(w.word));
+}
+
+function renderKnownList(filter = '') {
+  let words = getKnownWordObjects();
+  if (filter.trim()) {
+    const q = filter.trim().toLowerCase();
+    words = words.filter(w =>
+      w.word.toLowerCase().includes(q) ||
+      w.trans.includes(q)
+    );
+  }
+  $knownListCount.textContent = `共 ${words.length} 个`;
+  if (words.length === 0) {
+    $knownList.innerHTML = '';
+    $knownEmpty.style.display = 'flex';
+  } else {
+    $knownEmpty.style.display = 'none';
+    $knownList.innerHTML = words.map((w, i) => `
+      <div class="known-item" style="animation-delay:${i * 0.03}s">
+        <div>
+          <div class="known-item-word">${w.word}</div>
+          <div class="known-item-trans">${w.trans} · ${w.pos}</div>
+        </div>
+        <div class="known-item-info">
+          <div class="known-item-stamp">✓</div>
+          <button class="btn-remove-known" onclick="removeKnown('${w.word}')" title="移除">✕</button>
+        </div>
+      </div>
+    `).join('');
+  }
+}
+
+function removeKnown(word) {
+  state.knownWords.delete(word);
+  // If no unknown words left after removing, reset current index
+  const unknown = getUnknownIndices();
+  if (unknown.length === 1) {
+    state.currentIndex = 0;
+  }
+  saveState();
+  renderKnownList($searchInput.value);
+  updateStats();
+  loadWord();
+  showToast(`已移除 "${word}"`);
+}
+
+function filterKnownList() {
+  renderKnownList($searchInput.value);
+}
+
+// ══════════════════════════════════════════════
+// Tab switching
+// ══════════════════════════════════════════════
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  $viewStudy.classList.remove('active');
+  $viewKnown.classList.remove('active');
+
+  if (tab === 'study') {
+    document.querySelector('.tab-btn:nth-child(1)').classList.add('active');
+    $viewStudy.classList.add('active');
+    loadWord();
+  } else {
+    document.querySelector('.tab-btn:nth-child(2)').classList.add('active');
+    $viewKnown.classList.add('active');
+    renderKnownList($searchInput.value);
+  }
+}
+
+// ══════════════════════════════════════════════
+// Reset all
+// ══════════════════════════════════════════════
+function resetAll() {
+  if (!confirm('确定要清除所有学习记录并重新开始吗？')) return;
+  state.knownWords.clear();
+  state.reviewedCount = 0;
+  state.currentIndex = 0;
+  state.shuffleOrder = [...Array(WORD_BANK.length).keys()];
+  shuffleArray(state.shuffleOrder);
+  saveState();
+  loadWord();
+  renderKnownList('');
+  updateStats();
+  switchTab('study');
+  document.getElementById('searchInput').value = '';
+  showToast('已重新开始 📚');
+}
+
+// ══════════════════════════════════════════════
+// Keyboard shortcuts
+// ══════════════════════════════════════════════
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'INPUT') return;
+  switch(e.key.toLowerCase()) {
+    case 'h': showHint(); break;
+    case 'arrowleft':
+    case 'n': markUnknown(); break;
+    case 'arrowright':
+    case 'k': markKnown(); break;
+    case '1': switchTab('study'); break;
+    case '2': switchTab('known'); break;
+  }
+});
+
+// ══════════════════════════════════════════════
+// Init
+// ══════════════════════════════════════════════
+loadWord();
+updateStats();
+</script>
+</body>
+</html>
